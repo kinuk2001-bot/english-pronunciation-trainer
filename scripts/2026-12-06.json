@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "topic": "국토부 제5차 국가철도망 구축계획(안) — 신규 75개 사업, 103.6조 원(역대 최대)",
+  "source": {"title": "Seoul Economic Daily, 2026-12-05", "url": "https://en.sedaily.com/realestate/2026/12/05/korea-unveils-103-trillion-won-blueprint-for-75-new-rail"},
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Korea's transport ministry has unveiled its biggest rail plan ever.\nAt a public hearing on December fourth, it proposed seventy five new projects for the next ten years.\nThe new projects alone would cost about one hundred three point six trillion won.\nThat is roughly two point four times the previous plan.\nAbout half of the money would go to regions outside the capital area.\nIn greater Seoul, the list includes three new express lines and several subway extensions.\nThe ministry also expects travel times to fall sharply, for example from fifty five minutes to eighteen between Bucheon and Gangnam.\nThe final plan should be confirmed later this month.\nFor contractors like us, the lesson is clear.\nA plan is not a budget.\nEach line must still pass a feasibility review, so we should track the schedule, not the headline.",
+      "marked": "KOrea's TRANSport MINistry / has unVEILED / its BIGgest RAIL PLAN **EVer**.\nat a PUBlic HEARing / on deCEMber FOURTH, / it proPOSED / SEVenty FIVE NEW PROJects / for the NEXT **TEN** YEARS.\nthe NEW PROJects aLONE / would COST aBOUT / one HUNdred THREE point SIX TRILlion **WON**.\nthat is ROUGHly / TWO point FOUR TIMES / the **PREvious** plan.\naBOUT HALF of the MOney / would GO to REgions / outSIDE the **CApital** area.\nin GREATer SEOUL, / the LIST inCLUDES / THREE NEW exPRESS LINES / and SEVeral SUBway **exTENsions**.\nthe MINistry ALso exPECTS / TRAvel TIMES to FALL SHARPly, / for exAMple / from FIFty FIVE MINutes / to **eighTEEN** / beTWEEN BUcheon and GANGnam.\nthe FInal PLAN / should be conFIRMED / LATer this **MONTH**.\nfor CONtractors like US, / the LESson is **CLEAR**.\na PLAN is NOT a **BUDget**.\nEACH LINE must STILL PASS / a feasiBILity reVIEW, / so we should TRACK the **SCHEDule**, / NOT the HEADline.",
+      "summary": "국토부·한국교통연구원, 12월 4일 공청회에서 제5차 국가철도망 계획(2026~2035)안 공개 — 신규 75개 사업 103.6조 원(4차의 2.4배), 절반은 지방, GTX D·E·F 포함, 이달 중 확정. 계획은 예산이 아니다 — 예타 일정을 추적할 것.",
+      "vocab": [
+        {"w": "feasibility", "stress": "feasiBILity", "note": "5음절, 넷째 BIL만 세게. '피저빌리티' 균등 5박 금지 — 앞 fea-si는 '피저'로 짧고 약하게, BIL에 힘·길이·높이"},
+        {"w": "contractor", "stress": "CONtractor", "note": "첫 CON에 강세, 뒤 -tractor는 약하게 흘림. '컨트랙터'처럼 둘째에 힘주면 contract(동사)처럼 들림"},
+        {"w": "previous", "stress": "PREvious", "note": "첫 PRE만 세게, -vious는 '비어스' 한 덩어리로 짧게. 오늘 문장에선 plan이 이미 나온 정보라 plan을 약하게, PREvious에 핵강세"}
+      ]
+    }
+  ],
+  "soundPair": {
+    "label": "æ / e",
+    "tip": "æ는 턱을 손가락 두 개 들어갈 만큼 크게 내리고 입꼬리를 옆으로 당겨 길게 — 한국어 '애'보다 훨씬 벌림. e는 턱을 반만 내리고 짧게 '에'. plan을 턱 안 내리고 말하면 pen처럼 들림.",
+    "pairs": [["bad","bed"],["man","men"],["pan","pen"],["sat","set"],["had","head"],["land","lend"]],
+    "inScript": {
+      "æ": ["plan","capital","half","travel","track","that"],
+      "e": ["seventy","ten","December","express","several","extensions","schedule"]
+    }
+  }
+}

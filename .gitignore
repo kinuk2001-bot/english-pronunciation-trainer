@@ -1,0 +1,5 @@
+~$*
+_tmp/
+*.tmp
+.tmp.drive*/
+__pycache__/

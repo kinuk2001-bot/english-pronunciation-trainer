@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>발음 훈련</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="발음 훈련">
+<meta name="theme-color" content="#ffffff">
+<style>
+:root{
+  --bg:#eef0f1; --surface:#ffffff; --ink:#1d2428; --muted:#5d6970; --line:#d3d8db;
+  --accent:#c4520f; --accent-soft:#fbe7da; --good:#2e7d4f; --warn:#a86a00; --bad:#b3261e;
+  --stress:#1d2428; --weak:#5f6b72;
+  --f-ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --f-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#15191b; --surface:#1e2427; --ink:#e8ecee; --muted:#9aa6ac; --line:#31393d;
+  --accent:#f08a4b; --accent-soft:#3a2618; --good:#5fbf86; --warn:#e0a63a; --bad:#f07068;
+  --stress:#ffffff; --weak:#b4bec3; color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:var(--f-ui);font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+header.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.inner{max-width:680px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-left,0px)) 0 max(16px,env(safe-area-inset-right,0px))}
+.titlerow{display:flex;gap:10px;align-items:center;justify-content:space-between}
+h1{font-size:17px;margin:0;font-weight:700}
+select{font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+nav.tabs{display:flex;gap:2px;margin-top:8px}
+nav.tabs button{flex:1;font:inherit;font-size:14px;font-weight:600;padding:10px 4px;border:0;background:none;color:var(--muted);border-bottom:3px solid transparent}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+main{max-width:680px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) calc(150px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px))}
+section.panel{display:flex;flex-direction:column;gap:14px;padding-top:14px}
+h2{font-size:15px;margin:0}
+.meta{font-size:13px;color:var(--muted)}
+.meta a{color:var(--accent)}
+.label{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
+.block{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;padding:6px 12px;border:0;background:var(--surface);color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.reading{font-size:19px;line-height:1.9;overflow-wrap:anywhere}
+.reading.marked .sent{display:block;margin-bottom:10px}
+.reading .w{color:var(--weak)}
+.reading .s{color:var(--stress);font-weight:700}
+.reading .n{color:var(--accent);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.reading .n .w{color:var(--accent);opacity:.75}
+.reading .cut{color:var(--accent);font-weight:700;margin:0 4px}
+.vocab{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.vocab li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.vocab b{font-size:17px}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:inherit;font-size:14px;font-weight:600;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-align:center}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.45}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pairs button{font:inherit;font-size:17px;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pairs button.hit{border-color:var(--good);box-shadow:inset 0 0 0 1px var(--good)}
+.pairs button.miss{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+textarea{font:inherit;font-size:16px;width:100%;min-height:110px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.metric{border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.metric .v{font-family:var(--f-mono);font-size:24px;font-weight:600}
+.metric .v small{font-size:13px;color:var(--muted);font-weight:400}
+.metric .d{font-size:12px;color:var(--muted)}
+.chip{font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;align-self:flex-start}
+.chip.good{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
+.chip.warn{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.chip.bad{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.timeline{position:relative;height:28px;border-radius:6px;background:var(--bg);overflow:hidden;border:1px solid var(--line)}
+.timeline .sp{position:absolute;top:0;bottom:0;background:color-mix(in srgb,var(--ink) 22%,transparent)}
+.timeline .pa{position:absolute;top:0;bottom:0;background:var(--accent)}
+.diff{font-size:16px;line-height:1.8}
+.diff .ok{color:var(--muted)}
+.diff .x{color:var(--bad);font-weight:700;text-decoration:line-through}
+.diff .got{color:var(--bad);font-size:13px;margin-left:2px}
+.fix{border-left:4px solid var(--accent);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0}
+.note{font-size:13px;color:var(--muted)}
+.err{color:var(--bad);font-size:14px}
+table.hist{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+table.hist th,table.hist td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.hist th:first-child,table.hist td:first-child{text-align:left}
+canvas.spark{width:100%;height:120px;display:block}
+.recbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 16px color-mix(in srgb,var(--ink) 10%,transparent)}
+.recbar .row{max-width:680px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.rec{font:inherit;font-size:17px;font-weight:700;padding:12px 18px;border-radius:999px;border:2px solid var(--bad);background:var(--surface);color:var(--bad);min-width:140px}
+.rec.on{background:var(--bad);color:#fff}
+.rectime{font-family:var(--f-mono);font-size:20px}
+.recbar .status{max-width:680px;margin:6px auto 0;font-size:13px;color:var(--muted)}
+.live{max-width:680px;margin:4px auto 0;font-size:13px;color:var(--ink);max-height:2.8em;overflow:hidden}
+.filelink{font-size:13px;color:var(--accent);text-decoration:underline;margin-left:auto;background:none;border:0;padding:4px}
+.sr-file{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.switch{display:flex;gap:8px;align-items:center;font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="inner">
+  <div class="titlerow">
+    <h1>발음 훈련</h1>
+    <select id="dateSel" aria-label="원고 날짜"><option>불러오는 중…</option></select>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="read" aria-selected="true">원고</button>
+    <button role="tab" data-tab="ear" aria-selected="false">소리쌍</button>
+    <button role="tab" data-tab="result" aria-selected="false">결과</button>
+    <button role="tab" data-tab="hist" aria-selected="false">기록</button>
+  </nav>
+</div></header>
+
+<main>
+<section class="panel" id="tab-read">
+  <div class="fix" id="lastFix" hidden></div>
+  <div class="meta" id="topicMeta">원고를 불러오는 중…</div>
+  <div class="block">
+    <div class="titlerow">
+      <div class="seg" role="group" aria-label="원고 보기">
+        <button id="vMarked" aria-pressed="true">표시본</button>
+        <button id="vPlain" aria-pressed="false">평문</button>
+      </div>
+      <button class="btn" id="listenAll">원고 듣기</button>
+    </div>
+    <div class="reading marked" id="reading"></div>
+    <div class="note" id="legend">굵은 글씨 = 문장 강세 · 주황 밑줄 = 핵강세 · <span style="color:var(--accent);font-weight:700">/</span> = 끊어 읽기 · 회색 = 약하게</div>
+  </div>
+  <div class="block">
+    <span class="label">핵심 어휘</span>
+    <ul class="vocab" id="vocab"></ul>
+  </div>
+  <div class="block">
+    <span class="label">한 줄 요약</span>
+    <div id="summary"></div>
+  </div>
+</section>
+
+<section class="panel" id="tab-ear" hidden>
+  <div class="block">
+    <div class="titlerow"><h2 id="pairTitle">오늘의 소리쌍</h2><span class="tag" id="pairDay"></span></div>
+    <div class="note" id="pairTip"></div>
+    <div class="pairs" id="pairs"></div>
+    <div class="note">단어를 누르면 들립니다. (무음 모드면 소리가 안 납니다)</div>
+  </div>
+  <div class="block">
+    <span class="label">귀 테스트 · 10문제</span>
+    <div class="btnrow"><button class="btn primary" id="quizPlay">문제 듣기</button><button class="btn" id="quizAgain" disabled>다시 듣기</button></div>
+    <div class="pairs" id="quizChoices"></div>
+    <div class="note" id="quizScore">0 / 0</div>
+  </div>
+  <div class="block">
+    <span class="label">원고 속 이 소리</span>
+    <div id="pairInScript" class="note"></div>
+  </div>
+</section>
+
+<section class="panel" id="tab-result" hidden>
+  <div id="resultEmpty" class="block note">원고 탭 아래 ● 녹음을 누르고 원고를 한 번 읽은 뒤 ■ 정지하면, 평가와 저장이 자동으로 됩니다.</div>
+  <div id="result" hidden style="display:flex;flex-direction:column;gap:14px"></div>
+  <div class="block" id="dictBlock" hidden>
+    <span class="label">받아쓰기 직접 넣기 (선택)</span>
+    <div class="note">자동 받아쓰기가 안 됐으면: 아래 칸을 누르고 키보드의 🎤로 원고를 읽은 뒤 「인식률 다시 계산」. 비워 두면 리듬·억양만 평가합니다.</div>
+    <textarea id="dict" placeholder="받아쓰기 결과"></textarea>
+    <button class="btn" id="redoBtn">인식률 다시 계산</button>
+  </div>
+  <div id="runErr" class="err" hidden></div>
+</section>
+
+<section class="panel" id="tab-hist" hidden>
+  <div class="block">
+    <span class="label">추이</span>
+    <canvas class="spark" id="spark" width="640" height="240" aria-label="인식률과 강약 대비 추이"></canvas>
+    <div class="note">실선 = 인식률(%) · 점선 = 강약 대비(dB, ×5로 표시)</div>
+  </div>
+  <div class="block">
+    <span class="label">기록 (이 기기에만 저장)</span>
+    <div style="overflow-x:auto"><table class="hist"><thead><tr><th>날짜</th><th>인식</th><th>wpm</th><th>음폭</th><th>강약</th></tr></thead><tbody id="histBody"></tbody></table></div>
+    <div id="histEmpty" class="note">아직 기록이 없습니다.</div>
+  </div>
+  <div class="block">
+    <span class="label">설정 · 백업</span>
+    <label class="switch"><input type="checkbox" id="optDict" checked> 녹음하면서 자동 받아쓰기 (녹음이 무음으로 나오면 끄세요)</label>
+    <div class="btnrow">
+      <button class="btn" id="expBtn">기록 내보내기</button>
+      <label class="btn" for="impFile">기록 가져오기</label>
+      <input type="file" id="impFile" class="sr-file" accept="application/json,.json">
+    </div>
+    <div class="note" id="bakNote">기록은 이 iPhone 안에만 있습니다. 가끔 내보내기로 파일에 백업하세요.</div>
+  </div>
+</section>
+</main>
+
+<div class="recbar" id="recBar">
+  <div class="row">
+    <button class="rec" id="recBtn">● 녹음</button>
+    <span class="rectime" id="recTime">0:00</span>
+    <label class="filelink" for="audioFile">파일로 평가</label>
+    <input type="file" id="audioFile" class="sr-file" accept="audio/*,.m4a,.mp3,.wav,.aac,.caf">
+  </div>
+  <div class="status" id="recStatus">● 녹음 → 원고를 처음부터 끝까지 한 번 읽기 → ■ 정지. 평가·저장은 자동.</div>
+  <div class="live" id="recLive" hidden></div>
+</div>
+
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const DAY_PAIRS = {0:"æ / e",1:"f / p",2:"v / b",3:"r / l",4:"i / ɪ",5:"θ / s",6:"z / dʒ"};
+const RKEY = "ept.records.v1", OKEY = "ept.opts.v1";
+
+let index = [];        // dates newest first
+let current = null;    // script doc
+let records = loadRecords();
+let lastResult = null;
+let opts = Object.assign({dict:true}, JSON.parse(localStorage.getItem(OKEY) || "{}"));
+$("optDict").checked = !!opts.dict;
+$("optDict").addEventListener("change", () => { opts.dict = $("optDict").checked; localStorage.setItem(OKEY, JSON.stringify(opts)); });
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+
+/* ---------- tabs ---------- */
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+function showTab(t){
+  document.querySelectorAll("nav.tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t)));
+  ["read","ear","result","hist"].forEach(k => $("tab-"+k).hidden = (k !== t));
+  if (t === "hist") drawSpark();
+  window.scrollTo(0,0);
+}
+
+/* ---------- text utils ---------- */
+const norm = s => (s||"").toLowerCase().replace(/[’']/g,"").replace(/[^a-z0-9\s-]/g," ").replace(/-/g," ").split(/\s+/).filter(Boolean);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https:\/\//i.test(u || "") ? u : "";
+
+function renderMarkedWord(tok, src){
+  let out = "", buf = "", mode = null;
+  const flush = () => { if (!buf) return; out += `<span class="${mode}">${esc(buf)}</span>`; buf = ""; };
+  for (const ch of tok){
+    const m = /[A-Z]/.test(ch) ? "s" : /[a-z]/.test(ch) ? "w" : mode || "w";
+    if (m !== mode){ flush(); mode = m; }
+    let disp = ch;
+    if (/[A-Za-z]/.test(ch)){
+      disp = ch.toLowerCase();
+      if (src){ const pc = src.s[src.i++]; if (pc && pc.toLowerCase() === disp) disp = pc; }
+    }
+    buf += disp;
+  }
+  flush();
+  return out;
+}
+function renderMarked(marked, plain){
+  const src = plain ? {s: plain.replace(/[^A-Za-z]/g, ""), i: 0} : null;
+  return marked.split(/\n+/).filter(l => l.trim()).map(line => {
+    const html = line.split(/(\*\*[^*]+\*\*|\/|\s+)/).filter(x => x !== undefined && x !== "").map(t => {
+      if (t === "/") return '<span class="cut">/</span>';
+      if (/^\s+$/.test(t)) return " ";
+      if (t.startsWith("**")) return `<span class="n">${t.slice(2,-2).split(/(\s+)/).map(p => /\s/.test(p)?" ":renderMarkedWord(p, src)).join("")}</span>`;
+      return renderMarkedWord(t, src);
+    }).join("");
+    return `<span class="sent">${html}</span>`;
+  }).join("");
+}
+
+/* ---------- script view ---------- */
+let viewMode = "marked";
+$("vMarked").addEventListener("click", () => { viewMode = "marked"; renderScript(); });
+$("vPlain").addEventListener("click", () => { viewMode = "plain"; renderScript(); });
+function news(){ return current && (current.readings || []).find(r => r.kind === "news") || (current && current.readings && current.readings[0]) || null; }
+
+function renderLastFix(){
+  const last = records.find(r => r.fix);
+  $("lastFix").hidden = !last;
+  if (last) $("lastFix").innerHTML = `<b>지난번(${esc(last.date.slice(5))}) 고칠 것</b><br>${esc(last.fix)}`;
+}
+function renderScript(){
+  $("vMarked").setAttribute("aria-pressed", String(viewMode === "marked"));
+  $("vPlain").setAttribute("aria-pressed", String(viewMode === "plain"));
+  const r = news();
+  if (!current || !r){
+    $("reading").innerHTML = '<div class="note">원고가 없습니다. 매일 21:30 이후 새 원고가 들어옵니다.</div>';
+    $("vocab").innerHTML = ""; $("summary").textContent = ""; return;
+  }
+  const src = current.source || {}, u = safeUrl(src.url);
+  $("topicMeta").innerHTML = `<b>${esc(current.topic)}</b><br>출처: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(src.title || u)}</a>` : esc(src.title)} · ${norm(r.plain).length}단어`;
+  $("reading").className = "reading " + (viewMode === "marked" ? "marked" : "");
+  $("reading").innerHTML = viewMode === "marked" ? renderMarked(r.marked || "", r.plain || "") : esc(r.plain);
+  $("legend").hidden = viewMode !== "marked";
+  $("vocab").innerHTML = (r.vocab || []).map(v => `<li><b>${renderMarkedWord(v.stress || v.w || "")}</b><span class="note">${esc(v.note)}</span></li>`).join("");
+  $("summary").textContent = r.summary || "";
+  renderPairs();
+}
+
+/* ---------- speech synthesis ---------- */
+const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+function enVoice(){ try { const vs = synth.getVoices(); return vs.find(v => v.lang === "en-US" && /Samantha|Alex|Ava|Allison/i.test(v.name)) || vs.find(v => /en-US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null; } catch(e){ return null; } }
+function say(text, rate){
+  if (!synth) return;
+  try { synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; const v = enVoice(); if (v) u.voice = v; u.rate = rate || 0.9; synth.speak(u); } catch(e){}
+}
+if (!synth){ $("listenAll").hidden = true; $("quizPlay").disabled = true; }
+$("listenAll").addEventListener("click", () => { const r = news(); if (r) say(r.plain, 0.9); });
+
+/* ---------- sound pairs ---------- */
+let quiz = {n:0, ok:0, cur:null};
+function renderPairs(){
+  const p = current && current.soundPair;
+  const dow = current ? new Date(current.date + "T12:00:00+09:00").getDay() : new Date().getDay();
+  $("pairDay").textContent = ["일","월","화","수","목","금","토"][dow] + "요일";
+  if (!p){ $("pairs").innerHTML = '<div class="note">소리쌍이 없습니다.</div>'; return; }
+  $("pairTitle").textContent = "오늘의 소리쌍 · " + (p.label || DAY_PAIRS[dow]);
+  $("pairTip").textContent = p.tip || "";
+  $("pairs").innerHTML = (p.pairs || []).map(([a,b]) => `<button data-w="${esc(a)}">${esc(a)}</button><button data-w="${esc(b)}">${esc(b)}</button>`).join("");
+  $("pairs").querySelectorAll("button").forEach(b => b.addEventListener("click", () => say(b.dataset.w, 0.8)));
+  const ins = p.inScript || {};
+  $("pairInScript").innerHTML = Object.entries(ins).map(([k, ws]) => `<div><span class="tag">${esc(k)}</span> ${(ws||[]).map(esc).join(", ")}</div>`).join("") || "—";
+  quiz = {n:0, ok:0, cur:null}; $("quizScore").textContent = "0 / 0"; $("quizChoices").innerHTML = ""; $("quizAgain").disabled = true;
+}
+$("quizPlay").addEventListener("click", () => {
+  const p = current && current.soundPair; if (!p || !p.pairs || !p.pairs.length) return;
+  if (quiz.n >= 10) quiz = {n:0, ok:0, cur:null};
+  const pair = p.pairs[Math.floor(Math.random()*p.pairs.length)];
+  const ans = pair[Math.random() < .5 ? 0 : 1];
+  quiz.cur = {pair, ans, done:false};
+  say(ans, 0.8);
+  $("quizAgain").disabled = false;
+  $("quizChoices").innerHTML = pair.map(w => `<button data-w="${esc(w)}">${esc(w)}</button>`).join("");
+  $("quizChoices").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    if (!quiz.cur || quiz.cur.done) return;
+    quiz.cur.done = true; quiz.n++;
+    const right = b.dataset.w === quiz.cur.ans; if (right) quiz.ok++;
+    b.classList.add(right ? "hit" : "miss");
+    if (!right) $("quizChoices").querySelectorAll("button").forEach(x => { if (x.dataset.w === quiz.cur.ans) x.classList.add("hit"); });
+    $("quizScore").textContent = `${quiz.ok} / ${quiz.n}` + (quiz.n >= 10 ? " · 끝. 다시 하려면 문제 듣기" : "");
+  }));
+});
+$("quizAgain").addEventListener("click", () => { if (quiz.cur) say(quiz.cur.ans, 0.8); });
+
+/* ---------- alignment ---------- */
+function align(ref, hyp){
+  const n = ref.length, m = hyp.length;
+  const L = Array.from({length:n+1}, () => new Uint16Array(m+1));
+  for (let i=n-1;i>=0;i--) for (let j=m-1;j>=0;j--) L[i][j] = ref[i]===hyp[j] ? L[i+1][j+1]+1 : Math.max(L[i+1][j], L[i][j+1]);
+  const ops = []; let i=0, j=0;
+  while (i<n || j<m){
+    if (i<n && j<m && ref[i]===hyp[j]){ ops.push({t:"eq", r:ref[i]}); i++; j++; }
+    else if (j<m && (i>=n || L[i][j+1] >= L[i+1][j])){ ops.push({t:"ins", h:hyp[j]}); j++; }
+    else { ops.push({t:"del", r:ref[i]}); i++; }
+  }
+  const out = []; let k=0;
+  while (k<ops.length){
+    if (ops[k].t === "eq"){ out.push(ops[k]); k++; continue; }
+    const dels=[], ins=[];
+    while (k<ops.length && ops[k].t !== "eq"){ (ops[k].t==="del"?dels:ins).push(ops[k]); k++; }
+    dels.forEach((d,idx) => out.push({t:"x", r:d.r, h: idx < ins.length ? (idx === dels.length-1 ? ins.slice(idx).map(x=>x.h).join(" ") : ins[idx].h) : ""}));
+  }
+  return out;
+}
+
+/* ---------- audio analysis ---------- */
+function decode(buf){
+  const AC = window.AudioContext || window.webkitAudioContext;
+  const ctx = new AC();
+  return new Promise((res, rej) => {
+    const p = ctx.decodeAudioData(buf, d => res(d), e => rej(e || new Error("decode")));
+    if (p && p.then) p.then(res, rej);
+  }).finally(() => { try { ctx.close(); } catch(e){} });
+}
+function toMono16k(ab){
+  const sr = ab.sampleRate, n = ab.length, ch = ab.numberOfChannels;
+  const mono = new Float32Array(n);
+  for (let c=0;c<ch;c++){ const d = ab.getChannelData(c); for (let i=0;i<n;i++) mono[i] += d[i]/ch; }
+  const ratio = sr/16000, outN = Math.floor(n/ratio), out = new Float32Array(outN);
+  const half = Math.max(1, Math.floor(ratio/2));
+  for (let i=0;i<outN;i++){
+    const c = Math.floor(i*ratio); let s=0, k=0;
+    for (let j=c-half;j<=c+half;j++){ if (j>=0 && j<n){ s+=mono[j]; k++; } }
+    out[i] = s/k;
+  }
+  return out;
+}
+const pct = (arr, p) => { if (!arr.length) return NaN; const a = Float64Array.from(arr).sort(); const idx = (a.length-1)*p, lo = Math.floor(idx), hi = Math.ceil(idx); return a[lo] + (a[hi]-a[lo])*(idx-lo); };
+const tick = () => new Promise(r => setTimeout(r, 0));
+
+async function analyze(x, wordCount, onProgress){
+  const SR = 16000, HOP = 160, WIN = 400;
+  const nF = Math.max(0, Math.floor((x.length - WIN)/HOP));
+  const dbs = new Float32Array(nF);
+  for (let f=0; f<nF; f++){ let s=0; const o=f*HOP; for (let i=0;i<WIN;i++){ const v=x[o+i]; s+=v*v; } dbs[f] = 10*Math.log10(s/WIN + 1e-12); }
+  const sm = new Float32Array(nF);
+  for (let f=0; f<nF; f++){ const a=dbs[Math.max(0,f-1)], b=dbs[f], c=dbs[Math.min(nF-1,f+1)]; sm[f] = Math.max(Math.min(a,b), Math.min(Math.max(a,b),c)); }
+  const top = pct(Array.from(sm), 0.99), thr = top - 25;
+  if (!isFinite(top) || top < -70) throw new Error("녹음이 무음입니다. 설정에서 '자동 받아쓰기'를 끄고 다시 녹음해 보세요.");
+  const snd = Array.from(sm, v => v >= thr);
+  for (let f=0; f<nF;){ if (snd[f]){ let g=f; while (g<nF && snd[g]) g++; if (g-f < 6) for (let k=f;k<g;k++) snd[k]=false; f=g; } else f++; }
+  let first = snd.indexOf(true), last = snd.lastIndexOf(true);
+  if (first < 0) throw new Error("녹음에서 말소리를 찾지 못했습니다.");
+  const speechSec = (last - first + 1) * HOP / SR;
+  const pauses = [], sounding = [];
+  for (let f=first; f<=last;){ if (!snd[f]){ let g=f; while (g<=last && !snd[g]) g++; if (g-f >= 25) pauses.push({t:(f-first)*HOP/SR, d:(g-f)*HOP/SR}); f=g; } else f++; }
+  for (let f=first; f<=last;){ if (snd[f]){ let g=f; while (g<=last && snd[g]) g++; sounding.push({t:(f-first)*HOP/SR, d:(g-f)*HOP/SR}); f=g; } else f++; }
+  const fmin=75, fmax=400, tmin=Math.floor(SR/fmax), tmax=Math.ceil(SR/fmin), PW=400;
+  const d = new Float32Array(tmax+1), f0 = [], pf = [];
+  for (let f=first; f<=last; f+=2) if (snd[f]) pf.push(f);
+  for (let k=0; k<pf.length; k++){
+    const o = pf[k]*HOP; if (o + PW + tmax >= x.length) break;
+    for (let t=1;t<=tmax;t++){ let s=0; for (let i=0;i<PW;i++){ const v=x[o+i]-x[o+i+t]; s+=v*v; } d[t]=s; }
+    let run=0; d[0]=1;
+    for (let t=1;t<=tmax;t++){ run+=d[t]; d[t] = run ? d[t]*t/run : 1; }
+    for (let t=tmin; t<=tmax; t++){
+      if (d[t] < 0.15){
+        while (t+1<=tmax && d[t+1]<d[t]) t++;
+        const a=d[t-1], b=d[t], c=t+1<=tmax?d[t+1]:d[t];
+        const den = a - 2*b + c, sh = den ? (a - c)/(2*den) : 0;
+        f0.push(SR/(t+sh)); break;
+      }
+    }
+    if (k % 150 === 0){ onProgress && onProgress(Math.round(k/pf.length*100)); await tick(); }
+  }
+  let pitchSt = NaN;
+  if (f0.length > 20){ const med = pct(f0, .5); const v = f0.filter(h => h > med*0.55 && h < med*1.9); pitchSt = 12*Math.log2(pct(v,.9)/pct(v,.1)); }
+  const cand = [];
+  for (let f=first+3; f<=last-3; f++){
+    if (!snd[f]) continue; const v=sm[f]; let isMax=true;
+    for (let k=-3;k<=3;k++) if (k && sm[f+k] > v){ isMax=false; break; }
+    if (isMax) cand.push({f, v});
+  }
+  cand.sort((a,b) => b.v - a.v);
+  const kept = [];
+  for (const c of cand) if (kept.every(k => Math.abs(k.f - c.f) >= 10)) kept.push(c);
+  const contrastDb = kept.length > 5 ? pct(kept.map(k=>k.v), .9) - pct(kept.map(k=>k.v), .1) : NaN;
+  return { speechSec, wpm: wordCount / (speechSec/60), pauses, sounding, pitchSt, contrastDb };
+}
+
+/* ---------- evaluation ---------- */
+let lastAudio = null;
+async function evaluate(audio, dictText){
+  const r = news(); const err = $("runErr"); err.hidden = true;
+  showTab("result");
+  if (!r){ err.textContent = "원고가 없어 평가할 수 없습니다."; err.hidden = false; return; }
+  if (!audio && !dictText){ err.textContent = "녹음된 소리도 받아쓰기도 없습니다. 다시 녹음해 주세요."; err.hidden = false; $("resultEmpty").hidden = false; return; }
+  $("resultEmpty").hidden = true;
+  $("result").hidden = false; $("result").innerHTML = '<div class="block note" id="prog">분석 중…</div>';
+  const ref = norm(r.plain);
+  const res = { date: current.date, topic: current.topic || "", words: ref.length };
+  try {
+    if (dictText){
+      const ops = align(ref, norm(dictText));
+      res.recog = ops.filter(o => o.t === "eq").length / ref.length * 100;
+      res.ops = ops;
+      res.missed = ops.filter(o => o.t === "x").map(o => ({w:o.r, got:o.h}));
+    }
+    if (audio){
+      const ab = await decode(await audio.arrayBuffer());
+      Object.assign(res, await analyze(toMono16k(ab), ref.length, p => { const e = $("prog"); if (e) e.textContent = `분석 중… ${p}%`; }));
+    }
+  } catch(e){
+    err.textContent = (e && e.message && !/decode/i.test(e.message)) ? e.message : "녹음 파일을 읽지 못했습니다. m4a·mp3·wav 파일인지 확인해 주세요.";
+    err.hidden = false;
+    if (!res.ops){ $("result").hidden = true; $("resultEmpty").hidden = false; return; }
+  }
+  res.slashes = ((r.marked || "").match(/\//g) || []).length;
+  res.fb = ruleFeedback(res);
+  lastResult = res;
+  const saved = saveRecord(res);
+  renderResult(res, saved);
+  $("dictBlock").hidden = false;
+  $("recStatus").textContent = saved ? "평가·저장 완료. 결과는 결과 탭, 추이는 기록 탭." : "평가 완료 · 저장 실패(아래 안내 참고).";
+}
+$("redoBtn").addEventListener("click", () => evaluate(lastAudio, $("dict").value.trim()));
+
+function prevAvg(key, date){
+  const prev = records.filter(x => x.date !== date && typeof x[key] === "number").slice(0,7);
+  return prev.length ? prev.reduce((s,x)=>s+x[key],0)/prev.length : null;
+}
+const fmt = (v, d=1) => (typeof v === "number" && isFinite(v)) ? v.toFixed(d) : "—";
+function delta(v, key, date, d=1){ const a = prevAvg(key, date); if (a == null || !isFinite(v)) return "지난 기록 없음"; const df = v - a; return `지난 7회 평균 ${a.toFixed(d)} → ${df>=0?"+":""}${df.toFixed(d)}`; }
+function pausePattern(res){
+  if (!res.pauses) return "";
+  const p = res.pauses.length, s = res.slashes || 1, wpc = res.words / (p + 1);
+  if (p < s*0.4) return `쉼 ${p}회 / 표시 ${s}곳 · 쉼 없이 몰아붙임 (덩어리당 ${wpc.toFixed(1)}단어)`;
+  if (p > s*1.6) return `쉼 ${p}회 / 표시 ${s}곳 · 단어마다 끊김 (덩어리당 ${wpc.toFixed(1)}단어)`;
+  return `쉼 ${p}회 / 표시 ${s}곳 · 덩어리로 끊어 읽음 (덩어리당 ${wpc.toFixed(1)}단어)`;
+}
+const chip = (kind, text) => `<span class="chip ${kind}">${text}</span>`;
+
+function renderResult(res, saved){
+  const fb = res.fb, D = res.date, m = [];
+  if (res.recog != null) m.push(`<div class="metric"><span class="label">인식률</span><span class="v">${fmt(res.recog,0)}<small>%</small></span>${res.recog>=95?chip("good","잘 들림"):res.recog>=85?chip("warn","일부 놓침"):chip("bad","자주 놓침")}<span class="d">${delta(res.recog,"recog",D,0)}</span></div>`);
+  if (res.wpm != null) m.push(`<div class="metric"><span class="label">말속도</span><span class="v">${fmt(res.wpm,0)}<small> wpm</small></span>${res.wpm<110?chip("warn","느림"):res.wpm>170?chip("warn","빠름"):chip("good","적정")}<span class="d">${delta(res.wpm,"wpm",D,0)}</span></div>`);
+  if (res.speechSec != null) m.push(`<div class="metric"><span class="label">음높이 폭</span><span class="v">${fmt(res.pitchSt)}<small> st</small></span>${!isFinite(res.pitchSt)?chip("warn","측정 불가"):res.pitchSt<5?chip("bad","단조로움"):chip("good","억양 있음")}<span class="d">${delta(res.pitchSt,"pitchSt",D)}</span></div>`);
+  if (res.speechSec != null) m.push(`<div class="metric"><span class="label">강약 대비</span><span class="v">${fmt(res.contrastDb)}<small> dB</small></span>${!isFinite(res.contrastDb)?"":res.contrastDb<12?chip("bad","박자 고름"):chip("good","강약 있음")}<span class="d">${delta(res.contrastDb,"contrastDb",D)}</span></div>`);
+  let html = `<div class="block"><span class="label">판정</span><div>${esc(fb.verdict)}</div><div class="fix"><b>내일 고칠 것</b><br>${esc(fb.fix)}</div>${fb.sentence?`<div class="note">다시 읽을 문장</div><div class="reading" style="font-size:17px">${esc(fb.sentence)}</div>`:""}<div class="note">${saved ? `${esc(D)} 기록으로 저장됨 (같은 날 다시 하면 덮어씀)` : "저장하지 못했습니다 — 저장 공간이 꽉 찼거나 비공개 브라우징일 수 있습니다."}</div></div>`;
+  html += `<div class="block"><span class="label">측정치</span><div class="metrics">${m.join("")}</div>`;
+  if (res.speechSec != null){
+    const T = res.speechSec;
+    html += `<span class="label">쉼 위치 (주황 = 250ms 이상 쉼)</span><div class="timeline">${res.sounding.map(s=>`<span class="sp" style="left:${s.t/T*100}%;width:${s.d/T*100}%"></span>`).join("")}${res.pauses.map(p=>`<span class="pa" style="left:${p.t/T*100}%;width:${Math.max(.4,p.d/T*100)}%"></span>`).join("")}</div><div class="note">${esc(pausePattern(res))} · 발화 ${T.toFixed(1)}초</div>`;
+  }
+  html += `</div>`;
+  if (res.ops) html += `<div class="block"><span class="label">받아쓰기 대조 (빨강 = 잘못 들린 단어)</span><div class="diff">${res.ops.filter(o=>o.t!=="ins").map(o => o.t==="eq" ? `<span class="ok">${esc(o.r)}</span>` : `<span class="x">${esc(o.r)}</span><span class="got">→${esc(o.h || "(빠짐)")}</span>`).join(" ")}</div></div>`;
+  else html += `<div class="block note">받아쓰기가 없어 인식률은 빠졌습니다. 아래 칸에서 넣을 수 있습니다.</div>`;
+  $("result").innerHTML = html;
+}
+
+function ruleFeedback(res){
+  const r = news(), verdict = [];
+  if (isFinite(res.contrastDb) && res.contrastDb < 12) verdict.push("강약 대비가 작아 박자가 고릅니다(한국어식 균등 박자 경향)");
+  if (isFinite(res.pitchSt) && res.pitchSt < 5) verdict.push("음높이 폭이 좁아 억양이 단조롭습니다");
+  if (res.pauses){ const p=res.pauses.length, s=res.slashes||1; if (p < s*0.4) verdict.push("쉼 없이 몰아붙였습니다"); else if (p > s*1.6) verdict.push("너무 자주 끊었습니다"); }
+  if (res.wpm != null && res.wpm > 170) verdict.push("말이 빠릅니다");
+  if (res.recog != null && res.recog < 90) verdict.push(`인식률 ${res.recog.toFixed(0)}%로 처음 듣는 사람이 놓치는 단어가 있습니다`);
+  const sentences = (r && r.plain || "").split(/\n+|(?<=[.!?])\s+/).filter(Boolean);
+  let fix, sentence = sentences[0] || "";
+  const nuc = ((r && r.marked) || "").match(/\*\*([^*]+)\*\*/);
+  if (verdict.some(v => v.includes("강약") || v.includes("단조"))) fix = `표시본 첫 문장에서 대문자 음절만 크고 길게, 회색은 작고 빠르게.${nuc ? ` 핵강세 '${nuc[1].toLowerCase()}'에서 음을 한 번 확실히 올렸다 내리기.` : ""}`;
+  else if (verdict.some(v => v.includes("몰아") || v.includes("끊었"))) fix = "표시본의 / 위치에서만 쉬기. / 사이는 한 단어처럼 이어 읽기.";
+  else if (res.missed && res.missed.length){ const w = res.missed[0].w; fix = `잘못 들린 '${w}' — 강세 음절을 확인하고 그 단어가 든 문장을 세 번 녹음해 비교하기.`; sentence = sentences.find(s => norm(s).includes(w)) || sentence; }
+  else fix = "지금 상태 유지. 말속도를 10wpm 올려도 인식률이 유지되는지 확인.";
+  return { verdict: verdict.length ? verdict.join(". ") + "." : "측정치상 큰 문제는 없습니다.", fix, sentence };
+}
+
+/* ---------- records (localStorage) ---------- */
+function loadRecords(){ try { const a = JSON.parse(localStorage.getItem(RKEY) || "[]"); return Array.isArray(a) ? a.sort((a,b) => b.date.localeCompare(a.date)) : []; } catch(e){ return []; } }
+function persist(){ localStorage.setItem(RKEY, JSON.stringify(records)); }
+function saveRecord(res){
+  const n = v => (typeof v === "number" && isFinite(v)) ? v : null;
+  const doc = {
+    date: res.date, topic: res.topic,
+    recog: n(res.recog) != null ? +res.recog.toFixed(1) : null,
+    wpm: n(res.wpm) != null ? Math.round(res.wpm) : null,
+    pitchSt: n(res.pitchSt) != null ? +res.pitchSt.toFixed(1) : null,
+    contrastDb: n(res.contrastDb) != null ? +res.contrastDb.toFixed(1) : null,
+    fix: res.fb.fix, verdict: res.fb.verdict,
+    missed: (res.missed || []).map(m => m.w + "→" + (m.got || "(빠짐)")).join(", "),
+    memo: pausePattern(res), savedAt: new Date().toISOString()
+  };
+  try {
+    records = records.filter(x => x.date !== doc.date); records.push(doc);
+    records.sort((a,b) => b.date.localeCompare(a.date));
+    persist(); renderHist(); return true;
+  } catch(e){ records = loadRecords(); return false; }
+}
+function renderHist(){
+  $("histEmpty").hidden = records.length > 0;
+  $("histBody").innerHTML = records.map(x => `<tr><td>${esc(x.date)}</td><td>${fmt(x.recog,0)}</td><td>${fmt(x.wpm,0)}</td><td>${fmt(x.pitchSt)}</td><td>${fmt(x.contrastDb)}</td></tr>`).join("");
+  renderLastFix();
+  if (!$("tab-hist").hidden) drawSpark();
+}
+function drawSpark(){
+  const cv = $("spark"), ctx = cv.getContext("2d"), W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  const cs = getComputedStyle(document.documentElement);
+  const ink = cs.getPropertyValue("--muted").trim(), acc = cs.getPropertyValue("--accent").trim(), line = cs.getPropertyValue("--line").trim();
+  const pts = records.slice(0,30).reverse();
+  ctx.font = "20px -apple-system, sans-serif"; ctx.fillStyle = ink;
+  if (pts.length < 2){ ctx.fillText("기록이 2회 이상 쌓이면 추이가 그려집니다.", 12, H/2); return; }
+  const pad = {l:44, r:12, t:12, b:28}, y = v => pad.t + (1 - v/100)*(H-pad.t-pad.b), xp = i => pad.l + i*(W-pad.l-pad.r)/(pts.length-1);
+  ctx.strokeStyle = line; ctx.lineWidth = 1;
+  [50,75,100].forEach(v => { ctx.beginPath(); ctx.moveTo(pad.l, y(v)); ctx.lineTo(W-pad.r, y(v)); ctx.stroke(); ctx.fillText(String(v), 4, y(v)+6); });
+  const series = (key, scale, dash, color) => { ctx.setLineDash(dash); ctx.strokeStyle = color; ctx.lineWidth = 3; ctx.beginPath(); let st=false; pts.forEach((p,i) => { const v = p[key]; if (typeof v !== "number") return; const yy = y(Math.min(100, v*scale)); if (!st){ ctx.moveTo(xp(i), yy); st=true; } else ctx.lineTo(xp(i), yy); }); ctx.stroke(); ctx.setLineDash([]); };
+  series("recog", 1, [], acc); series("contrastDb", 5, [8,6], ink);
+  ctx.fillStyle = ink; ctx.fillText(pts[0].date.slice(5), pad.l, H-6); const lt = pts[pts.length-1].date.slice(5); ctx.fillText(lt, W-pad.r-ctx.measureText(lt).width, H-6);
+}
+$("expBtn").addEventListener("click", async () => {
+  const blob = new Blob([JSON.stringify(records, null, 1)], {type:"application/json"});
+  const name = `발음기록_${new Date().toISOString().slice(0,10)}.json`;
+  try {
+    const file = new File([blob], name, {type:"application/json"});
+    if (navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file]}); $("bakNote").textContent = "내보냈습니다."; return; }
+  } catch(e){ if (e && e.name === "AbortError") return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+});
+$("impFile").addEventListener("change", async () => {
+  const f = $("impFile").files[0]; if (!f) return;
+  try {
+    const arr = JSON.parse(await f.text()); if (!Array.isArray(arr)) throw 0;
+    const byDate = new Map(records.map(r => [r.date, r]));
+    arr.filter(r => r && /^\d{4}-\d{2}-\d{2}$/.test(r.date)).forEach(r => { if (!byDate.has(r.date)) byDate.set(r.date, r); });
+    records = [...byDate.values()].sort((a,b) => b.date.localeCompare(a.date)); persist(); renderHist();
+    $("bakNote").textContent = `가져왔습니다 (총 ${records.length}건, 같은 날짜는 이 기기 기록 유지).`;
+  } catch(e){ $("bakNote").textContent = "가져오지 못했습니다 — 이 앱에서 내보낸 json 파일인지 확인하세요."; }
+  $("impFile").value = "";
+});
+
+/* ---------- recorder ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+let rec = null, stream = null, chunks = [], t0 = 0, timer = null, recog = null, recogText = "", recogPartial = "", recogWant = false, recogEnded = null;
+const recMime = () => { try { for (const m of ["audio/mp4","audio/webm;codecs=opus","audio/webm"]) if (window.MediaRecorder && MediaRecorder.isTypeSupported(m)) return m; } catch(e){} return ""; };
+const fmtT = ms => { const s = Math.floor(ms/1000); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+function setUI(on){
+  $("recBtn").classList.toggle("on", on);
+  $("recBtn").textContent = on ? "■ 정지" : "● 녹음";
+  clearInterval(timer);
+  if (on){ t0 = Date.now(); $("recTime").textContent = "0:00"; timer = setInterval(() => $("recTime").textContent = fmtT(Date.now()-t0), 500); }
+}
+function micWhy(e){
+  const n = e && e.name || "";
+  if (n === "NotAllowedError" || n === "SecurityError") return "마이크 권한이 꺼져 있습니다. 설정 > Safari(또는 이 앱) > 마이크 허용 후 다시 누르세요";
+  if (n === "NotFoundError") return "마이크를 찾지 못했습니다";
+  if (n === "NotReadableError") return "다른 앱이 마이크를 쓰고 있습니다(통화·음성 메모 종료 후 다시)";
+  return "마이크를 열지 못했습니다" + (n ? " [" + n + "]" : "");
+}
+function startRecog(){
+  recogText = ""; recogPartial = ""; recog = null; recogEnded = null;
+  if (!SR || !opts.dict) return;
+  try {
+    recog = new SR(); recog.lang = "en-US"; recog.continuous = true; recog.interimResults = true;
+    recogWant = true;
+    recog.onresult = ev => {
+      let part = "";
+      for (let i = ev.resultIndex; i < ev.results.length; i++){
+        const t = ev.results[i][0].transcript;
+        if (ev.results[i].isFinal) recogText += " " + t; else part += t;
+      }
+      recogPartial = part;
+      $("recLive").hidden = false; $("recLive").textContent = (recogText + " " + part).trim().slice(-140);
+    };
+    recog.onerror = ev => { if (ev.error === "not-allowed" || ev.error === "service-not-allowed" || ev.error === "audio-capture") recogWant = false; };
+    recog.onend = () => {
+      if (recogPartial){ recogText += " " + recogPartial; recogPartial = ""; }
+      if (recogWant && $("recBtn").classList.contains("on")){ try { recog.start(); return; } catch(e){} }
+      if (recogEnded) recogEnded();
+    };
+    recog.start();
+  } catch(e){ recog = null; }
+}
+$("recBtn").addEventListener("click", async () => {
+  if ($("recBtn").classList.contains("on")){ stopRec(); return; }
+  if (!news()){ $("recStatus").textContent = "원고가 아직 없습니다."; return; }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder){
+    $("recStatus").textContent = "이 화면은 녹음을 지원하지 않습니다. Safari로 열어 홈 화면에 추가하거나 '파일로 평가'를 쓰세요."; return;
+  }
+  chunks = []; $("dict").value = ""; $("recLive").hidden = true; $("recLive").textContent = "";
+  setUI(true);
+  $("recStatus").textContent = "마이크 여는 중…";
+  startRecog();   // must start straight from the tap (iOS)
+  let gum;
+  try { gum = navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false, noiseSuppression:false, autoGainControl:false}}); }
+  catch(e){ gum = Promise.reject(e); }
+  try { stream = await gum; }
+  catch(e){ recogWant = false; try { recog && recog.abort(); } catch(_){} setUI(false); $("recStatus").textContent = micWhy(e) + "."; return; }
+  const mt = recMime();
+  try { rec = mt ? new MediaRecorder(stream, {mimeType: mt}) : new MediaRecorder(stream); }
+  catch(e){ setUI(false); stream.getTracks().forEach(t => t.stop()); $("recStatus").textContent = "녹음기를 시작하지 못했습니다."; return; }
+  rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+  rec.start(1000);
+  $("recStatus").textContent = "녹음 중 — 원고를 끝까지 읽고 ■ 정지." + (recog ? " (받아쓰기 동시 진행)" : "");
+});
+async function stopRec(){
+  setUI(false);
+  $("recStatus").textContent = "마무리 중…";
+  recogWant = false;
+  const waits = [];
+  if (rec && rec.state !== "inactive") waits.push(new Promise(r => { rec.onstop = () => r(); try { rec.stop(); } catch(e){ r(); } }));
+  if (recog) waits.push(new Promise(r => { recogEnded = r; try { recog.stop(); } catch(e){ r(); } setTimeout(r, 2500); }));
+  await Promise.all(waits);
+  if (stream) stream.getTracks().forEach(t => t.stop()); stream = null;
+  const type = (rec && rec.mimeType) || recMime() || "audio/mp4";
+  const blob = chunks.length ? new Blob(chunks, {type}) : null;
+  rec = null;
+  lastAudio = blob;
+  const text = recogText.trim();
+  $("dict").value = text;
+  $("recLive").hidden = true;
+  if (!blob && !text){ $("recStatus").textContent = "녹음된 것이 없습니다. 다시 눌러 주세요."; return; }
+  $("recStatus").textContent = "평가 중…";
+  evaluate(blob, text);
+}
+$("audioFile").addEventListener("change", () => {
+  const f = $("audioFile").files[0]; if (!f) return;
+  lastAudio = f; $("dict").value = "";
+  $("recStatus").textContent = `${f.name} 평가 중…`;
+  evaluate(f, "");
+  $("audioFile").value = "";
+});
+
+/* ---------- data ---------- */
+async function getJSON(url){
+  const r = await fetch(url, {cache:"no-cache"});
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+async function loadDate(date){
+  try { current = await getJSON(`scripts/${date}.json`); }
+  catch(e){ current = null; $("topicMeta").textContent = "원고를 불러오지 못했습니다. 네트워크를 확인하세요."; }
+  renderScript();
+}
+$("dateSel").addEventListener("change", () => loadDate($("dateSel").value));
+(async () => {
+  renderHist();
+  try {
+    const idx = await getJSON("scripts/index.json");
+    index = (idx.dates || []).slice().sort().reverse();
+  } catch(e){ $("topicMeta").textContent = "원고 목록을 불러오지 못했습니다. 네트워크를 확인하세요."; renderScript(); return; }
+  $("dateSel").innerHTML = index.length ? index.map(d => `<option value="${esc(d)}">${esc(d.slice(5).replace("-","/"))}</option>`).join("") : "<option>원고 없음</option>";
+  if (index[0]) loadDate(index[0]); else renderScript();
+})();
+})();
+</script>
+</body>
+</html>
