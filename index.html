@@ -347,9 +347,20 @@ function ttsStop(){
   try { if (synth.speaking || synth.pending) synth.cancel(); } catch(e){}
   $("listenAll").textContent = "원고 듣기";
 }
-// iOS Safari: speak() right after cancel() is often dropped, and long utterances stall — so wait a tick and speak one sentence at a time.
+// iOS: speech is allowed only if the first speak() runs inside the tap itself (no timer before it).
+// So: unlock the engine with a silent utterance on the first touch, speak at once when idle,
+// and only wait a beat when something was playing (speak() right after cancel() is often dropped).
+let ttsUnlocked = false;
+function ttsUnlock(){
+  if (ttsUnlocked || !synth) return;
+  ttsUnlocked = true;
+  try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; u.lang = "en-US"; synth.speak(u); } catch(e){}
+}
+["touchend","click"].forEach(ev => document.addEventListener(ev, ttsUnlock, {capture: true, passive: true}));
 function say(text, rate, whole){
   if (!synth) return;
+  ttsUnlock();
+  const busy = synth.speaking || synth.pending;
   ttsStop();
   const gen = ttsGen;
   const parts = whole ? (text.match(/[^.!?\n]+[.!?]*/g) || []).map(t => t.trim()).filter(t => /[a-z0-9]/i.test(t)) : [text];
@@ -369,8 +380,12 @@ function say(text, rate, whole){
     ttsKeep.push(u); // keep a reference: Safari can garbage-collect utterances and skip onend
     try { synth.resume(); synth.speak(u); } catch(e){ ttsMsg("이 브라우저는 음성 읽기를 지원하지 않습니다."); }
   };
-  setTimeout(next, 120);
-  ttsTimer = setTimeout(() => { if (gen === ttsGen && !started) ttsMsg("소리가 안 나면: 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. (설정 → 손쉬운 사용 → 읽기 및 말하기에서 영어 음성 확인)"); }, 2500);
+  if (busy) setTimeout(next, 150); else next();
+  ttsTimer = setTimeout(() => {
+    if (gen !== ttsGen || started) return;
+    let n = 0; try { n = synth.getVoices().filter(v => /^en/i.test(v.lang)).length; } catch(e){}
+    ttsMsg(`소리가 시작되지 않았습니다 [영어 음성 ${n}개 · 재생중 ${synth.speaking ? "예" : "아니오"}]. 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. 그래도 안 되면 이 문구를 그대로 알려 주세요.`);
+  }, 2500);
 }
 if (synth && typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", () => {});
 if (!synth){ $("listenAll").hidden = true; $("quizPlay").disabled = true; }
