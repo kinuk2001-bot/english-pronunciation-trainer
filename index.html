@@ -127,6 +127,7 @@ canvas.spark{width:100%;height:120px;display:block}
       </div>
       <button class="btn" id="listenAll">원고 듣기</button>
     </div>
+    <div class="note" id="ttsMsg" hidden></div>
     <div class="reading marked" id="reading"></div>
     <div class="note" id="legend">굵은 글씨 = 문장 강세 · 주황 밑줄 = 핵강세 · <span style="color:var(--accent);font-weight:700">/</span> = 끊어 읽기 · 회색 = 약하게</div>
   </div>
@@ -299,12 +300,43 @@ function renderScript(){
 /* ---------- speech synthesis ---------- */
 const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
 function enVoice(){ try { const vs = synth.getVoices(); return vs.find(v => v.lang === "en-US" && /Samantha|Alex|Ava|Allison/i.test(v.name)) || vs.find(v => /en-US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null; } catch(e){ return null; } }
-function say(text, rate){
-  if (!synth) return;
-  try { synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; const v = enVoice(); if (v) u.voice = v; u.rate = rate || 0.9; synth.speak(u); } catch(e){}
+let ttsQueue = [], ttsKeep = [], ttsTimer = null, ttsGen = 0;
+function ttsMsg(t){ const m = $("ttsMsg"); if (!m) return; m.textContent = t || ""; m.hidden = !t; }
+function ttsStop(){
+  ttsGen++; ttsQueue = []; clearTimeout(ttsTimer);
+  try { if (synth.speaking || synth.pending) synth.cancel(); } catch(e){}
+  $("listenAll").textContent = "원고 듣기";
 }
+// iOS Safari: speak() right after cancel() is often dropped, and long utterances stall — so wait a tick and speak one sentence at a time.
+function say(text, rate, whole){
+  if (!synth) return;
+  ttsStop();
+  const gen = ttsGen;
+  const parts = whole ? (text.match(/[^.!?\n]+[.!?]*/g) || []).map(t => t.trim()).filter(t => /[a-z0-9]/i.test(t)) : [text];
+  ttsQueue = parts; ttsKeep = [];
+  if (whole) $("listenAll").textContent = "멈춤";
+  let started = false;
+  const next = () => {
+    if (gen !== ttsGen) return;
+    const t = ttsQueue.shift();
+    if (!t){ if (whole) $("listenAll").textContent = "원고 듣기"; return; }
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = "en-US"; const v = enVoice(); if (v) u.voice = v; u.rate = rate || 0.9;
+    u.onstart = () => { started = true; ttsMsg(""); };
+    u.onend = () => setTimeout(next, 60);
+    u.onerror = ev => { if (ev && ev.error !== "interrupted" && ev.error !== "canceled") ttsMsg("음성 재생 오류: " + ev.error); setTimeout(next, 60); };
+    ttsKeep.push(u); // keep a reference: Safari can garbage-collect utterances and skip onend
+    try { synth.resume(); synth.speak(u); } catch(e){ ttsMsg("이 브라우저는 음성 읽기를 지원하지 않습니다."); }
+  };
+  setTimeout(next, 120);
+  ttsTimer = setTimeout(() => { if (gen === ttsGen && !started) ttsMsg("소리가 안 나면: 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. (설정 → 손쉬운 사용 → 읽기 및 말하기에서 영어 음성 확인)"); }, 2500);
+}
+if (synth && typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", () => {});
 if (!synth){ $("listenAll").hidden = true; $("quizPlay").disabled = true; }
-$("listenAll").addEventListener("click", () => { const r = news(); if (r) say(r.plain, 0.9); });
+$("listenAll").addEventListener("click", () => {
+  if ($("listenAll").textContent === "멈춤"){ ttsStop(); return; }
+  const r = news(); if (r) say(r.plain, 0.9, true);
+});
 
 /* ---------- sound pairs ---------- */
 let quiz = {n:0, ok:0, cur:null};

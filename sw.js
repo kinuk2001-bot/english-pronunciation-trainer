@@ -1,5 +1,5 @@
 // App shell: cache-first with background refresh. Scripts: network-first, cached for offline.
-const CACHE = "ept-v1";
+const CACHE = "ept-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
