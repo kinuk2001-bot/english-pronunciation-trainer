@@ -144,7 +144,7 @@ canvas.spark{width:100%;height:120px;display:block}
         <button id="vMarked" aria-pressed="true">표시본</button>
         <button id="vPlain" aria-pressed="false">평문</button>
       </div>
-      <button class="btn" id="listenAll">원고 듣기</button>
+      <span style="display:flex;gap:6px"><button class="btn" id="sndTest" title="소리 점검">🔔</button><button class="btn" id="listenAll">원고 듣기</button></span>
     </div>
     <div class="note" id="ttsMsg" hidden></div>
     <div class="reading marked" id="reading"></div>
@@ -337,7 +337,7 @@ function renderScript(){
 }
 
 /* ---------- speech synthesis ---------- */
-const BUILD = "b1207c";
+const BUILD = "b1207d";
 const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
 function enVoice(){ try { const vs = synth.getVoices(); return vs.find(v => v.lang === "en-US" && /Samantha|Alex|Ava|Allison/i.test(v.name)) || vs.find(v => /en-US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null; } catch(e){ return null; } }
 let ttsQueue = [], ttsKeep = [], ttsTimer = null, ttsGen = 0;
@@ -356,8 +356,11 @@ function ttsStop(){
 const ttsLog = [];
 function tlog(s){ ttsLog.push(s); if (ttsLog.length > 8) ttsLog.shift(); }
 let keepAlive = null;
+function audioMode(t){ try { if (navigator.audioSession) navigator.audioSession.type = t; } catch(e){ tlog("as-err:" + t); } }
 function audioPlayback(){
-  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch(e){ tlog("as-err"); }
+  if ($("recBtn").classList.contains("on")) return;
+  audioMode("playback");
+  if (navigator.audioSession) return;   // the session API already lifts the silent switch; skip the silent-audio trick
   try {
     if (!keepAlive){
       // 0.5 s of silence, 8 kHz mono 8-bit WAV
@@ -372,6 +375,10 @@ function audioPlayback(){
     const pr = keepAlive.play(); if (pr && pr.catch) pr.catch(e => tlog("aud:" + e.name));
   } catch(e){ tlog("aud-err"); }
 }
+function diag(){
+  let n = 0; try { n = synth.getVoices().filter(v => /^en/i.test(v.lang)).length; } catch(e){}
+  return `${BUILD} · 영어음성 ${n} · 재생중 ${synth.speaking ? "Y" : "N"}/${synth.pending ? "Y" : "N"} · ${navigator.audioSession ? "AS:" + navigator.audioSession.type : "noAS"} · iOS ${(navigator.userAgent.match(/OS (\d+_\d+)/) || [,"?"])[1]} · ${navigator.standalone ? "홈앱" : "사파리"} · ${ttsLog.join(",")}`;
+}
 function say(text, rate, whole){
   if (!synth) return;
   audioPlayback();
@@ -385,11 +392,11 @@ function say(text, rate, whole){
   const next = () => {
     if (gen !== ttsGen) return;
     const t = ttsQueue.shift();
-    if (!t){ if (whole) $("listenAll").textContent = "원고 듣기"; if (keepAlive) keepAlive.pause(); return; }
+    if (!t){ if (whole) $("listenAll").textContent = "원고 듣기"; if (keepAlive) keepAlive.pause(); ttsMsg(""); return; }
     const u = new SpeechSynthesisUtterance(t);
     u.lang = "en-US"; u.rate = rate || 0.9; u.volume = 1;
     if (!IS_IOS){ const v = enVoice(); if (v) u.voice = v; }   // iOS: let the system pick — a chosen (undownloaded) voice can come out silent
-    u.onstart = () => { started = true; tlog("start"); ttsMsg(""); };
+    u.onstart = () => { if (!started) ttsMsg(`읽는 중… 소리가 안 들리면 옆 볼륨 버튼(+)을 여러 번 누르세요. 그래도 무음이면 이 줄을 알려 주세요 → [${diag()}]`); started = true; tlog("start"); };
     u.onend = () => { tlog("end"); setTimeout(next, 60); };
     u.onerror = ev => { tlog("err:" + (ev && ev.error)); if (ev && ev.error !== "interrupted" && ev.error !== "canceled") ttsMsg("음성 재생 오류: " + ev.error); setTimeout(next, 60); };
     ttsKeep.push(u);
@@ -400,11 +407,24 @@ function say(text, rate, whole){
   ttsTimer = setTimeout(() => {
     if (gen !== ttsGen || started) return;
     let n = 0; try { n = synth.getVoices().filter(v => /^en/i.test(v.lang)).length; } catch(e){}
-    ttsMsg(`소리가 시작되지 않았습니다. 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. 그래도 안 되면 이 줄을 그대로 알려 주세요 → [${BUILD} · 영어음성 ${n} · 재생중 ${synth.speaking ? "Y" : "N"}/${synth.pending ? "Y" : "N"} · ${navigator.audioSession ? "AS" : "noAS"} · ${(navigator.userAgent.match(/OS (\d+_\d+)/) || [,"?"])[1]} · ${navigator.standalone ? "홈앱" : "사파리"} · ${ttsLog.join(",")}]`);
+    ttsMsg(`소리가 시작되지 않았습니다. 이 줄을 그대로 알려 주세요 → [${diag()}]`);
   }, 2500);
 }
 if (synth && typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", () => {});
 if (!synth){ $("listenAll").hidden = true; $("quizPlay").disabled = true; }
+$("sndTest").addEventListener("click", () => {
+  audioMode("playback");
+  const n = 3200, b = new Uint8Array(44 + n), dv = new DataView(b.buffer);
+  const s = (o, t) => [...t].forEach((c, i) => b[o + i] = c.charCodeAt(0));
+  s(0, "RIFF"); dv.setUint32(4, 36 + n, true); s(8, "WAVEfmt "); dv.setUint32(16, 16, true);
+  dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true);
+  dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); s(36, "data"); dv.setUint32(40, n, true);
+  for (let i = 0; i < n; i++) b[44 + i] = 128 + Math.round(90 * Math.sin(2 * Math.PI * 660 * i / 8000));
+  const a = new Audio(URL.createObjectURL(new Blob([b], {type: "audio/wav"})));
+  const pr = a.play(); if (pr && pr.catch) pr.catch(e => tlog("beep:" + e.name));
+  say("Hello. This is a sound check.", 0.9, false);
+  ttsMsg("삐 소리 → 'Hello, this is a sound check' 순서로 나와야 합니다. 삐도 안 들리면 폰 볼륨 문제, 삐만 들리면 음성 문제입니다.");
+});
 $("listenAll").addEventListener("click", () => {
   if ($("listenAll").textContent === "멈춤"){ ttsStop(); if (keepAlive) keepAlive.pause(); return; }
   const r = news(); if (r) say(r.plain, 0.9, true);
@@ -742,12 +762,14 @@ $("recBtn").addEventListener("click", async () => {
   chunks = []; $("dict").value = ""; $("recLive").hidden = true; $("recLive").textContent = "";
   setUI(true);
   $("recStatus").textContent = "마이크 여는 중…";
+  if (synth) ttsStop(); if (keepAlive) keepAlive.pause();
+  audioMode("play-and-record");   // "playback" (set by 원고 듣기) makes Safari refuse the mic with InvalidStateError
   startRecog();   // must start straight from the tap (iOS)
   let gum;
   try { gum = navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false, noiseSuppression:false, autoGainControl:false}}); }
   catch(e){ gum = Promise.reject(e); }
   try { stream = await gum; }
-  catch(e){ recogWant = false; try { recog && recog.abort(); } catch(_){} setUI(false); $("recStatus").textContent = micWhy(e) + "."; return; }
+  catch(e){ recogWant = false; try { recog && recog.abort(); } catch(_){} setUI(false); audioMode("auto"); $("recStatus").textContent = micWhy(e) + ". 한 번 더 눌러 보세요."; return; }
   const mt = recMime();
   try { rec = mt ? new MediaRecorder(stream, {mimeType: mt}) : new MediaRecorder(stream); }
   catch(e){ setUI(false); stream.getTracks().forEach(t => t.stop()); $("recStatus").textContent = "녹음기를 시작하지 못했습니다."; return; }
@@ -764,6 +786,7 @@ async function stopRec(){
   if (recog) waits.push(new Promise(r => { recogEnded = r; try { recog.stop(); } catch(e){ r(); } setTimeout(r, 2500); }));
   await Promise.all(waits);
   if (stream) stream.getTracks().forEach(t => t.stop()); stream = null;
+  audioMode("auto");
   const type = (rec && rec.mimeType) || recMime() || "audio/mp4";
   const blob = chunks.length ? new Blob(chunks, {type}) : null;
   rec = null;
