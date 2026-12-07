@@ -46,6 +46,8 @@ h2{font-size:15px;margin:0}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{font:inherit;font-size:13px;padding:6px 12px;border:0;background:var(--surface);color:var(--muted)}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.kindseg{align-self:flex-start}
+.kindseg button{font-size:15px;font-weight:700;padding:8px 18px}
 .reading{font-size:19px;line-height:1.9;overflow-wrap:anywhere}
 .reading.marked .sent{display:block;margin-bottom:10px}
 .reading .w{color:var(--weak)}
@@ -118,6 +120,10 @@ canvas.spark{width:100%;height:120px;display:block}
 <main>
 <section class="panel" id="tab-read">
   <div class="fix" id="lastFix" hidden></div>
+  <div class="seg kindseg" id="kindSeg" role="group" aria-label="원고 종류" hidden>
+    <button data-k="news" aria-pressed="true">뉴스</button>
+    <button data-k="site" aria-pressed="false">현장 업무</button>
+  </div>
   <div class="meta" id="topicMeta">원고를 불러오는 중…</div>
   <div class="block">
     <div class="titlerow">
@@ -273,7 +279,10 @@ function renderMarked(marked, plain){
 let viewMode = "marked";
 $("vMarked").addEventListener("click", () => { viewMode = "marked"; renderScript(); });
 $("vPlain").addEventListener("click", () => { viewMode = "plain"; renderScript(); });
-function news(){ return current && (current.readings || []).find(r => r.kind === "news") || (current && current.readings && current.readings[0]) || null; }
+let kind = "news";   // which reading of the day: "news" | "site"
+document.querySelectorAll("#kindSeg button").forEach(b => b.addEventListener("click", () => { kind = b.dataset.k; renderScript(); window.scrollTo(0,0); }));
+const readingOf = k => current && (current.readings || []).find(r => r.kind === k) || null;
+function news(){ return readingOf(kind) || readingOf("news") || (current && current.readings && current.readings[0]) || null; }
 
 function renderLastFix(){
   const last = records.find(r => r.fix);
@@ -288,8 +297,16 @@ function renderScript(){
     $("reading").innerHTML = '<div class="note">원고가 없습니다. 매일 21:30 이후 새 원고가 들어옵니다.</div>';
     $("vocab").innerHTML = ""; $("summary").textContent = ""; return;
   }
-  const src = current.source || {}, u = safeUrl(src.url);
-  $("topicMeta").innerHTML = `<b>${esc(current.topic)}</b><br>출처: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(src.title || u)}</a>` : esc(src.title)} · ${norm(r.plain).length}단어`;
+  const hasSite = !!readingOf("site");
+  $("kindSeg").hidden = !hasSite;
+  if (!hasSite && kind === "site") kind = "news";
+  document.querySelectorAll("#kindSeg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === (r.kind || "news"))));
+  if (r.kind === "site"){
+    $("topicMeta").innerHTML = `<b>현장 업무 · ${esc(r.scene || "")}</b><br>${esc(r.situation || "")}${r.situation ? " · " : ""}${norm(r.plain).length}단어`;
+  } else {
+    const src = current.source || {}, u = safeUrl(src.url);
+    $("topicMeta").innerHTML = `<b>${esc(current.topic)}</b><br>출처: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(src.title || u)}</a>` : esc(src.title)} · ${norm(r.plain).length}단어`;
+  }
   $("reading").className = "reading " + (viewMode === "marked" ? "marked" : "");
   $("reading").innerHTML = viewMode === "marked" ? renderMarked(r.marked || "", r.plain || "") : esc(r.plain);
   $("legend").hidden = viewMode !== "marked";
@@ -482,7 +499,7 @@ async function evaluate(audio, dictText){
   $("resultEmpty").hidden = true;
   $("result").hidden = false; $("result").innerHTML = '<div class="block note" id="prog">분석 중…</div>';
   const ref = norm(r.plain);
-  const res = { date: current.date, topic: current.topic || "", words: ref.length };
+  const res = { date: current.date, kind: r.kind || "news", topic: r.kind === "site" ? "현장: " + (r.scene || "") : (current.topic || ""), words: ref.length };
   try {
     if (dictText){
       const ops = align(ref, norm(dictText));
@@ -565,7 +582,7 @@ function persist(){ localStorage.setItem(RKEY, JSON.stringify(records)); }
 function saveRecord(res){
   const n = v => (typeof v === "number" && isFinite(v)) ? v : null;
   const doc = {
-    date: res.date, topic: res.topic,
+    date: res.date, kind: res.kind, topic: res.topic,
     recog: n(res.recog) != null ? +res.recog.toFixed(1) : null,
     wpm: n(res.wpm) != null ? Math.round(res.wpm) : null,
     pitchSt: n(res.pitchSt) != null ? +res.pitchSt.toFixed(1) : null,
@@ -575,14 +592,14 @@ function saveRecord(res){
     memo: pausePattern(res), savedAt: new Date().toISOString()
   };
   try {
-    records = records.filter(x => x.date !== doc.date); records.push(doc);
+    records = records.filter(x => !(x.date === doc.date && (x.kind || "news") === doc.kind)); records.push(doc);
     records.sort((a,b) => b.date.localeCompare(a.date));
     persist(); renderHist(); return true;
   } catch(e){ records = loadRecords(); return false; }
 }
 function renderHist(){
   $("histEmpty").hidden = records.length > 0;
-  $("histBody").innerHTML = records.map(x => `<tr><td>${esc(x.date)}</td><td>${fmt(x.recog,0)}</td><td>${fmt(x.wpm,0)}</td><td>${fmt(x.pitchSt)}</td><td>${fmt(x.contrastDb)}</td></tr>`).join("");
+  $("histBody").innerHTML = records.map(x => `<tr><td>${esc(x.date)}${x.kind === "site" ? " 현장" : ""}</td><td>${fmt(x.recog,0)}</td><td>${fmt(x.wpm,0)}</td><td>${fmt(x.pitchSt)}</td><td>${fmt(x.contrastDb)}</td></tr>`).join("");
   renderLastFix();
   if (!$("tab-hist").hidden) drawSpark();
 }

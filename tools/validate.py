@@ -53,6 +53,25 @@ def check(path):
             errs.append(f"{path.name}: vocab은 3개")
         if not r.get("summary"):
             errs.append(f"{path.name}: summary 없음")
+    site = [r for r in readings if r.get("kind") == "site"]
+    if len(site) > 1:
+        errs.append(f"{path.name}: kind=site reading은 하나만")
+    for r in site:
+        plain, marked = r.get("plain", ""), r.get("marked", "")
+        pw = words(plain)
+        mw = words(marked.replace("**", "").replace("/", " "))
+        if not 60 <= len(pw) <= 140:
+            errs.append(f"{path.name}: 현장 원고 {len(pw)}단어 (80~120 목표)")
+        if pw != mw:
+            i = next((i for i, (a, b) in enumerate(zip(pw, mw)) if a != b), min(len(pw), len(mw)))
+            errs.append(f"{path.name}: 현장 표시본·평문 단어 불일치 — {i}번째 근처: 평문 {pw[i:i+4]} / 표시본 {mw[i:i+4]}")
+        if re.search(r"\d", plain):
+            errs.append(f"{path.name}: 현장 평문에 숫자가 있음 — 영어 단어로 풀어 쓸 것")
+        for k in ("scene", "situation", "summary"):
+            if not r.get(k):
+                errs.append(f"{path.name}: 현장 reading에 {k} 없음")
+        if len(r.get("vocab") or []) != 3:
+            errs.append(f"{path.name}: 현장 vocab은 3개")
     sp = doc.get("soundPair") or {}
     if len(sp.get("pairs") or []) != 6:
         errs.append(f"{path.name}: soundPair.pairs는 6쌍")
