@@ -1,5 +1,5 @@
 // Page and scripts: network-first (updates show at once), cached for offline. Icons etc.: cache-first.
-const CACHE = "ept-v3";
+const CACHE = "ept-v4";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
