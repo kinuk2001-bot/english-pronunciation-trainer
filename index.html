@@ -124,6 +124,19 @@ canvas.spark{width:100%;height:120px;display:block}
     <button data-k="news" aria-pressed="true">뉴스</button>
     <button data-k="site" aria-pressed="false">현장 업무</button>
   </div>
+  <div class="block" id="siteImport" hidden>
+    <div class="btnrow">
+      <label class="btn" for="siteFile">현장 원고 파일 불러오기</label>
+      <input type="file" id="siteFile" class="sr-file" accept=".json,.txt,application/json,text/plain" multiple>
+      <button class="btn" id="sitePasteBtn">붙여넣기</button>
+      <button class="btn" id="siteDel" hidden>이 날 현장 원고 지우기</button>
+    </div>
+    <div id="sitePasteBox" hidden style="display:flex;flex-direction:column;gap:8px">
+      <textarea id="sitePaste" placeholder="텔레그램 🌙 End of day 메시지를 길게 눌러 복사 → 여기에 붙여넣기"></textarea>
+      <button class="btn primary" id="sitePasteOk">이걸로 연습하기</button>
+    </div>
+    <div class="note" id="siteNote">불러온 현장 원고는 이 iPhone 안에만 저장됩니다.</div>
+  </div>
   <div class="meta" id="topicMeta">원고를 불러오는 중…</div>
   <div class="block">
     <div class="titlerow">
@@ -282,7 +295,8 @@ $("vPlain").addEventListener("click", () => { viewMode = "plain"; renderScript()
 let kind = "news";   // which reading of the day: "news" | "site"
 document.querySelectorAll("#kindSeg button").forEach(b => b.addEventListener("click", () => { kind = b.dataset.k; renderScript(); window.scrollTo(0,0); }));
 const readingOf = k => current && (current.readings || []).find(r => r.kind === k) || null;
-function news(){ return readingOf(kind) || readingOf("news") || (current && current.readings && current.readings[0]) || null; }
+// the reading on screen — used for listening, recording and evaluation
+function news(){ return kind === "site" ? readingOf("site") : (readingOf("news") || (current && (current.readings || []).find(r => !r.kind)) || null); }
 
 function renderLastFix(){
   const last = records.find(r => r.fix);
@@ -292,24 +306,31 @@ function renderLastFix(){
 function renderScript(){
   $("vMarked").setAttribute("aria-pressed", String(viewMode === "marked"));
   $("vPlain").setAttribute("aria-pressed", String(viewMode === "plain"));
+  $("kindSeg").hidden = !current;
+  document.querySelectorAll("#kindSeg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === kind)));
+  $("siteImport").hidden = !(current && kind === "site");
+  $("siteDel").hidden = !(current && siteStore[current.date]);
   const r = news();
   if (!current || !r){
-    $("reading").innerHTML = '<div class="note">원고가 없습니다. 매일 21:30 이후 새 원고가 들어옵니다.</div>';
+    $("reading").innerHTML = kind === "site" && current
+      ? '<div class="note">이 날 현장 원고가 없습니다. 위에서 파일을 불러오거나 텔레그램 문단을 붙여넣으세요.</div>'
+      : '<div class="note">원고가 없습니다. 매일 21:30 이후 새 원고가 들어옵니다.</div>';
+    if (current && kind === "site") $("topicMeta").textContent = "현장 업무";
     $("vocab").innerHTML = ""; $("summary").textContent = ""; return;
   }
-  const hasSite = !!readingOf("site");
-  $("kindSeg").hidden = !hasSite;
-  if (!hasSite && kind === "site") kind = "news";
-  document.querySelectorAll("#kindSeg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === (r.kind || "news"))));
+  const hasMarks = !!(r.marked && r.marked.trim());
+  $("vMarked").disabled = !hasMarks;
+  const mode = hasMarks ? viewMode : "plain";
   if (r.kind === "site"){
     $("topicMeta").innerHTML = `<b>현장 업무 · ${esc(r.scene || "")}</b><br>${esc(r.situation || "")}${r.situation ? " · " : ""}${norm(r.plain).length}단어`;
   } else {
     const src = current.source || {}, u = safeUrl(src.url);
     $("topicMeta").innerHTML = `<b>${esc(current.topic)}</b><br>출처: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(src.title || u)}</a>` : esc(src.title)} · ${norm(r.plain).length}단어`;
   }
-  $("reading").className = "reading " + (viewMode === "marked" ? "marked" : "");
-  $("reading").innerHTML = viewMode === "marked" ? renderMarked(r.marked || "", r.plain || "") : esc(r.plain);
-  $("legend").hidden = viewMode !== "marked";
+  $("reading").className = "reading " + (mode === "marked" ? "marked" : "");
+  $("reading").style.whiteSpace = mode === "marked" ? "" : "pre-line";
+  $("reading").innerHTML = mode === "marked" ? renderMarked(r.marked || "", r.plain || "") : esc(r.plain);
+  $("legend").hidden = mode !== "marked";
   $("vocab").innerHTML = (r.vocab || []).map(v => `<li><b>${renderMarkedWord(v.stress || v.w || "")}</b><span class="note">${esc(v.note)}</span></li>`).join("");
   $("summary").textContent = r.summary || "";
   renderPairs();
@@ -571,7 +592,7 @@ function ruleFeedback(res){
   const nuc = ((r && r.marked) || "").match(/\*\*([^*]+)\*\*/);
   if (verdict.some(v => v.includes("강약") || v.includes("단조"))) fix = `표시본 첫 문장에서 대문자 음절만 크고 길게, 회색은 작고 빠르게.${nuc ? ` 핵강세 '${nuc[1].toLowerCase()}'에서 음을 한 번 확실히 올렸다 내리기.` : ""}`;
   else if (verdict.some(v => v.includes("몰아") || v.includes("끊었"))) fix = "표시본의 / 위치에서만 쉬기. / 사이는 한 단어처럼 이어 읽기.";
-  else if (res.missed && res.missed.length){ const w = res.missed[0].w; fix = `잘못 들린 '${w}' — 강세 음절을 확인하고 그 단어가 든 문장을 세 번 녹음해 비교하기.`; sentence = sentences.find(s => norm(s).includes(w)) || sentence; }
+  else if (res.missed && res.missed.length){ const FN = new Set("a an the and or but of to in on at for by with from as is are was were be been it its this that we our us you i he she they them his her their there here than then so if not no do does did has have had will would can could should may might must about into over under after before".split(" ")); const w = (res.missed.find(m => m.w.length > 2 && !FN.has(m.w)) || res.missed[0]).w; fix = `잘못 들린 '${w}' — 강세 음절을 확인하고 그 단어가 든 문장을 세 번 녹음해 비교하기.`; sentence = sentences.find(s => norm(s).includes(w)) || sentence; }
   else fix = "지금 상태 유지. 말속도를 10wpm 올려도 인식률이 유지되는지 확인.";
   return { verdict: verdict.length ? verdict.join(". ") + "." : "측정치상 큰 문제는 없습니다.", fix, sentence };
 }
@@ -738,19 +759,99 @@ async function getJSON(url){
   return r.json();
 }
 async function loadDate(date){
-  try { current = await getJSON(`scripts/${date}.json`); }
-  catch(e){ current = null; $("topicMeta").textContent = "원고를 불러오지 못했습니다. 네트워크를 확인하세요."; }
+  let doc = null;
+  if (index.includes(date)){ try { doc = await getJSON(`scripts/${date}.json`); } catch(e){} }
+  if (!doc && !siteStore[date]){ current = null; $("topicMeta").textContent = "원고를 불러오지 못했습니다. 네트워크를 확인하세요."; renderScript(); return; }
+  if (!doc) doc = {date, topic: "", readings: [], soundPair: null};
+  if (siteStore[date]) doc.readings = (doc.readings || []).filter(x => x.kind !== "site").concat([siteStore[date]]);   // the iPhone's own (real) site script wins
+  current = doc;
+  renderScript();
+}
+function fillDates(sel){
+  const all = [...new Set(index.concat(Object.keys(siteStore)))].sort().reverse();
+  $("dateSel").innerHTML = all.length ? all.map(d => `<option value="${esc(d)}">${esc(d.slice(5).replace("-","/"))}</option>`).join("") : "<option>원고 없음</option>";
+  const pick = sel && all.includes(sel) ? sel : all[0];
+  if (pick){ $("dateSel").value = pick; return loadDate(pick); }
   renderScript();
 }
 $("dateSel").addEventListener("change", () => loadDate($("dateSel").value));
+
+/* ---------- real site scripts (imported on this device only) ---------- */
+const SKEY = "ept.site.v1";
+let siteStore = (() => { try { const o = JSON.parse(localStorage.getItem(SKEY) || "{}"); return o && typeof o === "object" ? o : {}; } catch(e){ return {}; } })();
+function saveSite(){ localStorage.setItem(SKEY, JSON.stringify(siteStore)); }
+const todayKST = () => new Date(Date.now() + 9*3600e3).toISOString().slice(0,10);
+const toLines = t => t.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+/).join("\n");
+function parsePasted(text, fallbackDate){
+  let date = fallbackDate; const vocab = [], body = [];
+  text.split(/\r?\n/).map(s => s.trim()).filter(Boolean).forEach(l => {
+    const m = l.match(/(\d{4}-\d{2}-\d{2})/);
+    if (/end of day/i.test(l) || /^🌙/u.test(l)){ if (m) date = m[1]; return; }
+    if (/^📚/u.test(l)){
+      l.replace(/^📚\s*/u, "").split("|").forEach(p => { const [w, ...n] = p.split(/\s+[—–-]\s+/); if (w && w.trim()) vocab.push({w: w.trim(), note: n.join(" — ").trim()}); });
+      return;
+    }
+    body.push(l);
+  });
+  return {date, reading: {kind: "site", scene: "실제 현장 업무", situation: "텔레그램 End of day", plain: toLines(body.join(" ")), marked: "", vocab, summary: "", imported: true}};
+}
+function normalizeSite(o, fallbackDate){
+  const date = (o && o.date) || fallbackDate;
+  const r = o && (o.reading || (Array.isArray(o.readings) && o.readings.find(x => x && x.kind === "site")) || o);
+  if (!r || typeof r.plain !== "string" || norm(r.plain).length < 5) throw new Error("plain 없음");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "")) throw new Error("date 없음");
+  const out = {
+    kind: "site", imported: true,
+    scene: String(r.scene || "실제 현장 업무"), situation: String(r.situation || ""),
+    plain: String(r.plain), marked: typeof r.marked === "string" ? r.marked : "",
+    vocab: Array.isArray(r.vocab) ? r.vocab.slice(0, 6).map(v => ({w: String(v && v.w || ""), stress: v && v.stress ? String(v.stress) : undefined, note: String(v && v.note || "")})) : [],
+    summary: String(r.summary || "")
+  };
+  if (out.marked && norm(out.marked.replace(/\*\*/g, "").replace(/\//g, " ")).join(" ") !== norm(out.plain).join(" ")) out.marked = "";   // marks must match the words, else show plain
+  return {date, reading: out};
+}
+async function afterImport(date, msg){
+  $("siteNote").textContent = msg;
+  kind = "site";
+  await fillDates(date);
+  window.scrollTo(0,0);
+}
+$("siteFile").addEventListener("change", async () => {
+  const files = [...$("siteFile").files]; let ok = 0, last = null; const bad = [];
+  for (const f of files){
+    try {
+      const t = await f.text(); const items = [];
+      if (/^\s*[\[{]/.test(t)){ const j = JSON.parse(t); (Array.isArray(j) ? j : [j]).forEach(o => items.push(normalizeSite(o, current && current.date))); }
+      else { const it = parsePasted(t, todayKST()); if (norm(it.reading.plain).length < 5) throw 0; items.push(it); }
+      items.forEach(it => { siteStore[it.date] = it.reading; ok++; last = it.date; });
+    } catch(e){ bad.push(f.name); }
+  }
+  $("siteFile").value = "";
+  if (ok){ saveSite(); await afterImport(last, `${ok}개 불러옴` + (bad.length ? ` · 못 읽음: ${bad.join(", ")}` : "") + ". 이 iPhone 안에만 저장됩니다."); }
+  else $("siteNote").textContent = "불러오지 못했습니다" + (bad.length ? ` (${bad.join(", ")})` : "") + " — 현장 원고 json 또는 텍스트 파일인지 확인하세요.";
+});
+$("sitePasteBtn").addEventListener("click", () => { $("sitePasteBox").hidden = !$("sitePasteBox").hidden; if (!$("sitePasteBox").hidden) $("sitePaste").focus(); });
+$("sitePasteOk").addEventListener("click", async () => {
+  const it = parsePasted($("sitePaste").value, current && current.date || todayKST());
+  if (norm(it.reading.plain).length < 5){ $("siteNote").textContent = "붙여넣은 영어 문장이 없습니다."; return; }
+  siteStore[it.date] = it.reading; saveSite();
+  $("sitePaste").value = ""; $("sitePasteBox").hidden = true;
+  await afterImport(it.date, `${it.date} 현장 원고로 저장했습니다 (강세 표시 없이 평문). 이 iPhone 안에만 저장됩니다.`);
+});
+$("siteDel").addEventListener("click", async () => {
+  if (!current || !siteStore[current.date]) return;
+  const d = current.date; delete siteStore[d]; saveSite();
+  $("siteNote").textContent = `${d} 불러온 현장 원고를 지웠습니다.`;
+  await fillDates(d);
+});
+
 (async () => {
   renderHist();
   try {
     const idx = await getJSON("scripts/index.json");
     index = (idx.dates || []).slice().sort().reverse();
-  } catch(e){ $("topicMeta").textContent = "원고 목록을 불러오지 못했습니다. 네트워크를 확인하세요."; renderScript(); return; }
-  $("dateSel").innerHTML = index.length ? index.map(d => `<option value="${esc(d)}">${esc(d.slice(5).replace("-","/"))}</option>`).join("") : "<option>원고 없음</option>";
-  if (index[0]) loadDate(index[0]); else renderScript();
+  } catch(e){ $("topicMeta").textContent = "원고 목록을 불러오지 못했습니다. 네트워크를 확인하세요."; }
+  await fillDates();
 })();
 })();
 </script>

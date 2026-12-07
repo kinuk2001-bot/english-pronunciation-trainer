@@ -6,6 +6,13 @@ iPhone 홈 화면에 추가해 쓰는 영어 발음 연습 웹앱(PWA). 서버 �
 - 원고: `scripts/YYYY-MM-DD.json` + 목록 `scripts/index.json` — 매일 21:30(KST) 클라우드 예약작업이 추가
 - 검증: `python3 tools/validate.py [DATE]`
 
+## 기기 전용 현장 원고 (레포에 올리지 않음)
+
+앱 「현장 업무 → 현장 원고 파일 불러오기」로 휴대폰의 파일을 읽어 그 기기(localStorage)에만 저장한다. 같은 날짜의 레포 현장 원고보다 우선한다.
+
+- json: `{"date":"YYYY-MM-DD","scene":"…","situation":"…","plain":"…","marked":"…","vocab":[{"w":"…","stress":"…","note":"…"}],"summary":"…"}` (배열로 여러 날도 가능). `marked`가 `plain`과 단어가 다르면 평문으로 표시.
+- txt 또는 붙여넣기: 영어 문단. `End of day · YYYY-MM-DD` 줄이 있으면 그 날짜, `📚 단어 — 뜻 | 단어 — 뜻` 줄은 어휘로 읽는다.
+
 ## 원고 형식
 
 ```json
