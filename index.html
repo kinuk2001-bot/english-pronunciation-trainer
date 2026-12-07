@@ -337,6 +337,7 @@ function renderScript(){
 }
 
 /* ---------- speech synthesis ---------- */
+const BUILD = "b1207c";
 const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
 function enVoice(){ try { const vs = synth.getVoices(); return vs.find(v => v.lang === "en-US" && /Samantha|Alex|Ava|Allison/i.test(v.name)) || vs.find(v => /en-US/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null; } catch(e){ return null; } }
 let ttsQueue = [], ttsKeep = [], ttsTimer = null, ttsGen = 0;
@@ -347,19 +348,33 @@ function ttsStop(){
   try { if (synth.speaking || synth.pending) synth.cancel(); } catch(e){}
   $("listenAll").textContent = "원고 듣기";
 }
-// iOS: speech is allowed only if the first speak() runs inside the tap itself (no timer before it).
-// So: unlock the engine with a silent utterance on the first touch, speak at once when idle,
-// and only wait a beat when something was playing (speak() right after cancel() is often dropped).
-let ttsUnlocked = false;
-function ttsUnlock(){
-  if (ttsUnlocked || !synth) return;
-  ttsUnlocked = true;
-  try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; u.lang = "en-US"; synth.speak(u); } catch(e){}
+// iOS rules this code follows:
+//  - the first speak() must run synchronously inside the tap (no timer, no await before it);
+//  - the ring/silent switch mutes web speech unless the page's audio session is "playback",
+//    so set navigator.audioSession (Safari 16.4+) and start a silent <audio> loop in the same tap;
+//  - keep utterance references (Safari can GC them and skip onend); speak one sentence at a time.
+const ttsLog = [];
+function tlog(s){ ttsLog.push(s); if (ttsLog.length > 8) ttsLog.shift(); }
+let keepAlive = null;
+function audioPlayback(){
+  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch(e){ tlog("as-err"); }
+  try {
+    if (!keepAlive){
+      // 0.5 s of silence, 8 kHz mono 8-bit WAV
+      const n = 4000, b = new Uint8Array(44 + n), dv = new DataView(b.buffer);
+      const s = (o, t) => [...t].forEach((c, i) => b[o + i] = c.charCodeAt(0));
+      s(0, "RIFF"); dv.setUint32(4, 36 + n, true); s(8, "WAVEfmt "); dv.setUint32(16, 16, true);
+      dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true);
+      dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); s(36, "data"); dv.setUint32(40, n, true); b.fill(128, 44);
+      keepAlive = new Audio(URL.createObjectURL(new Blob([b], {type: "audio/wav"})));
+      keepAlive.loop = true; keepAlive.setAttribute("playsinline", "");
+    }
+    const pr = keepAlive.play(); if (pr && pr.catch) pr.catch(e => tlog("aud:" + e.name));
+  } catch(e){ tlog("aud-err"); }
 }
-["touchend","click"].forEach(ev => document.addEventListener(ev, ttsUnlock, {capture: true, passive: true}));
 function say(text, rate, whole){
   if (!synth) return;
-  ttsUnlock();
+  audioPlayback();
   const busy = synth.speaking || synth.pending;
   ttsStop();
   const gen = ttsGen;
@@ -370,27 +385,28 @@ function say(text, rate, whole){
   const next = () => {
     if (gen !== ttsGen) return;
     const t = ttsQueue.shift();
-    if (!t){ if (whole) $("listenAll").textContent = "원고 듣기"; return; }
+    if (!t){ if (whole) $("listenAll").textContent = "원고 듣기"; if (keepAlive) keepAlive.pause(); return; }
     const u = new SpeechSynthesisUtterance(t);
     u.lang = "en-US"; u.rate = rate || 0.9; u.volume = 1;
     if (!IS_IOS){ const v = enVoice(); if (v) u.voice = v; }   // iOS: let the system pick — a chosen (undownloaded) voice can come out silent
-    u.onstart = () => { started = true; ttsMsg(""); };
-    u.onend = () => setTimeout(next, 60);
-    u.onerror = ev => { if (ev && ev.error !== "interrupted" && ev.error !== "canceled") ttsMsg("음성 재생 오류: " + ev.error); setTimeout(next, 60); };
-    ttsKeep.push(u); // keep a reference: Safari can garbage-collect utterances and skip onend
-    try { synth.resume(); synth.speak(u); } catch(e){ ttsMsg("이 브라우저는 음성 읽기를 지원하지 않습니다."); }
+    u.onstart = () => { started = true; tlog("start"); ttsMsg(""); };
+    u.onend = () => { tlog("end"); setTimeout(next, 60); };
+    u.onerror = ev => { tlog("err:" + (ev && ev.error)); if (ev && ev.error !== "interrupted" && ev.error !== "canceled") ttsMsg("음성 재생 오류: " + ev.error); setTimeout(next, 60); };
+    ttsKeep.push(u);
+    try { if (synth.paused) synth.resume(); synth.speak(u); tlog("speak"); } catch(e){ tlog("speak-err"); ttsMsg("이 브라우저는 음성 읽기를 지원하지 않습니다."); }
   };
-  if (busy) setTimeout(next, 150); else next();
+  next();   // always synchronous, inside the tap
+  if (busy) setTimeout(() => { if (gen === ttsGen && !started && !synth.speaking){ tlog("retry"); ttsQueue.unshift(ttsKeep[ttsKeep.length - 1].text); next(); } }, 400);   // speak() right after cancel() can be dropped
   ttsTimer = setTimeout(() => {
     if (gen !== ttsGen || started) return;
     let n = 0; try { n = synth.getVoices().filter(v => /^en/i.test(v.lang)).length; } catch(e){}
-    ttsMsg(`소리가 시작되지 않았습니다 [영어 음성 ${n}개 · 재생중 ${synth.speaking ? "예" : "아니오"}]. 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. 그래도 안 되면 이 문구를 그대로 알려 주세요.`);
+    ttsMsg(`소리가 시작되지 않았습니다. 무음 스위치를 끄고 볼륨을 올린 뒤 다시 누르세요. 그래도 안 되면 이 줄을 그대로 알려 주세요 → [${BUILD} · 영어음성 ${n} · 재생중 ${synth.speaking ? "Y" : "N"}/${synth.pending ? "Y" : "N"} · ${navigator.audioSession ? "AS" : "noAS"} · ${(navigator.userAgent.match(/OS (\d+_\d+)/) || [,"?"])[1]} · ${navigator.standalone ? "홈앱" : "사파리"} · ${ttsLog.join(",")}]`);
   }, 2500);
 }
 if (synth && typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", () => {});
 if (!synth){ $("listenAll").hidden = true; $("quizPlay").disabled = true; }
 $("listenAll").addEventListener("click", () => {
-  if ($("listenAll").textContent === "멈춤"){ ttsStop(); return; }
+  if ($("listenAll").textContent === "멈춤"){ ttsStop(); if (keepAlive) keepAlive.pause(); return; }
   const r = news(); if (r) say(r.plain, 0.9, true);
 });
 
