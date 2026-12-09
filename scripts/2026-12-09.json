@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "topic": "미국 텍사스 AI 데이터센터 전력 합작사업 — 1단계 486MW 모듈형 가스발전+ESS, 약 23억 달러, 15년 전력구매계약",
+  "source": {
+    "title": "World Oil / Latitude Media / D Magazine, 2026-12-02~05",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "A new power project in West Texas shows how fast the demand for electricity is growing.\nOn December second, three companies announced a joint venture to power a large data center campus near Midland.\nThe first phase will supply four hundred eighty-six megawatts.\nIt will combine modular natural gas generators with battery storage.\nThe partners plan to invest about two point three billion dollars.\nAn unnamed artificial intelligence lab has signed a fifteen-year power purchase agreement.\nOne partner, an oil producer, will provide the land and the gas fuel.\nMost of the water will come from recycled oilfield sources.\nThe plant should start operating in late twenty twenty-seven.\nA grid connection of up to eight hundred megawatts could follow in twenty twenty-nine.\nFor our projects, the lesson is clear.\nPower supply is now a schedule risk, not just a design item.\nWe should confirm the source of power and the connection date before we commit to a completion date.",
+      "marked": "a NEW POWer PROJect in WEST TEXas / SHOWS how FAST the deMAND for elecTRICity / is **GROWing**.\non deCEMber SECond, / THREE COMpanies anNOUNCED a JOINT VENture / to POWer a LARGE DAta CENter **CAMpus** / near MIDland.\nthe FIRST PHASE will supPLY / FOUR HUNdred EIGHTy-SIX **MEGawatts**.\nit will comBINE MODular NATural GAS GENerators / with BATtery **STORage**.\nthe PARTners PLAN to INvest / aBOUT TWO point THREE BILlion **DOLlars**.\nan unNAMED arTIficial inTELligence LAB / has SIGNED a fifTEEN-YEAR POWer PURchase **aGREEment**.\nONE PARTner, / an OIL proDUCer, / will proVIDE the LAND / and the GAS **FUEL**.\nMOST of the WAter will COME / from reCYcled OILfield **SOURces**.\nthe PLANT should START OPerating / in LATE TWENty TWENty-**SEVen**.\na GRID conNECtion of up to EIGHT HUNdred MEGawatts / could FOLlow / in TWENty TWENty-**NINE**.\nfor our PROJects, / the LESson is **CLEAR**.\nPOWer supPLY is NOW a SCHEDule **RISK**, / NOT just a deSIGN item.\nwe should conFIRM the SOURCE of POWer / and the conNECtion DATE / beFORE we comMIT / to a comPLEtion **DATE**.",
+      "vocab": [
+        {"w": "megawatts", "stress": "MEGawatts", "note": "첫 MEG에 강세, -watts는 약하게. '메가와트' 네 박 균등 금지 — MEG-a-watts, 끝 ts는 모음 없이 '츠'"},
+        {"w": "modular", "stress": "MODular", "note": "첫 MOD에 강세(마-쥴러). 한국인은 '모듈러'로 둘째 '듈'에 힘주기 쉬움 — module(MODule)과 같은 자리"},
+        {"w": "recycled", "stress": "reCYcled", "note": "둘째 CY('사이')에 강세, re는 짧게 '리'. '리사이클드'처럼 끝 '드'에 모음을 넣지 말 것 — reSY-kld"}
+      ],
+      "summary": "12월 2일 미국 전력사·석유사·인프라 투자사가 텍사스 미들랜드 인근 AI 데이터센터 캠퍼스 전력 합작사업 발표 — 1단계 486MW(모듈형 가스발전+배터리), 약 23억 달러, 익명 AI 연구소와 15년 PPA, 2027년 말 가동 목표, 2029년 최대 800MW 계통연계 가능. 교훈: 전력 공급은 이제 설계 항목이 아니라 공정 리스크 — 준공일 약속 전에 전원과 연계 시점부터 확인."
+    },
+    {
+      "kind": "site",
+      "scene": "아침 조회·안전교육(TBM)",
+      "situation": "하천 호안 정비 현장 공무팀장이 영하의 아침 TBM에서 외국인 기술자·작업자에게 결빙 구간 통행, 굴착기 회전반경, 수변 구명조끼 착용을 지시",
+      "plain": "Good morning, everyone.\nLet's start today's toolbox meeting.\nIt was minus seven degrees last night, so the riverbank is frozen and slippery.\nPlease walk only on the marked access route, not on the slope.\nToday we will place the large rocks for the revetment on the left bank.\nThe excavator will work between station two plus one hundred and two plus one hundred eighty.\nNobody enters the swing radius.\nStay at least five meters away.\nAnyone working within two meters of the water must wear a life jacket.\nThe rescue ring and rope are next to the site office.\nIf you feel cold or tired, take a break in the heated container.\nAny questions?\nLet's have a safe day.",
+      "marked": "GOOD MORNing, / **EVeryone**.\nlet's START toDAY'S TOOLbox **MEETing**.\nit was MInus SEVen deGREES LAST NIGHT, / so the RIVerbank is **FROzen** / and SLIPpery.\nPLEASE WALK ONly on the MARKED ACcess ROUTE, / **NOT** on the SLOPE.\ntoDAY we will PLACE the LARGE ROCKS / for the reVETment / on the LEFT **BANK**.\nthe EXcavator will WORK / beTWEEN STAtion TWO plus one HUNdred / and TWO plus one HUNdred **EIGHTy**.\nNObody ENters the SWING **RAdius**.\nSTAY at LEAST FIVE METers **aWAY**.\nANyone WORKing / withIN TWO METers of the WAter / must WEAR a LIFE **JACKet**.\nthe REScue RING and ROPE / are NEXT to the SITE **OFfice**.\nif you FEEL COLD or TIRED, / take a BREAK / in the HEATed **conTAINer**.\nANy **QUEStions**?\nlet's HAVE a SAFE **DAY**.",
+      "vocab": [
+        {"w": "revetment", "stress": "reVETment", "note": "둘째 VET에 강세, re는 '리'로 약하게. '레베트먼트'처럼 첫음절에 힘주거나 v를 b로 내지 말 것 — 리VET먼트"},
+        {"w": "excavator", "stress": "EXcavator", "note": "첫 EX에 강세(EKS-kuh-vay-ter). 한국인은 '엑스카베이터'로 셋째 '베이'에 힘주기 쉬움 — 첫 박을 세게, 나머지는 빠르게"},
+        {"w": "radius", "stress": "RAdius", "note": "첫 RA('레이')에 강세 — RAY-dee-us. '라디우스'로 읽지 말 것. r은 혀끝을 입천장에 닿지 않게 말아서"}
+      ],
+      "summary": "어젯밤 영하 7도로 하천 둔치가 얼어 미끄러우니 표시된 통로로만 이동, 사면 통행 금지. 오늘 좌안 호안 사석 거치(STA 2+100~2+180) — 굴착기 회전반경 진입 금지·5m 이상 이격, 수변 2m 이내는 구명조끼 착용, 구명환·로프는 현장사무실 옆, 추우면 난방 컨테이너에서 휴식."
+    }
+  ],
+  "soundPair": {
+    "label": "r / l",
+    "tip": "r은 혀끝을 입천장 어디에도 닿지 않게 뒤로 살짝 말고 입술을 약간 둥글게 — '우r'처럼 시작. l은 혀끝을 윗니 뒤 잇몸에 확실히 붙였다 떼며 소리를 혀 양옆으로 흘림. 한국어 'ㄹ' 하나로 둘 다 내면 right가 light로 들림.",
+    "pairs": [["right", "light"], ["rock", "lock"], ["road", "load"], ["raw", "law"], ["fry", "fly"], ["correct", "collect"]],
+    "inScript": {
+      "r": ["growing", "three", "artificial", "recycled", "grid", "agreement", "risk", "riverbank", "frozen", "route", "rocks", "revetment", "radius", "rescue", "ring", "rope"],
+      "l": ["electricity", "large", "plan", "billion", "dollars", "lab", "land", "fuel", "plant", "late", "lesson", "clear", "last", "slippery", "please", "slope", "left", "life", "cold"]
+    }
+  }
+}
