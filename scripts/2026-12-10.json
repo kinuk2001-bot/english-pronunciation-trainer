@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-10",
+  "topic": "미국 암트랙, 27억 달러 서스쿼해나강 철도교 교체 본공사 착수 승인 — 1906년 교량을 4선 고정교 2개로, 2031년 말 개통 목표",
+  "source": {
+    "title": "Global Railway Review / Mass Transit / Construction Dive, 2026-12",
+    "url": "https://www.globalrailwayreview.com/amtrak-moves-susquehanna-river-bridge-replacement-into-major-construction-on-northeast-corridor/2137186.article"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Amtrak has approved major construction on a new rail bridge in Maryland.\nIt will cross the Susquehanna River on the busiest rail line in the United States.\nThe current bridge opened in nineteen oh six, so it is about one hundred twenty years old.\nThe program will replace it with two fixed bridges that carry four tracks.\nThe total cost is about two point seven billion dollars.\nFirst, crews will build a two-track bridge just west of the old one.\nThe contractor was hired in twenty twenty-three as construction manager at risk.\nSince then, the owner has changed the design to handle high market prices.\nMajor works should speed up in early twenty twenty-seven.\nTrains could use the new bridge by the end of twenty thirty-one.\nFor our projects, the lesson is simple.\nWhen costs rise, we should change the design and staging early, not cut quality later.",
+      "marked": "AMtrak has apPROVED MAjor conSTRUCtion / on a NEW RAIL **BRIDGE** in MARyland.\nit will CROSS the susqueHANna RIVer / on the BUSiest RAIL LINE / in the uNITed **STATES**.\nthe CURrent BRIDGE OPened in NINEteen oh SIX, / so it is aBOUT one HUNdred TWENty years **OLD**.\nthe PROgram will rePLACE it / with TWO FIXED BRIDGes / that CARry FOUR **TRACKS**.\nthe TOtal COST is aBOUT / TWO point SEVen BILlion **DOLlars**.\nFIRST, / CREWS will BUILD a TWO-TRACK BRIDGE / just WEST of the **OLD** one.\nthe conTRACtor was HIRED in TWENty TWENty-THREE / as conSTRUCtion MANager at **RISK**.\nSINCE then, / the OWNer has CHANGED the deSIGN / to HANdle HIGH MARket **PRICes**.\nMAjor WORKS should SPEED UP / in EARly TWENty TWENty-**SEVen**.\nTRAINS could USE the NEW BRIDGE / by the END of TWENty THIRty-**ONE**.\nfor our PROJects, / the LESson is **SIMple**.\nwhen COSTS RISE, / we should CHANGE the deSIGN and STAGing **EARly**, / NOT cut QUALity LATer.",
+      "vocab": [
+        {
+          "w": "construction",
+          "stress": "conSTRUCtion",
+          "note": "둘째 STRUC에 강세, con-은 '컨'으로 짧고 약하게. '컨스트럭션' 네 박 균등 금지 — 끝 -tion은 '션' 한 번에 약하게"
+        },
+        {
+          "w": "manager",
+          "stress": "MANager",
+          "note": "첫 MAN에 강세(매-니저). 한국인은 '매니저'를 고르게 읽거나 둘째 '니'에 힘주기 쉬움 — management(MANagement)도 같은 자리"
+        },
+        {
+          "w": "Susquehanna",
+          "stress": "susqueHANna",
+          "note": "셋째 HAN에 강세(서스크위-HAN-어). 첫 음절 '서스'에 힘주기 쉬움 — 앞 두 음절은 약하고 빠르게, 끝 -na는 '어'로 약화"
+        }
+      ],
+      "summary": "미국 암트랙이 120년 된 서스쿼해나강 철도교를 4선 고정교 2개로 바꾸는 27억 달러 사업의 본공사를 승인했다. 1단계는 기존 교량 서쪽에 2선 교량을 짓고, 시장 단가 상승에 맞춰 설계를 조정했으며 2031년 말 개통 목표다. 교훈: 비용이 오르면 품질을 나중에 깎지 말고 설계와 단계 계획을 일찍 바꾸자."
+    },
+    {
+      "kind": "site",
+      "scene": "협력업체 작업 조율·간섭 해결",
+      "situation": "도로 확장 현장 공무팀장이 상수도관 이설 협력사와 포장 협력사(외국인 기술자 포함)를 모아 같은 구간 작업 간섭을 조정하고 다음 주 작업 순서를 정함",
+      "plain": "Thanks for coming, everyone.\nWe have a clash on the east side of the intersection.\nThe pipe crew needs to relocate the water main next week.\nBut the paving team wants to lay the base course in the same area.\nWe can't do both at once, so here is my plan.\nThe pipe crew will finish the trench and the pressure test by Tuesday evening.\nOn Wednesday morning, our inspector will check the backfill and the compaction.\nIf it passes, the paving team can start on Thursday at seven.\nIf it fails, we will move the paving to Saturday.\nUntil then, please keep a clear path of at least four meters for the dump trucks.\nAny questions?",
+      "marked": "THANKS for COMing, / **EVeryone**.\nwe HAVE a **CLASH** / on the EAST SIDE of the interSECtion.\nthe PIPE CREW NEEDS to RElocate / the WAter MAIN / NEXT **WEEK**.\nbut the PAVing TEAM WANTS to LAY the BASE course / in the **SAME** Area.\nwe CAN'T do BOTH at **ONCE**, / so HERE is my PLAN.\nthe PIPE CREW will FINish the TRENCH / and the PRESsure TEST / by **TUESday** EVEning.\non WEDnesday MORning, / our inSPECtor will CHECK / the BACKfill and the **comPACtion**.\nif it PASSes, / the PAVing TEAM can START / on THURSday at **SEVen**.\nif it FAILS, / we will MOVE the PAVing / to **SATurday**.\nunTIL then, / please KEEP a CLEAR PATH / of at LEAST FOUR MEters / for the **DUMP** trucks.\nANy **QUEStions**?",
+      "vocab": [
+        {
+          "w": "intersection",
+          "stress": "interSECtion",
+          "note": "셋째 SEC에 강세. 한국인은 '인터섹션'의 첫 '인'에 힘주기 쉬움 — in-ter는 약하고 빠르게, SEC를 높고 길게"
+        },
+        {
+          "w": "compaction",
+          "stress": "comPACtion",
+          "note": "둘째 PAC에 강세(컴-PAK-션). '컴팩션' 첫 음절에 힘주면 안 됨 — com은 '컴'으로 약하게, PAC의 æ는 입을 크게"
+        },
+        {
+          "w": "backfill",
+          "stress": "BACKfill",
+          "note": "명사는 첫 BACK에 강세(복합명사). 동사 '되메우다'도 보통 BACKfill — '백필' 두 박 균등 금지, fill은 짧은 ɪ로 약하게"
+        }
+      ],
+      "summary": "교차로 동쪽에서 상수도관 이설과 노반 포장이 겹친다. 관로팀은 화요일 저녁까지 터파기·수압시험을 끝내고, 수요일 아침 감독이 되메우기·다짐을 검사, 합격이면 목요일 7시 포장 착수, 불합격이면 토요일로 미룬다. 그때까지 덤프트럭 통로 4m 이상 확보."
+    }
+  ],
+  "soundPair": {
+    "label": "i / ɪ",
+    "tip": "/i/는 입꼬리를 옆으로 당기고 혀를 높고 앞으로 긴장시켜 길게 '이—'. /ɪ/는 힘을 빼고 혀를 조금 낮춰 짧게, '이'와 '에' 중간 소리로 끊어 냅니다.",
+    "pairs": [
+      [
+        "sheep",
+        "ship"
+      ],
+      [
+        "leave",
+        "live"
+      ],
+      [
+        "feet",
+        "fit"
+      ],
+      [
+        "beat",
+        "bit"
+      ],
+      [
+        "seat",
+        "sit"
+      ],
+      [
+        "heel",
+        "hill"
+      ]
+    ],
+    "inScript": {
+      "i": [
+        "speed",
+        "three",
+        "east",
+        "needs",
+        "week",
+        "team",
+        "evening",
+        "please",
+        "keep",
+        "least",
+        "meters"
+      ],
+      "ɪ": [
+        "fixed",
+        "billion",
+        "simple",
+        "since",
+        "it",
+        "finish",
+        "if",
+        "will",
+        "inspector",
+        "intersection"
+      ]
+    }
+  }
+}
