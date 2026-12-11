@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "topic": "인도 내각, 굼아니~말다타운 3·4선 복선화 승인 — 갠지스강(파라카 인근) 4선 철도교 포함, 약 59km·5,451크로르 루피(약 545억 루피), 2029~30회계연도 준공 목표",
+  "source": {
+    "title": "DD India / Newsonair / Swarajya, 2026-12-09",
+    "url": "https://ddindia.co.in/2026/12/cabinet-approves-rs-5451-crore-railway-multitracking-project-in-west-bengal-jharkhand/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "India has approved a major rail project with a new bridge over the Ganges River.\nThe federal cabinet cleared it on Wednesday, the ninth of December.\nThe project adds a third and fourth line between Gumani and Malda Town.\nThe route is about fifty-nine kilometers long and crosses two eastern states.\nThe total cost is about fifty-four billion rupees.\nThe key structure is a four-track bridge over the river near Farakka.\nThe corridor carries coal, cement, fertilizer, and food grains.\nAfter the upgrade, it should handle about forty million more tonnes of freight each year.\nThe government has also declared it a special project to speed up land acquisition.\nWork should be finished in the twenty twenty-nine to thirty fiscal year.\nFor our projects, there is a clear lesson.\nLong river bridges depend on land and permits as much as on design.\nWe should secure land and approvals first, so the work does not stop later.",
+      "marked": "INdia has apPROVED a MAjor RAIL PROJect / with a NEW BRIDGE over the GANges **RIVer**.\nthe FEDeral CABinet CLEARED it on WEDnesday, / the NINTH of **deCEMber**.\nthe PROJect ADDS a THIRD and FOURTH LINE / beTWEEN guMAni and MALda **TOWN**.\nthe ROUTE is aBOUT FIFty-NINE kiLOMeters LONG / and CROSSes TWO EASTern **STATES**.\nthe TOtal COST is aBOUT / FIFty-FOUR BILlion **ruPEES**.\nthe KEY STRUCture / is a FOUR-TRACK **BRIDGE** / over the RIVer near faRAKka.\nthe CORridor CARries COAL, ceMENT, FERtilizer, / and FOOD **GRAINS**.\nAFter the UPgrade, / it should HANdle aBOUT FORty MILlion MORE TONNES of **FREIGHT** each year.\nthe GOVernment has ALso deCLARED it a SPEcial PROJect / to SPEED UP LAND **acquiSItion**.\nWORK should be FINished / in the TWENty TWENty-NINE to THIRty **FIScal** year.\nfor our PROJects, / there is a CLEAR **LESson**.\nLONG RIVer BRIDGes / dePEND on LAND and PERmits / as MUCH as on **deSIGN**.\nwe should seCURE LAND and apPROVals **FIRST**, / so the WORK does NOT STOP LATer.",
+      "vocab": [
+        {
+          "w": "acquisition",
+          "stress": "acquiSItion",
+          "note": "셋째 SI에 강세(애-퀴-ZI-션). 한국인은 동사 acQUIRE를 따라 둘째 '퀴'에 힘주기 쉬움 — 명사는 강세가 뒤로 한 칸 이동"
+        },
+        {
+          "w": "corridor",
+          "stress": "CORridor",
+          "note": "첫 COR에 강세(KOR-이-도r). '코리도어' 셋째에 힘주거나 세 박 균등 금지 — ri·dor는 짧고 약하게"
+        },
+        {
+          "w": "fertilizer",
+          "stress": "FERtilizer",
+          "note": "첫 FER에 강세, -lizer는 부강세로 가볍게. '퍼틸라이저'의 '라이'에 힘주는 실수가 흔함 — f는 윗니로 아랫입술"
+        }
+      ],
+      "summary": "인도 내각이 12월 9일 굼아니~말다타운 약 59km 3·4선 증설(약 5,451크로르 루피, 파라카 인근 갠지스강 4선 철도교 포함)을 승인했다. 석탄·시멘트 등 연 4천만 톤 화물 증가 대응, 토지수용 특례사업 지정, 2029~30회계연도 준공 목표. 교훈: 장대 하천교량은 설계만큼 용지·인허가가 관건 — 먼저 확보해야 공사가 멈추지 않는다."
+    },
+    {
+      "kind": "site",
+      "scene": "발주처 현황보고·설계변경 협의",
+      "situation": "하수관로 매설 현장 공무팀장이 발주처 담당(외국인 PM)에게 주간 실적을 보고하고, 도면에 없는 통신관로 발견에 따른 관로 선형 변경을 협의·결정 요청",
+      "plain": "Good afternoon. Here is my weekly update.\nThis week, we laid one hundred forty meters of sewer pipe.\nOverall progress is now sixty-three percent.\nBut we have one issue, and we need your decision.\nNear station three plus two hundred, we found an old telecom duct.\nIt is not on the utility drawings.\nIt sits right on our pipe line, one point five meters deep.\nWe think the best option is to shift the pipe two meters to the south.\nThis adds two manholes and about three days of work.\nMoving the duct would take at least a month.\nWe will send the design change request by Tuesday.\nCould you confirm the direction today, so the crew can keep working?",
+      "marked": "GOOD afterNOON. / HERE is my WEEKly **UPdate**.\nTHIS WEEK, / we LAID one HUNdred FORty MEters of SEWer **PIPE**.\nOverall PROGress / is NOW SIXty-THREE **perCENT**.\nbut we HAVE ONE **ISsue**, / and we NEED your deCIsion.\nNEAR STAtion THREE plus TWO HUNdred, / we FOUND an OLD TELecom **DUCT**.\nit is NOT on the uTILity **DRAWings**.\nit SITS RIGHT on our PIPE line, / ONE point FIVE MEters **DEEP**.\nwe THINK the BEST OPtion / is to SHIFT the PIPE TWO MEters / to the **SOUTH**.\nthis ADDS TWO MANholes / and aBOUT THREE DAYS of **WORK**.\nMOVing the DUCT / would TAKE at LEAST a **MONTH**.\nwe will SEND the deSIGN CHANGE reQUEST / by **TUESday**.\ncould you conFIRM the diRECtion **toDAY**, / so the CREW can KEEP WORKing?",
+      "vocab": [
+        {
+          "w": "utility",
+          "stress": "uTILity",
+          "note": "둘째 TIL에 강세(유-TIL-러티). '유틸리티' 첫 '유'에 힘주거나 네 박 균등 금지 — 끝 -ty는 미국식 '리/디'로 약하게"
+        },
+        {
+          "w": "telecom",
+          "stress": "TELecom",
+          "note": "첫 TEL에 강세(TEL-레컴). '텔레콤' 끝 '콤'에 힘주는 한국식 습관 주의 — telecommunications는 강세가 뒤 CA로 감"
+        },
+        {
+          "w": "manhole",
+          "stress": "MANhole",
+          "note": "복합명사라 첫 MAN에 강세. '맨홀' 두 박 균등 금지 — hole은 낮고 짧게, MAN의 æ는 입을 크게"
+        }
+      ],
+      "summary": "이번 주 관로 140m 부설, 누계 공정률 63%. 3+200 지점에서 도면에 없는 구 통신관로가 관로 선형 위(심도 약 1.5m)에서 발견됨. 관로를 남쪽으로 2m 이동하면 맨홀 2개·약 3일 추가, 통신관 이설은 최소 한 달. 화요일까지 설계변경 요청서 제출 예정 — 오늘 방향 확정 요청."
+    }
+  ],
+  "soundPair": {
+    "label": "θ / s",
+    "tip": "/θ/는 혀끝을 윗니 아래에 살짝 내밀어 그 틈으로 바람을 길게 흘립니다. /s/는 혀끝을 윗잇몸 뒤에 두고 이 사이로 좁게 '스' — 혀가 이빨 밖으로 보이면 θ, 안 보이면 s.",
+    "pairs": [
+      [
+        "think",
+        "sink"
+      ],
+      [
+        "thick",
+        "sick"
+      ],
+      [
+        "thumb",
+        "sum"
+      ],
+      [
+        "path",
+        "pass"
+      ],
+      [
+        "faith",
+        "face"
+      ],
+      [
+        "mouth",
+        "mouse"
+      ]
+    ],
+    "inScript": {
+      "θ": [
+        "ninth",
+        "third",
+        "fourth",
+        "thirty",
+        "think",
+        "three",
+        "south",
+        "month"
+      ],
+      "s": [
+        "structure",
+        "cost",
+        "cement",
+        "special",
+        "speed",
+        "secure",
+        "sewer",
+        "sixty",
+        "sits",
+        "send"
+      ]
+    }
+  }
+}
