@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-12",
+  "topic": "미 연준, 12월 9일 기준금리 0.25%p 인상(4.00~4.25%, 만장일치) — 2027년 두 차례 추가 인상 시사",
+  "source": {
+    "title": "Federal Reserve press release, 2026-12-09",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "The US Federal Reserve raised interest rates again this week.\nOn December ninth, it lifted its key rate by a quarter point, to a range of four to four and a quarter percent.\nThe vote was unanimous.\nIt was the last decision of the year, and the second increase in three meetings.\nThe Fed said it was taking away more of the easy money it had given the economy.\nIts new projections point to two more increases in twenty twenty seven.\nThe next decision is due on January twenty seventh.\nHigher US rates usually move global markets, including the won and Korean bond yields.\nFor large projects, that means more expensive financing and more pressure on budgets.\nFor our project, the lesson is simple.\nWe should check the interest assumptions in our cash flow now.\nIf the owner's funding is delayed, we need to know early, not at the end of the quarter.",
+      "marked": "the US FEDeral reSERVE / RAISED INterest RATES / aGAIN this **WEEK**.\non deCEMber NINTH, / it LIFTed its KEY RATE / by a QUARter POINT, / to a RANGE of FOUR / to FOUR and a **QUARter** perCENT.\nthe VOTE was **uNANimous**.\nit was the LAST deCIsion of the YEAR, / and the **SECond** INcrease / in THREE MEETings.\nthe FED SAID / it was TAKing aWAY / **MORE** of the EAsy MOney / it had GIVen the eCONomy.\nits NEW proJECtions / POINT to **TWO** more INcreases / in TWENty TWENty SEVen.\nthe NEXT deCIsion is DUE / on JANuary TWENty **SEVenth**.\nHIGHer US RATES / USually MOVE GLObal **MARkets**, / inCLUDing the WON / and koREan BOND YIELDS.\nfor LARGE PROJects, / that MEANS more exPENsive **FInancing** / and MORE PRESsure on BUDgets.\nfor OUR PROJect, / the LESson is **SIMple**.\nwe should CHECK the INterest asSUMPtions / in our CASH FLOW / **NOW**.\nif the OWNer's FUNDing is deLAYED, / we NEED to know **EARly**, / NOT at the END of the QUARter.",
+      "vocab": [
+        {
+          "w": "unanimous",
+          "stress": "uNANimous",
+          "note": "둘째 NAN에 강세(유-NAN-이-머스). '유나니머스'처럼 첫 음절 '유'를 세게 하거나 4박 균등으로 읽지 말 것"
+        },
+        {
+          "w": "projection",
+          "stress": "proJECtion",
+          "note": "-tion 앞 음절 JEC에 강세(규칙). 첫 pro는 '프러'로 약하게. '프로젝션' 균등 4박 금지"
+        },
+        {
+          "w": "assumption",
+          "stress": "asSUMPtion",
+          "note": "역시 -tion 앞 SUMP에 강세. 첫 a는 '어'로 아주 약하게 — '어썸션'. 첫 음절 '어'에 힘주는 오류가 흔함"
+        }
+      ],
+      "summary": "연준이 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로(만장일치, 올해 마지막 회의), 2027년 두 차례 추가 인상 전망, 다음 회의 1월 27일. 교훈: 우리 현금흐름표의 금리 가정을 지금 점검하고, 발주처 자금 지연은 분기 말이 아니라 일찍 파악할 것."
+    },
+    {
+      "kind": "site",
+      "scene": "현장 순찰·품질 지적",
+      "situation": "도심 개착 흙막이(가시설) 현장 공무팀장이 토요일 순찰에서 가시설 협력사 외국인 엔지니어에게 버팀보 볼트 누락, 토류판 틈새 토사 유출, 경사계 변위 증가, 굴착 단부 자재 적치를 지적하고 시한을 정함",
+      "plain": "Thanks for joining me on the patrol today.\nLet's start at the north side of the excavation.\nLook at this strut joint.\nTwo bolts are missing, and the others are not fully tightened.\nPlease fix all of them before lunch, and show me the torque check sheet.\nNext, the lagging boards.\nThere's a gap of about five centimeters, and soil is leaking behind the wale.\nThat gap must be packed today, not on Monday.\nThe inclinometer reading on the east wall moved seven millimeters this week.\nIt's still below the alert level, but I want daily readings until the excavation is closed.\nKeep the edge clear.\nNo materials within two meters of the top.\nI'll check again at four o'clock.",
+      "marked": "THANKS for JOINing me / on the paTROL **toDAY**.\nlet's START / at the **NORTH** SIDE / of the excaVAtion.\nLOOK at this **STRUT** joint.\nTWO BOLTS are **MISSing**, / and the OTHers are NOT FULly TIGHTened.\nPLEASE FIX ALL of them / beFORE **LUNCH**, / and SHOW me the TORQUE CHECK sheet.\nNEXT, / the LAGging **BOARDS**.\nthere's a GAP / of aBOUT FIVE **CENtimeters**, / and SOIL is LEAKing / beHIND the WALE.\nthat GAP must be PACKED **toDAY**, / NOT on MONday.\nthe incliNOMeter READing / on the EAST WALL / MOVED SEVen **MILlimeters** / this WEEK.\nit's STILL beLOW the aLERT level, / but I WANT **DAIly** READings / until the excaVAtion is CLOSED.\nKEEP the EDGE **CLEAR**.\nNO maTErials / within TWO METers / of the **TOP**.\nI'll CHECK aGAIN / at FOUR o'**CLOCK**.",
+      "vocab": [
+        {
+          "w": "inclinometer",
+          "stress": "incliNOMeter",
+          "note": "incline(inCLINE)과 달리 셋째 NOM에 강세 — 인클리-NOM-미터. thermometer·kilometer와 같은 -ometer 규칙(바로 앞 음절에 강세). '인클라이노미터' 균등 발음 금지"
+        },
+        {
+          "w": "excavation",
+          "stress": "excaVAtion",
+          "note": "-tion 앞 VA에 강세, '엑스커-VAY-션'. 동사 EXcavate는 첫 음절 강세 — 명사로 바뀌면 강세가 뒤로 이동함에 주의"
+        },
+        {
+          "w": "materials",
+          "stress": "maTErials",
+          "note": "둘째 TE(티어)에 강세, 첫 ma는 '머'로 약하게. '마테리얼'처럼 첫 '마'를 크게 하면 잘 안 들림"
+        }
+      ],
+      "summary": "순찰 와 줘서 고맙다. 북측 버팀보 이음부 볼트 2개 누락·나머지 체결 불량 — 점심 전 조치하고 토크 점검표 제출. 토류판 5cm 틈으로 띠장 뒤 토사 유출 — 월요일 말고 오늘 채울 것. 동측 경사계 이번 주 7mm 이동, 관리기준 이하지만 굴착 완료까지 매일 계측. 굴착 단부 2m 이내 자재 적치 금지. 4시에 재확인."
+    }
+  ],
+  "soundPair": {
+    "label": "z / dʒ",
+    "tip": "z는 혀끝을 윗잇몸 가까이 두되 붙이지 않고, 성대를 울리며 '즈—' 소리를 길게 끌 수 있음. dʒ는 혀 앞부분을 잇몸 뒤에 꽉 붙였다가 터뜨리며 입술을 살짝 내밈 — 길게 끌 수 없음. 한국어 'ㅈ'은 dʒ에 가까워서 raise를 '레이즈'의 ㅈ으로 내면 rage처럼 들림.",
+    "pairs": [
+      [
+        "zest",
+        "jest"
+      ],
+      [
+        "zee",
+        "gee"
+      ],
+      [
+        "raise",
+        "rage"
+      ],
+      [
+        "pays",
+        "page"
+      ],
+      [
+        "ways",
+        "wage"
+      ],
+      [
+        "seize",
+        "siege"
+      ]
+    ],
+    "inScript": {
+      "z": [
+        "raised",
+        "was",
+        "is",
+        "increases",
+        "yields",
+        "means",
+        "please",
+        "boards",
+        "readings",
+        "materials"
+      ],
+      "dʒ": [
+        "large",
+        "projects",
+        "projections",
+        "budgets",
+        "January",
+        "joining",
+        "joint",
+        "edge"
+      ]
+    }
+  }
+}
