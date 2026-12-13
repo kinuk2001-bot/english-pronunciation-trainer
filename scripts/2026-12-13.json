@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "topic": "중국 충밍~타이창 양쯔강 고속철도 터널 굴진 완료 — 직경 15.4m 이수식 TBM, 총 14.25km 중 13.2km 쉴드 구간 관통(12월 10일)",
+  "source": {
+    "title": "The Tunnelling Journal / RTHK, 2026-12-10",
+    "url": "https://tunnellingjournal.com/chongtai-yangtze-river-tunnel-tbm-drive-completed/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "China has finished digging a record rail tunnel under the Yangtze River.\nOn December tenth, a giant boring machine broke through at a shaft in Taicang, near Shanghai.\nThe tunnel is fourteen point two five kilometers long and will carry high speed trains.\nThe machine drove thirteen point two kilometers of that length.\nIts cutting head is fifteen point four meters wide, and on good days it advanced up to twenty eight meters.\nIt started from Chongming Island in April twenty twenty four and crossed under the river last July.\nThe tunnel is part of a new line linking Shanghai with Chongqing and Chengdu.\nTrack, power, and signal work still has to be done before trains can run.\nFor tunnel teams like ours, the lesson is simple.\nLong drives are won by steady daily progress, not by record days.\nWe should plan our cutter changes and supply logistics as carefully as the excavation itself.",
+      "marked": "CHIna has FINished / DIGging a RECord RAIL TUNnel / under the YANGtze **RIVer**.\non deCEMber TENTH, / a GIant BORing maCHINE / broke THROUGH at a SHAFT / in TAIcang, / near **shangHAI**.\nthe TUNnel is fourTEEN point TWO FIVE kiLOmeters LONG / and will CARry HIGH SPEED **TRAINS**.\nthe maCHINE / DROVE thirTEEN point TWO kiLOmeters / of that **LENGTH**.\nits CUTting HEAD / is fifTEEN point FOUR METers WIDE, / and on GOOD DAYS / it adVANCED / up to TWENty EIGHT **METers**.\nit STARTed from CHONGming ISland / in APril TWENty TWENty FOUR / and CROSSED under the RIVer / last **juLY**.\nthe TUNnel is PART of a NEW LINE / LINKing shangHAI / with chongQING and **chengDU**.\nTRACK, POWer, and SIGnal WORK / still HAS to be DONE / beFORE TRAINS can **RUN**.\nfor TUNnel TEAMS like **OURS**, / the LESson is SIMple.\nLONG DRIVES are WON / by STEAdy DAIly **PROgress**, / NOT by RECord DAYS.\nwe should PLAN our CUTter CHANGes / and supPLY loGIStics / as CAREfully / as the excaVAtion **itSELF**.",
+      "vocab": [
+        {
+          "w": "excavation",
+          "stress": "excaVAtion",
+          "note": "4음절, 셋째 VA에 강세. '익스카베이션'을 균등하게 읽지 말고 ex-ca는 짧고 약하게, VA를 길고 높게. 동사 EXcavate는 첫 음절 강세로 위치가 바뀜"
+        },
+        {
+          "w": "logistics",
+          "stress": "loGIStics",
+          "note": "둘째 GIS에 강세. 한국식 '로지스틱스'처럼 첫 음절 '로'에 힘주기 쉬움 — lo는 '러'로 약하게, GIS를 세게"
+        },
+        {
+          "w": "progress",
+          "stress": "PROgress",
+          "note": "명사는 첫 음절 PRO 강세, 동사는 proGRESS. 회의에서 '공정 진척'을 말할 때는 명사이므로 PRO를 세게"
+        }
+      ],
+      "summary": "중국철도터널그룹의 직경 15.4m 이수식 TBM '링항'이 12월 10일 타이창 도달 수직구에 관통 — 총연장 14.25km 중 13.2km 쉴드 구간(2024년 4월 충밍섬 출발, 2026년 7월 하저 구간 통과, 하루 최대 28m) 굴진 완료. 상하이~충칭~청두 고속철도의 일부로 궤도·전력·신호 공사가 남음. 교훈: 장거리 굴진은 기록적인 하루가 아니라 꾸준한 일일 진도로 이기며, 커터 교체와 자재 물류도 굴착만큼 계획해야 함."
+    },
+    {
+      "kind": "site",
+      "scene": "한 주 정리·다음 주 위험요소",
+      "situation": "교량 하부(교각) 콘크리트 현장 공무팀장이 일요일에 외국인 감리원에게 이번 주 실적을 정리하고 다음 주 한파·강풍·레미콘 공급 위험과 대응을 설명",
+      "plain": "Let me wrap up this week at the bridge site.\nWe poured pier three on Thursday, two days late because of the cold.\nThe early cylinder results look good.\nPier four rebar is done, and the formwork is about half finished.\nNext week has three risks.\nFirst, a cold wave is coming on Tuesday, down to minus twelve degrees.\nWe will keep heating tents up and check concrete temperature every two hours.\nSecond, strong wind may stop the tower crane on Wednesday.\nThird, the ready mix plant has a supply problem, so we booked a backup plant.\nIf the cold stays, we will move the pier four pour to next Monday.\nI will send you the updated schedule tomorrow morning.",
+      "marked": "let me WRAP UP / this WEEK / at the **BRIDGE** site.\nwe POURED PIER THREE / on THURSday, / TWO DAYS LATE / beCAUSE of the **COLD**.\nthe EARly CYLinder reSULTS / look **GOOD**.\nPIER FOUR REbar is **DONE**, / and the FORMwork / is aBOUT HALF FINished.\nNEXT WEEK has THREE **RISKS**.\nFIRST, / a COLD WAVE is COMing on TUESday, / DOWN to MInus **TWELVE** deGREES.\nwe will KEEP HEATing TENTS up / and CHECK CONcrete TEMperature / EVery TWO **HOURS**.\nSECond, / STRONG WIND may STOP the TOWer CRANE / on **WEDnesday**.\nTHIRD, / the READY MIX PLANT / has a supPLY PROBlem, / so we BOOKED a **BACKup** plant.\nif the COLD STAYS, / we will MOVE the PIER FOUR POUR / to NEXT **MONday**.\ni will SEND you the UPdated SCHEDule / toMORrow **MORNing**.",
+      "vocab": [
+        {
+          "w": "formwork",
+          "stress": "FORMwork",
+          "note": "복합명사라 첫 FORM에 강세, work는 약하게. '폼워크'를 두 박으로 똑같이 치면 form work(두 단어)처럼 들림"
+        },
+        {
+          "w": "concrete",
+          "stress": "CONcrete",
+          "note": "명사는 첫 CON 강세. '콘크리트' 3박을 균등하게 읽거나 뒤 '-크리트'에 힘주지 말고 CON을 세게, -crete는 짧게"
+        },
+        {
+          "w": "temperature",
+          "stress": "TEMperature",
+          "note": "첫 TEM만 세게, 보통 '템프러처' 3음절로 줄여 말함. '템퍼레이처'처럼 넷째에 힘주거나 5박으로 늘이지 말 것"
+        }
+      ],
+      "summary": "이번 주 교각 3번 타설 완료(한파로 이틀 지연), 초기 공시체 결과 양호, 교각 4번 철근 완료·거푸집 50%. 다음 주 위험: 화요일 한파(영하 12도) — 보온 텐트 유지·두 시간마다 콘크리트 온도 측정, 수요일 강풍으로 타워크레인 중지 가능, 레미콘 공급 문제 — 예비 플랜트 확보. 한파가 계속되면 교각 4번 타설을 다음 주 월요일로 연기, 수정 공정표는 내일 아침 송부."
+    }
+  ],
+  "soundPair": {
+    "label": "æ / e",
+    "tip": "æ는 '애'보다 입을 위아래로 크게 벌리고 턱을 아래로 떨어뜨리며 혀를 낮고 앞쪽에 둡니다. e는 입을 덜 벌리고 턱을 반쯤만 내린 짧은 '에' — 턱 높이 차이로 구별하세요.",
+    "pairs": [
+      [
+        "bad",
+        "bed"
+      ],
+      [
+        "man",
+        "men"
+      ],
+      [
+        "sat",
+        "set"
+      ],
+      [
+        "pan",
+        "pen"
+      ],
+      [
+        "had",
+        "head"
+      ],
+      [
+        "track",
+        "trek"
+      ]
+    ],
+    "inScript": {
+      "æ": [
+        "track",
+        "plan",
+        "that",
+        "has",
+        "backup",
+        "plant",
+        "half"
+      ],
+      "e": [
+        "tenth",
+        "head",
+        "length",
+        "steady",
+        "next",
+        "check",
+        "tents",
+        "twelve",
+        "send"
+      ]
+    }
+  }
+}
