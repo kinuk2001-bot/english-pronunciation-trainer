@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-14",
+  "topic": "미국 워싱턴 DC 포토맥강 하수저류 터널 — 두 번째 TBM '에밀리' 남측 굴진 시작, TBM 두 대 동시 반대 방향 굴진(총 약 5.5마일, 2030년 운영 목표)",
+  "source": {
+    "title": "Ground Engineering / DC Water, 2026-12-10",
+    "url": "https://www.geplus.co.uk/news/project-news/tbms-begin-tunnelling-through-rock-at-start-of-potomac-river-tunnel-10-12-2026/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Washington, D.C. now has two tunnel boring machines working at the same time on its Potomac River Tunnel.\nLast week, the second machine, called Emily, began cutting through rock at the southern end of the project.\nThe first machine, Mary, has been digging north toward Georgetown since April.\nThe two machines are moving in opposite directions from a launch site in West Potomac Park, about one hundred feet underground.\nThe finished tunnel will be about five and a half miles long.\nIt will store storm water and sewage during heavy rain, so that less dirty water flows into the river.\nThe city expects the tunnel to start operating in twenty thirty.\nFor our project, the lesson is clear.\nTwo working faces can double our progress, but they also double the risk.\nWe need one clear plan for spoil removal, ventilation, and supply, so the two crews never block each other.",
+      "marked": "WASHington, D.C. / NOW has TWO TUNnel BORing maCHINES / WORKing at the SAME TIME / on its poTOmac RIVer **TUNnel**.\nLAST WEEK, / the SECond maCHINE, / called EMily, / beGAN CUTting through **ROCK** / at the SOUTHern END of the PROject.\nthe FIRST maCHINE, / MAry, / has been DIGging **NORTH** / toward GEORGEtown / since APril.\nthe TWO maCHINES are MOVing / in OPposite diRECtions / from a LAUNCH SITE / in WEST poTOmac PARK, / aBOUT one HUNdred FEET **UNderground**.\nthe FINished TUNnel / will be aBOUT FIVE and a HALF MILES **LONG**.\nit will STORE STORM water and SEWage / during HEAvy **RAIN**, / so that LESS DIRty WAter / FLOWS into the **RIVer**.\nthe CIty exPECTS the TUNnel / to START OPerating / in TWENty **THIRty**.\nfor OUR PROject, / the LESson is **CLEAR**.\nTWO WORKing FACes / can DOUble our PROgress, / but they ALso DOUble the **RISK**.\nwe NEED one CLEAR **PLAN** / for SPOIL reMOVal, / ventiLAtion, / and supPLY, / so the TWO CREWS / NEVer BLOCK each **OTHer**.",
+      "vocab": [
+        {
+          "w": "opposite",
+          "stress": "OPposite",
+          "note": "첫 OP에 강세, 3음절 '아퍼짓'. 한국식 '오포짓'으로 둘째 음절에 힘주거나 끝을 '-사이트'로 읽지 말 것 — -site는 '짓'으로 짧고 약하게"
+        },
+        {
+          "w": "ventilation",
+          "stress": "ventiLAtion",
+          "note": "-tion 앞 음절 LA에 강세(-tion 규칙). '벤틸레이션'을 균등하게 읽지 말고 ven-ti는 짧게, LA를 길고 높게. 동사 VENtilate는 첫 음절 강세"
+        },
+        {
+          "w": "underground",
+          "stress": "UNderground",
+          "note": "부사·형용사 모두 보통 UN에 주강세, ground에 부강세. 문장 끝에서는 underGROUND로도 들림 — '언더그라운드' 4박 균등은 피하고 강세 하나를 분명히"
+        }
+      ],
+      "summary": "워싱턴 DC 상하수도청의 포토맥강 터널(우천 시 하수·우수 저류, 총 약 5.5마일)에서 두 번째 TBM '에밀리'가 지난주 남쪽 끝 암반 굴진을 시작 — 4월부터 조지타운 방향 북쪽으로 굴진 중인 '메리'와 함께 웨스트 포토맥 파크 발진 기지(지하 약 100피트)에서 반대 방향 동시 굴진. 2030년 운영 목표. 교훈: 작업면이 둘이면 진도도 위험도 두 배 — 버력 반출·환기·자재 공급을 하나의 계획으로 묶어 두 팀이 서로 막지 않게 해야 함."
+    },
+    {
+      "kind": "site",
+      "scene": "주간 공정회의",
+      "situation": "단지 진입도로 성토(토공) 현장 공무팀장이 월요일 공정회의에서 외국인 감리원·기술자에게 지난주 성토 실적(계획 대비 85%)과 다짐 시험 결과, 이번 주 계획과 목요일 강설 대비책을 보고",
+      "plain": "Let me start with last week's earthworks.\nWe placed eighteen thousand cubic meters of fill on the embankment.\nThat is eighty five percent of the plan.\nWe lost one full day to rain on Wednesday, and the clay was too wet to compact.\nAll six density tests passed, and the plate load test on section B also passed.\nThis week, we plan to place twenty thousand cubic meters.\nWe will add one more roller and one more dump truck team.\nBut the forecast shows snow on Thursday.\nBefore it comes, we will seal the top layer and cover the slopes with plastic sheets.\nOn Friday, I would like your inspector to check the drainage ditch on the left side.",
+      "marked": "let me START / with LAST WEEK'S **EARTHworks**.\nwe PLACED eighTEEN THOUsand CUbic METers of FILL / on the **emBANKment**.\nthat is EIGHty FIVE perCENT / of the **PLAN**.\nwe LOST one FULL DAY to RAIN / on WEDnesday, / and the CLAY was TOO WET / to **comPACT**.\nALL SIX DENsity TESTS **PASSED**, / and the PLATE LOAD test / on SECtion **B** / ALso PASSED.\nthis WEEK, / we PLAN to PLACE / **TWENty** THOUsand CUbic METers.\nwe will ADD one more **ROLLer** / and one more DUMP TRUCK **TEAM**.\nbut the FOREcast shows **SNOW** / on THURSday.\nbeFORE it COMES, / we will SEAL the TOP LAYer / and COVer the SLOPES / with PLAStic **SHEETS**.\non FRIday, / i would LIKE your inSPECtor / to CHECK the DRAINage DITCH / on the LEFT **SIDE**.",
+      "vocab": [
+        {
+          "w": "embankment",
+          "stress": "emBANKment",
+          "note": "둘째 BANK에 강세. '엠뱅크먼트'처럼 첫 음절 '엠'에 힘주기 쉬움 — em은 '임'으로 약하게, BANK를 세게, -ment는 '먼트'로 흐리게"
+        },
+        {
+          "w": "compact",
+          "stress": "comPACT (동사) / COMpact (명사·형용사)",
+          "note": "'다지다'라는 동사는 둘째 PACT에 강세. '컴팩트'처럼 첫 음절을 세게 하면 형용사 '소형의'로 들림 — com은 '컴'을 짧고 약하게"
+        },
+        {
+          "w": "forecast",
+          "stress": "FOREcast",
+          "note": "명사는 첫 FORE 강세, cast는 약하게. '포캐스트'를 균등하게 읽지 말고, f는 아랫입술을 윗니에 대고 시작(p '포'가 되지 않게)"
+        }
+      ],
+      "summary": "지난주 성토 1만 8천㎥(계획의 85%) — 수요일 비로 하루 손실, 점토 함수비 과다로 다짐 불가. 현장밀도시험 6회 모두 합격, B구간 평판재하시험 합격. 이번 주 계획 2만㎥, 롤러 1대·덤프 1개조 추가. 목요일 눈 예보 — 그 전에 상부층 실링(표면 다짐)하고 비탈면 비닐 덮기. 금요일 좌측 배수로 검측 요청."
+    }
+  ],
+  "soundPair": {
+    "label": "f / p",
+    "tip": "f는 아랫입술 안쪽을 윗니 끝에 살짝 대고 그 틈으로 바람을 길게 내보냅니다(입술을 붙이지 않음). p는 두 입술을 완전히 붙였다가 '퍼' 하고 터뜨립니다 — 한국어 'ㅍ'으로 f를 대신하지 마세요.",
+    "pairs": [
+      [
+        "fan",
+        "pan"
+      ],
+      [
+        "fine",
+        "pine"
+      ],
+      [
+        "fast",
+        "past"
+      ],
+      [
+        "fool",
+        "pool"
+      ],
+      [
+        "coffee",
+        "copy"
+      ],
+      [
+        "leaf",
+        "leap"
+      ]
+    ],
+    "inScript": {
+      "f": [
+        "first",
+        "from",
+        "feet",
+        "finished",
+        "five",
+        "half",
+        "flows",
+        "faces",
+        "fill",
+        "full",
+        "forecast",
+        "Friday",
+        "left"
+      ],
+      "p": [
+        "Potomac",
+        "project",
+        "April",
+        "opposite",
+        "Park",
+        "operating",
+        "plan",
+        "spoil",
+        "supply",
+        "placed",
+        "percent",
+        "passed",
+        "plate",
+        "slopes",
+        "plastic"
+      ]
+    }
+  }
+}
