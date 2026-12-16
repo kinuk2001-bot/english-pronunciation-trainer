@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "topic": "국토교통부, 국가도로망종합계획 수정·제3차 고속도로 건설계획 확정 — 신규 고속도로 35건 약 69.1조 원(신설 23·확장 12), 간선도로망 약 8,426km로 690km 확대, 사업비 약 95% 지방, 예타 등 후속 절차 필요",
+  "source": {
+    "title": "아시아경제 / 서울경제 / Seoul Economic Daily, 2026-12-16",
+    "url": "https://view.asiae.co.kr/article/2026121610503565085"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "South Korea has finalized a new long-term plan for its national road network.\nOn December sixteenth, the transport ministry confirmed three road plans at once.\nThe trunk road network will grow by about six hundred ninety kilometers, to around eight thousand four hundred kilometers.\nThe expressway plan includes thirty-five projects worth about sixty-nine trillion won.\nTwenty-three are new routes, and twelve will widen roads that are often congested.\nOne key route will run north from the south coast to Sejong.\nAbout ninety-five percent of the money will go to regions outside the capital area.\nHowever, being in the plan does not mean construction will start soon.\nEach project must still pass a preliminary feasibility study.\nLength, cost and timing may also change.\nFor our company, this is a long pipeline of future work.\nBut we should plan our bidding and staffing carefully, because real orders will come slowly.",
+      "marked": "SOUTH koREa has FInalized / a NEW LONG-TERM PLAN / for its NAtional ROAD **NETwork**.\non deCEMber sixTEENTH, / the TRANSport MINistry conFIRMED / THREE ROAD PLANS at **ONCE**.\nthe TRUNK ROAD NETwork will GROW / by aBOUT SIX HUNdred NINEty kiLOmeters, / to aROUND EIGHT THOUsand FOUR **HUNdred** kilometers.\nthe exPRESSway PLAN inCLUDES / THIRty-FIVE PROJects / WORTH aBOUT SIXty-NINE **TRILlion** won.\nTWENty-THREE are NEW ROUTES, / and TWELVE will WIDen ROADS / that are OFten **conGESTed**.\nONE KEY ROUTE will RUN **NORTH** / from the SOUTH COAST to seJONG.\naBOUT NINEty-FIVE perCENT of the MOney / will GO to REgions / OUTSIDE the **CAPital** area.\nhowEVer, / BEing in the PLAN / does NOT mean conSTRUCtion / will START **SOON**.\nEACH PROJect must STILL PASS / a preLIMinary feasiBILity **STUDy**.\nLENGTH, COST and TIMing / may ALso **CHANGE**.\nfor our COMpany, / this is a LONG PIPEline / of FUture **WORK**.\nbut we should PLAN our BIDding and STAFFing **CAREfully**, / because REAL ORders will come **SLOWly**.",
+      "vocab": [
+        {
+          "w": "preliminary",
+          "stress": "preLIMinary",
+          "note": "둘째 LIM에 강세(프리-리-미-너리). 한국인은 '프렐리미너리'를 균등하게 읽거나 첫 pre에 힘주기 쉬움 — 앞의 pre는 약하게 '프러'"
+        },
+        {
+          "w": "feasibility",
+          "stress": "feasiBILity",
+          "note": "셋째 BIL에 강세(피-저-빌-러-티). 형용사 FEAsible(첫 음절)과 강세 자리가 달라짐 — -ity가 붙으면 바로 앞 음절로 이동"
+        },
+        {
+          "w": "congested",
+          "stress": "conGESTed",
+          "note": "둘째 GEST에 강세(컨-제스-티드). '콘제스티드'처럼 con을 세게 읽지 말 것 — con은 '컨'으로 약하게, congestion(conGEStion)도 같은 자리"
+        }
+      ],
+      "summary": "국토부가 12월 16일 도로망 계획 세 가지를 확정: 간선도로망 약 690km 확대, 신규 고속도로 35건(신설 23·확장 12) 약 69조 원, 사업비 약 95% 지방. 다만 예타를 거쳐야 하고 규모·시기는 바뀔 수 있음 — 우리 회사엔 장기 수주 기회지만 실제 발주는 천천히 오므로 입찰·인력 계획을 신중히."
+    },
+    {
+      "kind": "site",
+      "scene": "아침 조회·안전교육(TBM)",
+      "situation": "하천 횡단 박스 암거(콘크리트 구조물) 현장 공무팀장이 영하 11도 아침 TBM에서 외국인 기술자·작업자에게 보온양생 천막 안 열풍기 일산화탄소 중독 예방, 가스 측정, 거푸집 양중 시 크레인 반경 통제를 지시",
+      "plain": "Good morning, everyone. Listen up, please.\nLast night it dropped to minus eleven degrees.\nYesterday we poured the box culvert walls, and the curing tent is closed with heaters inside.\nThe heaters burn fuel, so the air inside can have carbon monoxide.\nNobody enters the tent alone.\nBefore you go in, check the gas reading at the door.\nIf it is over thirty parts per million, stay out and call me.\nKeep the vents open, and refill fuel only when the heater is off.\nThe formwork crew will lift the form panels at ten, so stay out of the crane radius.\nIf you feel dizzy or get a headache, come out right away and report it.\nAny questions? Okay, let's work safely.",
+      "marked": "good **MORNing**, / **EVeryone**.\nLISTen **UP**, / please.\nLAST NIGHT it DROPPED / to MInus eLEVen **deGREES**.\nYESterday we POURED / the BOX CULvert **WALLS**, / and the CURing TENT is CLOSED / with HEATers **inSIDE**.\nthe HEATers BURN **FUEL**, / so the AIR inSIDE / can have CARbon **moNOXide**.\n**NObody** ENters the TENT / aLONE.\nbeFORE you go IN, / CHECK the GAS **READing** / at the DOOR.\nif it is Over THIRty PARTS per **MILlion**, / STAY OUT / and CALL me.\nKEEP the VENTS **Open**, / and reFILL FUEL / ONly when the HEATer is **OFF**.\nthe FORMwork CREW will LIFT the FORM PANels / at **TEN**, / so STAY OUT of the CRANE **RAdius**.\nif you FEEL DIZZy / or GET a **HEADache**, / come OUT RIGHT aWAY / and rePORT it.\nANy **QUEStions**? / oKAY, / let's WORK **SAFEly**.",
+      "vocab": [
+        {
+          "w": "monoxide",
+          "stress": "moNOXide",
+          "note": "둘째 NOX에 강세(머-낙-사이드). 한국인은 '모노옥사이드'로 다섯 박 균등하게 읽기 쉬움 — 앞 mo는 '머'로 짧게, carbon moNOXide 전체는 CARbon과 NOX 두 곳만 세게"
+        },
+        {
+          "w": "culvert",
+          "stress": "CULvert",
+          "note": "첫 CUL에 강세(컬-버트). '컬버트'의 둘째 음절을 세게 읽지 말 것 — -vert는 '버트'로 약하게, v는 윗니를 아랫입술에"
+        },
+        {
+          "w": "radius",
+          "stress": "RAdius",
+          "note": "첫 RA에 강세(레이-디-어스). '라디우스'가 아니라 '레이'로 시작 — 모음 a를 '에이'로, 뒤 -dius는 짧고 약하게"
+        }
+      ],
+      "summary": "안녕하세요. 어젯밤 영하 11도였습니다. 어제 박스 암거 벽체를 타설했고 양생 천막 안에 열풍기가 돌고 있어 일산화탄소가 찰 수 있습니다. 혼자 들어가지 말고, 들어가기 전 입구에서 가스 수치를 확인하고 30ppm이 넘으면 들어가지 말고 저를 부르세요. 환기구는 열어 두고 연료는 열풍기를 끈 뒤에만 보충합니다. 10시에 거푸집 팀이 폼 패널을 인양하니 크레인 반경 밖에 있으세요. 어지럽거나 두통이 있으면 즉시 나와서 보고하세요. 질문 있나요? 안전하게 작업합시다."
+    }
+  ],
+  "soundPair": {
+    "label": "r / l",
+    "tip": "r은 혀끝을 어디에도 닿지 않게 살짝 뒤로 말고 입술을 조금 둥글게 내밀어 '(우)r'로 시작. l은 혀끝을 윗니 뒤 잇몸에 꾹 붙인 채 소리를 내고 뗌. 한국어 'ㄹ' 하나로 둘 다 내면 route가 loot처럼, real이 '리얼/릴'로 흐려짐.",
+    "pairs": [
+      [
+        "rate",
+        "late"
+      ],
+      [
+        "rice",
+        "lice"
+      ],
+      [
+        "wrong",
+        "long"
+      ],
+      [
+        "grass",
+        "glass"
+      ],
+      [
+        "pray",
+        "play"
+      ],
+      [
+        "arrive",
+        "alive"
+      ]
+    ],
+    "inScript": {
+      "r": [
+        "road",
+        "trunk",
+        "grow",
+        "around",
+        "expressway",
+        "trillion",
+        "route",
+        "run",
+        "north",
+        "regions",
+        "preliminary",
+        "real",
+        "orders",
+        "dropped",
+        "poured",
+        "curing",
+        "carbon",
+        "reading",
+        "refill",
+        "crew",
+        "crane",
+        "radius",
+        "right",
+        "report"
+      ],
+      "l": [
+        "long",
+        "plan",
+        "trillion",
+        "twelve",
+        "capital",
+        "still",
+        "preliminary",
+        "feasibility",
+        "length",
+        "also",
+        "pipeline",
+        "carefully",
+        "slowly",
+        "please",
+        "last",
+        "eleven",
+        "walls",
+        "culvert",
+        "alone",
+        "million",
+        "only",
+        "lift",
+        "panels",
+        "safely"
+      ]
+    }
+  }
+}
