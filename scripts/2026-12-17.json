@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "topic": "미국 허드슨 터널 프로젝트(약 160억 달러) 연말 보고 — 12월 15일 이사회: TBM 2대 뉴저지 구간 굴진 중, 1910년 이후 첫 신규 철도터널, 첫 공사 패키지(교량·지장물 이설) 완료, 2개 패키지 추가 발주, 강바닥 약 1,200피트 지반 안정화, 2027년 운영예산 승인",
+  "source": {
+    "title": "ROI-NJ / Tunneling Online, 2026-12-15",
+    "url": "https://www.roi-nj.com/2026/12/15/transportation/as-year-ends-gateway-development-commission-provides-progress-report-on-hudson-tunnel-project/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "The agency behind the Hudson Tunnel Project has given its year-end report.\nThe project will build a new rail tunnel between New Jersey and New York, at a cost of about sixteen billion dollars.\nAt a board meeting on December fifteenth, its leaders called this year historic.\nTunnel boring started in the autumn, and two machines are now digging on the New Jersey side.\nIt is the first new rail tunnel between the two states since nineteen ten.\nThe first construction package, a bridge and utility relocation job, is now finished.\nContracts for two more packages were also awarded.\nCrews have stabilized about twelve hundred feet of the riverbed before tunneling under the river.\nThe board also approved next year's operating budget.\nFor our own project, the lesson is simple.\nEarly work like utility relocation and ground improvement decides the schedule later.\nWe should finish these small packages first, so the main work can run without stops.",
+      "marked": "the AGency beHIND / the HUDson TUNnel PROJect / has GIVen its YEAR-END **rePORT**.\nthe PROJect will BUILD / a NEW RAIL TUNnel / between new JERsey and new YORK, / at a COST of aBOUT sixTEEN BILlion **DOLlars**.\nat a BOARD MEETing / on deCEMber fifTEENTH, / its LEADers called THIS YEAR **hisTORic**.\nTUNnel BORing STARTED in the **AUtumn**, / and TWO maCHINES are NOW DIGging / on the new JERsey **SIDE**.\nit is the FIRST NEW RAIL TUNnel / between the TWO STATES / since NINEteen **TEN**.\nthe FIRST conSTRUCtion PACKage, / a BRIDGE and uTILity reloCAtion JOB, / is NOW **FINished**.\nCONtracts for TWO MORE PACKages / were ALso **aWARDed**.\nCREWS have STAbilized / aBOUT TWELVE HUNdred FEET of the RIVerbed / beFORE TUNneling under the **RIVer**.\nthe BOARD ALso apPROVED / NEXT YEAR'S OPerating **BUDget**.\nfor our OWN PROJect, / the LESson is **SIMple**.\nEARly WORK like uTILity reloCAtion / and GROUND imPROVEment / deCIDES the SCHEDule **LATer**.\nwe should FINish these SMALL PACKages **FIRST**, / so the MAIN WORK can RUN / without **STOPS**.",
+      "vocab": [
+        {
+          "w": "relocation",
+          "stress": "reloCAtion",
+          "note": "셋째 CA에 강세(리-로-케이-션). 동사 RElocate는 첫 음절이라 명사도 앞에 힘주기 쉬움 — -tion 바로 앞 음절에 강세"
+        },
+        {
+          "w": "historic",
+          "stress": "hisTORic",
+          "note": "둘째 TOR에 강세(히-스토-릭). 명사 HIStory(첫 음절)에 끌려 '히스토릭'을 앞에 힘주기 쉬움 — -ic 바로 앞 음절에 강세"
+        },
+        {
+          "w": "stabilized",
+          "stress": "STAbilized",
+          "note": "첫 STA에 강세(스테이-벌-라이즈드). 한국인은 '스타빌라이즈드'로 -lize에 힘주기 쉬움 — 첫 음절 '스테이'를 길고 크게, 끝 -ized는 약하게"
+        }
+      ],
+      "summary": "뉴욕·뉴저지 허드슨 터널 사업이 12월 15일 연말 보고에서 TBM 굴진 시작·첫 패키지 완료·추가 발주·강바닥 안정화를 밝혔다 — 지장물 이설·지반개량 같은 선행 작업을 먼저 끝내야 본공사가 멈추지 않는다."
+    },
+    {
+      "kind": "site",
+      "scene": "협력업체 작업 조율·간섭 해결",
+      "situation": "철도 터널(NATM) 2차 라이닝 단계 현장 공무팀장이 방수 협력사(외국인 기술자)·라이닝 거푸집 협력사·전기 협력사를 모아 같은 구간(2+300~2+400) 방수 시트 용접과 라이닝 폼 진입 간섭을 조정",
+      "plain": "Good morning, everyone.\nWe have a clash in the tunnel, between chainage two plus three hundred and two plus four hundred.\nThe waterproofing team needs that section until next Wednesday.\nBut the lining form is scheduled to move in on Monday.\nIf both teams work there, the form will block the access for the membrane welding.\nSo here is my proposal.\nThe waterproofing team finishes the first sixty meters by Saturday evening.\nI will check it with the inspector on Monday morning.\nThe lining crew starts on that part only, from Monday afternoon.\nThe electrical crew will keep working at the portal until Wednesday.\nPlease send me your updated manpower plan by five today.\nAny concerns?",
+      "marked": "good MORNing, / **EVeryone**.\nwe HAVE a **CLASH** in the TUNnel, / between CHAINage TWO plus THREE HUNdred / and TWO plus FOUR **HUNdred**.\nthe WATerproofing TEAM NEEDS that SECtion / until NEXT **WEDnesday**.\nbut the LINing FORM is SCHEDuled / to MOVE in on **MONday**.\nif BOTH TEAMS WORK there, / the FORM will BLOCK the ACcess / for the MEMbrane **WELDing**.\nso HERE is my **proPOsal**.\nthe WATerproofing TEAM FINishes / the FIRST SIXty MEters / by SATurday **EVEning**.\ni will CHECK it with the inSPECtor / on MONday **MORNing**.\nthe LINing CREW STARTS on THAT PART **ONly**, / from MONday afterNOON.\nthe eLECtrical CREW will KEEP WORKing / at the PORtal / until **WEDnesday**.\nPLEASE SEND me your UPdated MANpower PLAN / by FIVE **toDAY**.\nANy **conCERNS**?",
+      "vocab": [
+        {
+          "w": "waterproofing",
+          "stress": "WATerproofing",
+          "note": "첫 WA에 주강세(워-러-프루-핑). 한국인은 '워터프루핑'을 균등하게 읽거나 proof에만 힘주기 쉬움 — 복합어는 앞 단어에 강세"
+        },
+        {
+          "w": "inspector",
+          "stress": "inSPECtor",
+          "note": "둘째 SPEC에 강세(인-스펙-터). '인스펙터'를 첫 음절 IN에 힘주기 쉬움 — in은 짧고 약하게"
+        },
+        {
+          "w": "manpower",
+          "stress": "MANpower",
+          "note": "첫 MAN에 강세(맨-파워). 한국인은 뒤 power를 세게 읽기 쉬움 — 복합 명사라 앞 MAN을 크게, power는 낮게"
+        }
+      ],
+      "summary": "2+300~2+400 구간 방수와 라이닝 폼이 겹치니, 방수팀은 토요일 저녁까지 첫 60m를 끝내고 월요일 아침 감리 검측 후 라이닝팀은 월요일 오후 그 구간만 시작, 전기팀은 수요일까지 갱구부 작업 — 오늘 5시까지 인력 계획 제출 요청."
+    }
+  ],
+  "soundPair": {
+    "label": "i / ɪ",
+    "tip": "/i/는 입꼬리를 옆으로 당기고 혀를 높고 앞으로 긴장시켜 길게 '이—'. /ɪ/는 혀와 입술의 힘을 빼고 혀를 조금 낮춰 짧게, '이'와 '에' 중간 소리로 끊어 냅니다.",
+    "pairs": [
+      [
+        "peel",
+        "pill"
+      ],
+      [
+        "deep",
+        "dip"
+      ],
+      [
+        "green",
+        "grin"
+      ],
+      [
+        "reach",
+        "rich"
+      ],
+      [
+        "eat",
+        "it"
+      ],
+      [
+        "least",
+        "list"
+      ]
+    ],
+    "inScript": {
+      "i": [
+        "fifteenth",
+        "meeting",
+        "machines",
+        "feet",
+        "team",
+        "needs",
+        "meters",
+        "evening",
+        "keep",
+        "please",
+        "sixteen"
+      ],
+      "ɪ": [
+        "billion",
+        "historic",
+        "digging",
+        "since",
+        "bridge",
+        "finished",
+        "simple",
+        "it",
+        "is",
+        "will",
+        "in",
+        "until",
+        "if",
+        "sixty",
+        "with",
+        "inspector"
+      ]
+    }
+  }
+}
