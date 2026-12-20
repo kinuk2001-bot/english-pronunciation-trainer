@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-20",
+  "topic": "영국 정부, 잉글랜드 신규 저수지 9곳 직접 관리 강화 — 국가 공급(delivery) 프로그램 발표(12월 18일): 조달·공급망·시공 통합 조정, 1만 명 이상 건설 일자리, 2050년 완공 목표(새 일정 미정), 1992년 이후 대형 저수지 준공 없음",
+  "source": {
+    "title": "Construction Enquirer / Building, 2026-12-18",
+    "url": "https://www.constructionenquirer.com/2026/12/18/government-to-speed-up-nine-reservoir-building-plan/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Britain plans to take more direct control of building nine new reservoirs in England.\nThe government announced a national delivery program on December eighteenth.\nUntil now, each water company has managed its own project.\nUnder the new plan, the state will help coordinate procurement, supply chains, and construction across all nine schemes.\nThe goal is to cut costs and speed up delivery.\nThe largest sites include Abingdon in Oxfordshire and two schemes in Lincolnshire and the Fens.\nOthers are planned in Kent, Somerset, Suffolk, the West Midlands, and West Sussex.\nTogether they should support more than ten thousand construction jobs.\nEngland has not finished a major reservoir since nineteen ninety two.\nThe current target for all nine is twenty fifty, and new dates have not been set.\nFor our projects, the lesson is clear.\nWhen many sites need the same materials and crews, shared planning saves time.\nWe should coordinate our orders with sister sites early, not compete for them.",
+      "marked": "BRITain PLANS to TAKE MORE diRECT conTROL / of BUILDing NINE NEW REServoirs / in **ENGland**.\nthe GOVernment anNOUNCED / a NAtional deLIVery PROgram / on deCEMber **eighTEENTH**.\nunTIL NOW, / EACH WAter COMpany / has MANaged its OWN **PROJect**.\nUNder the NEW PLAN, / the STATE will HELP coORdinate proCUREment, / SUPply CHAINS, / and conSTRUCtion / aCROSS all NINE **SCHEMES**.\nthe GOAL is to CUT **COSTS** / and SPEED UP deLIVery.\nthe LARGest SITES inCLUDE / ABingdon in OXfordshire / and TWO SCHEMES / in LINcolnshire / and the **FENS**.\nOTHers are PLANNED / in KENT, / SOMerset, / SUFfolk, / the WEST MIDlands, / and WEST **SUSsex**.\ntoGETHer / they should supPORT / MORE than TEN THOUsand / conSTRUCtion **JOBS**.\nENGland has NOT FINished a MAjor REServoir / since NINEteen NINEty **TWO**.\nthe CURrent TARget for ALL NINE / is TWENty FIFty, / and NEW DATES / have NOT been **SET**.\nfor OUR PROJects, / the LESson is **CLEAR**.\nwhen MANy SITES / NEED the SAME maTErials and CREWS, / SHARED PLANning SAVES **TIME**.\nwe should coORdinate our ORders / with SISter SITES **EARly**, / NOT comPETE for them.",
+      "vocab": [
+        {
+          "w": "reservoir",
+          "stress": "REServoir",
+          "note": "첫 음절 RES에 강세(REZ-er-vwar). 한국식 '레저버'를 평평하게 읽거나 끝 '-voir'에 힘주기 쉬움 — REZ를 세게, 뒤는 '어브와'로 약하게"
+        },
+        {
+          "w": "procurement",
+          "stress": "proCUREment",
+          "note": "둘째 CURE에 강세. '프로큐어먼트'에서 '프로'를 세게 치면 안 됨 — pro는 '프러'로 약하게, CURE를 길고 높게"
+        },
+        {
+          "w": "coordinate",
+          "stress": "coORdinate",
+          "note": "둘째 OR에 강세(4음절 co-OR-di-nate). '코디네이트'처럼 첫 '코'나 끝 '네이트'에 힘주는 오류가 흔함 — OR를 세게, 나머지는 짧게"
+        }
+      ],
+      "summary": "영국 정부가 잉글랜드 신규 저수지 9곳의 건설을 직접 챙기는 국가 프로그램을 12월 18일 발표. 그동안 수도회사별로 따로 관리하던 조달·공급망·시공을 통합 조정해 비용을 줄이고 속도를 높이려는 것. 옥스퍼드셔 애빙던, 링컨셔·펜스 등이 대형 사업이며 1만 명 이상 일자리 예상. 1992년 이후 대형 저수지 준공이 없고, 목표는 2050년이나 새 일정은 미정. 교훈: 여러 현장이 같은 자재·인력을 필요로 할 때는 공동 계획이 시간을 아낀다 — 자매 현장과 발주를 일찍 조율하자."
+    },
+    {
+      "kind": "site",
+      "scene": "한 주 정리·다음 주 위험요소",
+      "situation": "도심 지하철 정거장 개착(흙막이 가시설) 현장 공무팀장이 일요일에 외국인 감리원에게 이번 주 굴착·버팀보 실적과 경사계 변위 증가를 정리하고, 다음 주 한파·추가 굴착·굴착기 고장 위험과 대응을 설명",
+      "plain": "Here is my summary of this week at the station box.\nWe excavated down to level four, fourteen meters deep.\nWe installed the third row of struts and checked the preload.\nOn Thursday, the inclinometer behind the wall moved eleven millimeters.\nThat is still under the alert level of fifteen, but it is rising.\nNext week has three risks.\nFirst, a cold wave is coming on Tuesday, so the dewatering lines may freeze.\nWe will insulate the pipes and keep a backup pump ready.\nSecond, we dig to level five, so I will check monitoring data twice a day.\nThird, one excavator needs a hydraulic repair, so we booked a rental unit.\nI will send you the risk plan tonight.",
+      "marked": "HERE is my SUMmary / of this WEEK / at the STAtion **BOX**.\nwe EXcavated DOWN / to LEVel FOUR, / fourTEEN METers **DEEP**.\nwe inSTALLED the THIRD ROW of STRUTS / and CHECKED the **PREload**.\non THURSday, / the incliNOMeter / beHIND the WALL / MOVED eLEVen **MILlimeters**.\nthat is STILL UNder the aLERT LEVel of fifTEEN, / but it is **RISing**.\nNEXT WEEK has THREE **RISKS**.\nFIRST, / a COLD WAVE is COMing on TUESday, / so the deWAtering LINES / may **FREEZE**.\nwe will INsulate the PIPES / and KEEP a BACKup PUMP **REAdy**.\nSECond, / we DIG to LEVel **FIVE**, / so i will CHECK MONitoring DAta / TWICE a DAY.\nTHIRD, / one EXcavator NEEDS a hyDRAUlic rePAIR, / so we BOOKED a RENtal **UNit**.\ni will SEND you the RISK PLAN **toNIGHT**.",
+      "vocab": [
+        {
+          "w": "inclinometer",
+          "stress": "incliNOMeter",
+          "note": "넷째 음절 NOM에 강세(in-cli-NOM-e-ter). '인클라이노미터'처럼 '클라이'에 힘주기 쉬움 — 동사 inCLINE과 강세 위치가 다름. -meter 계열(theRMOMeter)은 바로 앞 음절이 강세"
+        },
+        {
+          "w": "excavator",
+          "stress": "EXcavator",
+          "note": "첫 음절 EX에 강세. '익스카베이터'에서 '베이'를 세게 치는 오류가 흔함 — EX를 세게, -ca-va-tor는 약하게. 명사 excaVAtion은 강세가 VA로 이동"
+        },
+        {
+          "w": "hydraulic",
+          "stress": "hyDRAUlic",
+          "note": "둘째 DRAU에 강세(hy-DRAW-lik). '하이드롤릭'을 '하이'에 힘주어 읽기 쉬움 — hy는 짧게, DRAU를 길고 세게. -ic 앞 음절이 강세인 규칙"
+        }
+      ],
+      "summary": "이번 주 정거장 개착 4단(14m)까지 굴착, 3단 버팀보 설치·선행하중 점검 완료. 목요일 흙막이 벽 배면 경사계 11mm 변위 — 주의 기준 15mm 이하지만 증가 중. 다음 주 위험: 화요일 한파로 배수(dewatering) 배관 동결 우려 — 배관 보온·예비 펌프 대기, 5단 굴착 진행 — 계측 하루 두 번 확인, 굴착기 유압 고장 — 임대 장비 예약 완료. 위험 대응 계획은 오늘 밤 송부."
+    }
+  ],
+  "soundPair": {
+    "label": "æ / e",
+    "tip": "æ는 턱을 아래로 크게 떨어뜨리고 입꼬리를 옆으로 당기며 혀를 낮고 앞에 두는 '애~'입니다. e는 턱을 반쯤만 내린 짧은 '에' — 손가락 하나가 겨우 들어갈 정도로 벌려 턱 높이 차이로 구별하세요.",
+    "pairs": [
+      [
+        "bag",
+        "beg"
+      ],
+      [
+        "mat",
+        "met"
+      ],
+      [
+        "gas",
+        "guess"
+      ],
+      [
+        "land",
+        "lend"
+      ],
+      [
+        "sad",
+        "said"
+      ],
+      [
+        "pack",
+        "peck"
+      ]
+    ],
+    "inScript": {
+      "æ": [
+        "plan",
+        "plans",
+        "planned",
+        "planning",
+        "has",
+        "that",
+        "backup",
+        "Abingdon"
+      ],
+      "e": [
+        "West",
+        "Kent",
+        "ten",
+        "set",
+        "help",
+        "lesson",
+        "next",
+        "check",
+        "send",
+        "rental",
+        "level",
+        "eleven"
+      ]
+    }
+  }
+}
