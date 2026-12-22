@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "topic": "한국 정부, 미국 텍사스 가스복합발전소 '프로젝트 스타'에 2차 76억 달러 투입 승인(12월 18일 발표, 22일까지 송금) — 총 6.5GW·사업비 약 223억 달러, AI 데이터센터 전력 공급, 3,500억 달러 대미 투자 1호 사업, 9월 24억 달러 포함 누적 약 45%, 2029년 첫 가동·2032년 전면 가동",
+  "source": {
+    "title": "Korea Times / OilPrice / SCMP, 2026-12-18",
+    "url": "https://koreatimes.co.kr/economy/20261218/korea-approves-76-bil-for-texas-energy-project"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "South Korea has approved a second payment for a huge power plant in Texas.\nThe government announced on Friday that it will send seven point six billion dollars to the project by December twenty second.\nThe plant, called Project Star, will burn natural gas and supply power to large AI data centers.\nIts total capacity will be about six and a half gigawatts, and the total cost is about twenty two billion dollars.\nKorea sent two point four billion dollars in September, so its share is now about forty five percent.\nThis is the first project under Korea's large investment package in the United States.\nThe first units should start running in twenty twenty nine, with full operation by twenty thirty two.\nFor our project, there is a clear lesson.\nWhen money arrives in stages, every stage depends on visible progress.\nWe should report our progress honestly and on time, so the next payment is never delayed.",
+      "marked": "SOUTH koREa has apPROVED / a SECond PAYment / for a HUGE POWer PLANT / in **TEXas**.\nthe GOVernment anNOUNCED on FRIday / that it will SEND SEVen point SIX BILLion DOLlars / to the PROject / by deCEMber TWENty **SECond**.\nthe PLANT, / CALLED PROject **STAR**, / will BURN NATural **GAS** / and supPLY POWer / to LARGE AI DAta **CENters**.\nits TOtal caPACity / will be aBOUT SIX and a HALF **GIGawatts**, / and the TOtal COST / is aBOUT TWENty TWO BILLion **DOLlars**.\nkoREa SENT TWO point FOUR BILLion DOLlars / in sepTEMber, / so its SHARE is NOW / aBOUT FORty FIVE per**CENT**.\nthis is the FIRST PROject / under koREa's LARGE inVESTment **PACKage** / in the uNITed **STATES**.\nthe FIRST UNits should START **RUNning** / in TWENty TWENty NINE, / with FULL opeRAtion / by TWENty THIRty **TWO**.\nfor OUR PROject, / there is a CLEAR **LESson**.\nwhen MONey arRIVES in **STAGes**, / EVery STAGE dePENDS / on VISible **PROgress**.\nwe should rePORT our PROgress / HONestly and on **TIME**, / so the NEXT PAYment / is NEVer deLAYED.",
+      "vocab": [
+        {
+          "w": "capacity",
+          "stress": "caPACity",
+          "note": "둘째 PAC에 강세('커패서티'). 한국인은 '캐파'처럼 첫 음절을 세게 읽기 쉬움 — ca는 '커'로 약하게, PAC을 높고 길게, -city는 흐리게"
+        },
+        {
+          "w": "gigawatt",
+          "stress": "GIGawatt",
+          "note": "첫 GIG에 강세, watt는 약하게. '기가와트'를 균등하게 읽거나 '와트'에 힘주지 말 것 — 단위 복합어는 앞쪽 강세"
+        },
+        {
+          "w": "investment",
+          "stress": "inVESTment",
+          "note": "둘째 VEST에 강세. v를 '베'(b)로 읽으면 best처럼 들림 — 윗니를 아랫입술에 대고 VEST를 떨리듯 세게, in과 -ment는 약하게"
+        }
+      ],
+      "summary": "한국 정부가 12월 18일(금) 미국 텍사스 대형 가스발전소 '프로젝트 스타'에 2차 76억 달러를 22일까지 보내기로 승인. AI 데이터센터에 전력 공급, 총 용량 약 6.5GW·사업비 약 223억 달러. 9월 24억 달러를 합쳐 한국 몫은 약 45%. 대미 투자 패키지 1호 사업으로 2029년 첫 가동, 2032년 전면 가동 예정. 교훈: 돈이 단계별로 들어올 때 각 단계는 눈에 보이는 진척에 달려 있음 — 공정을 정직하고 제때 보고해 다음 기성이 늦어지지 않게 할 것."
+    },
+    {
+      "kind": "site",
+      "scene": "감리단 검측·승인 요청",
+      "situation": "도로 성토(토공) 현장 공무팀장이 외국인 감리원에게 3+100~3+200 구간 4층 성토(층두께 30cm, 진동롤러 8회 다짐) 평판재하시험 2개소·들밀도시험(모래치환법) 3개소 입회를 요청하고, 목요일 비 예보 전 5층 포설을 위해 오후 3시까지 승인 요청",
+      "plain": "Good morning, and thanks for coming out to the embankment.\nWe finished the fourth layer of fill between station three plus one hundred and three plus two hundred.\nEach layer is thirty centimeters thick, and we compacted it with eight passes of the vibratory roller.\nThis morning, we would like you to witness the plate load test at two points.\nWe will also check the density with the sand cone method at three locations.\nYesterday's moisture content was within the allowed range.\nIf the results pass, please approve the next layer.\nRain is forecast for Thursday, so we want to place and roll the fifth layer tomorrow.\nCould you give us your approval by three o'clock?",
+      "marked": "good MORNing, / and THANKS for COMing OUT / to the **emBANKment**.\nwe FINished the FOURTH LAYer of **FILL** / beTWEEN STAtion THREE plus one HUNdred / and THREE plus two **HUNdred**.\nEACH LAYer is THIRty CENtimeters **THICK**, / and we comPACTed it / with EIGHT PASSes / of the VIbratory **ROLLer**.\nthis MORNing, / we would LIKE you to WITness / the PLATE LOAD **TEST** / at TWO POINTS.\nwe will ALso CHECK the **DENsity** / with the SAND CONE method / at THREE loCAtions.\nYESterday's MOISture CONtent / was withIN the alLOWED **RANGE**.\nif the reSULTS **PASS**, / please apPROVE the NEXT LAYer.\nRAIN is FORecast for **THURSday**, / so we WANT to PLACE and ROLL the FIFTH LAYer / to**MORrow**.\ncould you GIVE us your apPROVal / by THREE o'**CLOCK**?",
+      "vocab": [
+        {
+          "w": "embankment",
+          "stress": "emBANKment",
+          "note": "둘째 BANK에 강세('임뱅크먼트'). 첫 음절 '엠'을 세게 읽기 쉬움 — em은 '임'으로 짧게, BANK를 높고 크게, -ment는 약하게"
+        },
+        {
+          "w": "vibratory",
+          "stress": "VIbratory",
+          "note": "첫 VI에 강세(미국식 '바이브러토리'). 한국인은 vibrate(VIbrate)를 따라 BRA에 힘을 주거나 v를 b로 읽기 쉬움 — 윗니·아랫입술로 VI를 강하게, 나머지는 빠르게"
+        },
+        {
+          "w": "density",
+          "stress": "DENsity",
+          "note": "첫 DEN에 강세('덴서티'). 세 음절을 '덴-시-티'로 똑같이 끊지 말고 DEN만 세게, -sity는 짧고 흐리게"
+        }
+      ],
+      "summary": "좋은 아침입니다, 성토 현장까지 나와 주셔서 감사합니다. 3+100~3+200 구간 4층 성토를 마쳤습니다. 층두께 30cm, 진동롤러 8회 다짐했습니다. 오늘 오전 2개소 평판재하시험에 입회해 주시고, 3개소는 모래치환법으로 밀도도 확인하겠습니다. 어제 함수비는 허용 범위 안이었습니다. 결과가 합격이면 다음 층을 승인해 주십시오. 목요일 비 예보가 있어 내일 5층을 포설·다짐하려 합니다. 3시까지 승인해 주실 수 있겠습니까?"
+    }
+  ],
+  "soundPair": {
+    "label": "v / b",
+    "tip": "v는 윗니 끝을 아랫입술 안쪽에 가볍게 대고 성대를 울리며 바람을 계속 흘려 '브으' 하고 진동을 냅니다. b는 두 입술을 완전히 붙였다가 한 번에 터뜨립니다 — 한국어 'ㅂ'으로 v를 대신하면 vent가 bent로 들립니다.",
+    "pairs": [
+      [
+        "vent",
+        "bent"
+      ],
+      [
+        "vase",
+        "base"
+      ],
+      [
+        "veil",
+        "bail"
+      ],
+      [
+        "van",
+        "ban"
+      ],
+      [
+        "vat",
+        "bat"
+      ],
+      [
+        "marvel",
+        "marble"
+      ]
+    ],
+    "inScript": {
+      "v": [
+        "approval",
+        "approve",
+        "approved",
+        "arrives",
+        "every",
+        "five",
+        "give",
+        "government",
+        "investment",
+        "never",
+        "seven",
+        "vibratory",
+        "visible"
+      ],
+      "b": [
+        "about",
+        "be",
+        "between",
+        "billion",
+        "burn",
+        "by",
+        "december",
+        "embankment",
+        "september",
+        "vibratory",
+        "visible"
+      ]
+    }
+  }
+}
