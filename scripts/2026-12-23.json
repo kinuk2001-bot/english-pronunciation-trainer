@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "topic": "국토교통부, 첫 '철도 지하화 통합개발 종합계획' 발표(12월 22일, 23일 고시) — 신규 9곳+선도사업 3곳 등 전국 12개 구간, 최대 구간 경부선 서울역~금천구청 약 34.7km·약 17.2조 원, 전체 사업비 약 53.6조 원 추산, 상부 부지 개발이익으로 공사비 충당, 신규 사업은 예비타당성 검토 후 기본계획",
+  "source": {
+    "title": "Seoul Economic Daily / Kyunghyang Shinmun / SBS / Nocut News, 2026-12-22",
+    "url": "https://en.sedaily.com/realestate/2026/12/22/seoul-geumcheon-rail-line-goes-underground-in-12-site-plan"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "South Korea has announced its first national plan to move railway lines underground.\nThe transport ministry said on Tuesday that the plan covers twelve sections in cities across the country.\nNine of them are new, and three are pilot projects that were chosen last year.\nThe largest section runs for about thirty five kilometers from Seoul Station to Geumcheon.\nIts cost alone is estimated at about seventeen trillion won.\nIn total, the program could cost more than fifty trillion won.\nThe idea is to build tunnels for the trains and then develop the land above them.\nMoney from that development should pay for much of the construction.\nThe new projects still need a feasibility review before detailed planning begins.\nFor our project, the lesson is clear.\nUnderground work in a busy city depends on good ground data and careful planning with neighbors.\nWe should check every risk early, because surprises underground are always expensive.",
+      "marked": "SOUTH koREa has anNOUNCED / its FIRST NAtional PLAN / to MOVE RAILway LINES under**GROUND**.\nthe TRANSport MINistry SAID on TUESday / that the PLAN COVers TWELVE SECtions / in CITies aCROSS the **COUNtry**.\nNINE of them are **NEW**, / and THREE are PIlot PROjects / that were CHOsen LAST **YEAR**.\nthe LARGest SECtion / RUNS for aBOUT THIRty FIVE kiLOmeters / from SEOUL STAtion to **GEUMcheon**.\nits COST aLONE / is ESTimated at aBOUT sevenTEEN TRILLion **WON**.\nin TOtal, / the PROgram could COST / MORE than FIFty TRILLion **WON**.\nthe iDEA is to BUILD TUNnels for the TRAINS / and THEN deVELop the LAND a**BOVE** them.\nMONey from that deVELopment / should PAY for MUCH of the con**STRUC**tion.\nthe NEW PROjects / STILL NEED a feasiBILity reVIEW / beFORE deTAILED PLANning **beGINS**.\nfor OUR PROject, / the LESson is **CLEAR**.\nUNderground WORK in a BUSy CIty / dePENDS on GOOD GROUND DAta / and CAREful PLANning with **NEIGHbors**.\nwe should CHECK EVery RISK EARly, / beCAUSE surPRISes underGROUND / are ALways **exPENsive**.",
+      "vocab": [
+        {
+          "w": "feasibility",
+          "stress": "feasiBILity",
+          "note": "넷째 BIL에 강세(피-저-빌-러-티). 한국인은 '피지빌리티'를 평평하게 읽거나 첫 FEA를 세게 읽기 쉬움 — fea·si는 짧게 흘리고 BIL만 높고 길게, -ity는 약하게"
+        },
+        {
+          "w": "kilometer",
+          "stress": "kiLOmeter",
+          "note": "미국식은 둘째 LO에 강세(킬-라-머-터). 한국인은 '킬로미터'를 네 박 똑같이 읽기 쉬움 — LO를 세게, 뒤 meter는 '머러'처럼 약하게. 영국식 KIlometre도 통하지만 한 가지로 일관되게"
+        },
+        {
+          "w": "development",
+          "stress": "deVELopment",
+          "note": "둘째 VEL에 강세(디-벨-럽-먼트). 한국인은 '디벨롭먼트'로 다섯 박을 고르게 읽기 쉬움 — de는 '디/더'로 짧게, VEL을 크게, -opment는 '럽먼'으로 줄여 한 박처럼"
+        }
+      ],
+      "summary": "국토부가 첫 철도 지하화 종합계획을 발표했다. 전국 12개 구간(신규 9·선도 3), 최대 구간은 서울역~금천구청 약 35km·약 17조 원, 전체 50조 원 이상. 선로를 지하로 넣고 상부 부지 개발이익으로 공사비를 충당하는 구조이며, 신규 사업은 타당성 검토가 남았다. 교훈: 도심 지하공사는 지반 자료와 주민 협의가 관건 — 위험은 일찍 점검해야 한다."
+    },
+    {
+      "kind": "site",
+      "scene": "아침 조회·안전교육(TBM)",
+      "situation": "도로 터널(NATM) 굴착 현장 공무팀장이 영하 8도 아침 TBM에서 외국인 기술자·작업자에게 갱구부 결빙 주의, 오전 11시 좌측 터널 막장 발파 전 전원 대피·명찰 확인, 발파 후 30분 가스 측정 전 출입 금지, 숏크리트 보호구, 천단부 록볼트·부석 확인을 지시",
+      "plain": "Good morning, everyone.\nThis is our toolbox meeting.\nIt is minus eight degrees today, so the tunnel floor near the portal may be icy.\nWalk slowly and hold the rail when you climb onto the jumbo.\nWe will blast at the face of the left tunnel around eleven o'clock.\nBefore the blast, everyone must leave the tunnel, and I will count all the name tags at the entrance.\nAfter the blast, nobody goes in for thirty minutes, until the gas level is checked.\nThe shotcrete crew should wear masks and goggles.\nCheck the rock bolts near the crown before you work under them.\nIf you see loose rock, stop and call me right away.\nAny questions?\nOkay, let's work safely.",
+      "marked": "good MORNing, / **EVeryone**.\nthis is our TOOLbox **MEETing**.\nit is MInus EIGHT deGREES toDAY, / so the TUNnel FLOOR near the PORtal / may be **Icy**.\nWALK **SLOWly** / and HOLD the RAIL / when you CLIMB onto the JUMbo.\nwe will BLAST at the FACE of the LEFT TUNnel / aROUND eLEVen o'**CLOCK**.\nbeFORE the BLAST, / EVeryone must LEAVE the TUNnel, / and I will COUNT ALL the NAME TAGS / at the **ENtrance**.\nAFter the BLAST, / NObody goes IN for THIRty **MINutes**, / unTIL the GAS LEVel is CHECKED.\nthe SHOTcrete CREW / should WEAR MASKS and **GOGgles**.\nCHECK the ROCK BOLTS near the **CROWN** / beFORE you WORK under them.\nif you SEE LOOSE **ROCK**, / STOP and CALL me RIGHT aWAY.\nANy **QUEStions**?\noKAY, / let's WORK **SAFEly**.",
+      "vocab": [
+        {
+          "w": "shotcrete",
+          "stress": "SHOTcrete",
+          "note": "첫 SHOT에 강세(샷-크릿). 한국인은 '숏크리트'로 네 박에 뒤를 올려 읽기 쉬움 — SHOT를 세게, crete는 '크릿' 한 박으로 짧게. 끝 t는 거의 삼키듯"
+        },
+        {
+          "w": "portal",
+          "stress": "PORtal",
+          "note": "첫 POR에 강세(포-를). 한국인은 '포탈'로 뒤 '탈'을 세게 읽기 쉬움 — POR를 길게, -tal은 '를/럴'처럼 약하게 흘림"
+        },
+        {
+          "w": "entrance",
+          "stress": "ENtrance",
+          "note": "첫 EN에 강세(엔-트런스). 한국인은 '엔트런스'를 고르게 읽거나 TRANCE를 세게 읽기 쉬움 — 명사는 EN, 뒤 trance를 세게 읽으면 '황홀하게 하다'라는 다른 동사(enTRANCE)가 됨"
+        }
+      ],
+      "summary": "좋은 아침입니다. TBM입니다. 오늘 영하 8도라 갱구 근처 바닥이 얼었을 수 있으니 천천히 걷고 점보에 오를 때 난간을 잡으세요. 오늘 11시경 좌측 터널 막장 발파 — 발파 전 전원 터널 밖으로, 입구에서 명찰을 모두 셉니다. 발파 후 가스 측정 전 30분간 출입 금지. 숏크리트 조는 마스크·보안경 착용. 천단부 록볼트를 확인하고 작업하며, 부석이 보이면 멈추고 바로 연락하세요. 질문 있나요? 안전하게 작업합시다."
+    }
+  ],
+  "soundPair": {
+    "label": "r / l",
+    "tip": "r은 혀끝을 어디에도 닿지 않게 살짝 뒤로 말고 입술을 조금 둥글게 내밀어 '(우)r'로 시작. l은 혀끝을 윗니 뒤 잇몸에 꾹 붙였다가 뗌. 한국어 'ㄹ' 하나로 둘 다 내면 rock이 lock처럼, right가 light처럼 들림.",
+    "pairs": [
+      [
+        "rock",
+        "lock"
+      ],
+      [
+        "right",
+        "light"
+      ],
+      [
+        "road",
+        "load"
+      ],
+      [
+        "fry",
+        "fly"
+      ],
+      [
+        "correct",
+        "collect"
+      ],
+      [
+        "crowd",
+        "cloud"
+      ]
+    ],
+    "inScript": {
+      "r": [
+        "railway",
+        "run",
+        "across",
+        "three",
+        "around",
+        "trillion",
+        "program",
+        "trains",
+        "review",
+        "risk",
+        "surprises",
+        "ground",
+        "rail",
+        "crew",
+        "rock",
+        "crown",
+        "right",
+        "entrance",
+        "degrees",
+        "floor"
+      ],
+      "l": [
+        "lines",
+        "plan",
+        "pilot",
+        "last",
+        "largest",
+        "alone",
+        "fifty",
+        "land",
+        "develop",
+        "clear",
+        "planning",
+        "slowly",
+        "hold",
+        "rail",
+        "climb",
+        "blast",
+        "left",
+        "eleven",
+        "clock",
+        "leave",
+        "all",
+        "level",
+        "loose",
+        "call",
+        "safely"
+      ]
+    }
+  }
+}
