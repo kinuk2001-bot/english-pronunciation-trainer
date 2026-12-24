@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-24",
+  "topic": "프랑스 EDF, 신형 원자로 EPR2 6기(펜리·그라블린·뷔제 3개 부지에 2기씩) 주 토목공사 계약 체결 — 12월 18일, 약 120억 유로(2020년 가격), 프랑스 건설사 5곳 컨소시엄·부지별 주관사, 원자로·핵연료·터빈 건물 포함, 12월 최종투자결정, 펜리 첫 콘크리트 2029년 3월 예정",
+  "source": {
+    "title": "EDF / World Nuclear News, 2026-12-18~21",
+    "url": "https://www.edf.fr/en/edf-awards-nexen-epr2-consortium-the-civil-engineering-contract-for-the-construction-of-six-epr2-reactors-in-france"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "France's state power company, EDF, has signed the main civil engineering contract for six new nuclear reactors.\nThe reactors will be built in pairs at three existing nuclear sites.\nThe deal was signed on December eighteenth and is worth about twelve billion euros, based on twenty twenty prices.\nA group of five French builders will share the work, and one firm will lead each site.\nThe scope includes the reactor buildings, the fuel buildings, the turbine halls and other industrial buildings.\nEDF made its final investment decision on the six reactors earlier this month.\nEarly works at the first site began in twenty twenty-three, and the first concrete there is planned for March twenty twenty-nine.\nFor our own projects, there are two lessons.\nFirst, even inside a big joint venture, each site needs one clear leader.\nSecond, we should fix the scope between partners early, long before the first concrete is poured.",
+      "marked": "FRANCE'S STATE POWer COMpany, / EDF, / has SIGNED the MAIN CIVil engiNEERing CONtract / for SIX NEW NUclear **reACtors**.\nthe reACtors will be BUILT in PAIRS / at THREE exISTing NUclear **SITES**.\nthe DEAL was SIGNED on deCEMber eighTEENTH / and is WORTH aBOUT TWELVE BILlion **EUros**, / BASED on TWENty TWENty PRICes.\na GROUP of FIVE FRENCH BUILDers / will SHARE the WORK, / and ONE FIRM will LEAD EACH **SITE**.\nthe SCOPE inCLUDES the reACtor BUILDings, / the FUEL BUILDings, / the TURbine HALLS / and OTHer inDUStrial **BUILDings**.\nEDF MADE its FInal inVESTment deCIsion / on the SIX reACtors / EARlier this **MONTH**.\nEARly WORKS at the FIRST SITE / beGAN in TWENty twenty-THREE, / and the FIRST CONcrete there / is PLANNED for MARCH twenty twenty-**NINE**.\nfor our OWN PROJects, / there are TWO **LESsons**.\nFIRST, / EVen inSIDE a BIG JOINT VENture, / EACH SITE NEEDS one CLEAR **LEADer**.\nSECond, / we should FIX the SCOPE between PARTners EARly, / LONG beFORE the FIRST CONcrete is **POURED**.",
+      "vocab": [
+        {
+          "w": "engineering",
+          "stress": "engiNEERing",
+          "note": "셋째 NEER에 강세(엔-지-니어-링). 동사 ENgine에 끌려 첫 음절 '엔'에 힘주기 쉬움 — -eer 음절을 길고 크게"
+        },
+        {
+          "w": "industrial",
+          "stress": "inDUStrial",
+          "note": "둘째 DUS에 강세(인-더스-트리얼). 명사 INdustry(첫 음절)처럼 '인더스트리얼'을 앞에 힘주기 쉬움 — 형용사는 강세가 둘째로 이동"
+        },
+        {
+          "w": "nuclear",
+          "stress": "NUclear",
+          "note": "첫 NU에 강세(뉴-클리어). 한국인은 '뉴클리어'를 균등하게 읽거나 -clear에 힘주기 쉬움 — 앞 '뉴'를 크게, 뒤는 약하게 '클리어'"
+        }
+      ],
+      "summary": "프랑스 EDF가 12월 18일 신형 원자로 6기의 주 토목공사(약 120억 유로)를 건설사 5곳 컨소시엄과 계약했다 — 큰 공동도급일수록 현장마다 주관사를 하나로 정하고, 첫 타설 전에 업체 간 업무 범위를 일찍 확정해야 한다."
+    },
+    {
+      "kind": "site",
+      "scene": "협력업체 작업 조율·간섭 해결",
+      "situation": "하천 횡단 교량 하부공(교각 기초 콘크리트) 현장 공무팀장이 목요일 오후 콘크리트 협력사·항타 협력사(외국인 기술자)·철근 협력사를 모아, 내일 아침 3번 교각 기초 타설용 펌프카 위치와 4번 교각 항타용 크레인 위치가 동쪽에서 겹치는 간섭을 조정",
+      "plain": "Thanks for coming, everyone.\nWe have a conflict at pier three tomorrow.\nThe concrete team plans to pour the footing at seven in the morning.\nThey need the pump truck on the east side of the pier.\nBut the piling crew wants to keep the big crane there, to drive piles for pier four.\nSo let's do this.\nThe piling crew moves the crane to the west access road tonight, before ten.\nThey can start piling again at one in the afternoon, after the pour is mostly done.\nThe rebar team must finish the final tie wire check by six this evening.\nI will meet the inspector at pier three at six thirty.\nIs everyone clear?",
+      "marked": "thanks for COMing, / **EVeryone**.\nwe HAVE a **CONflict** / at PIER THREE toMORrow.\nthe CONcrete TEAM PLANS / to POUR the **FOOTing** / at SEVen in the MORNing.\nthey NEED the PUMP TRUCK / on the EAST SIDE of the **PIER**.\nbut the PILing CREW wants to KEEP the BIG CRANE there, / to DRIVE PILES for PIER **FOUR**.\nso LET'S do **THIS**.\nthe PILing CREW MOVES the CRANE / to the WEST ACcess ROAD **toNIGHT**, / beFORE TEN.\nthey can START PILing aGAIN / at ONE in the afterNOON, / after the POUR is MOSTly **DONE**.\nthe REbar TEAM must FINish the FInal TIE WIRE CHECK / by SIX this **EVEning**.\ni will MEET the inSPECtor / at PIER THREE / at six **THIRty**.\nis EVeryone **CLEAR**?",
+      "vocab": [
+        {
+          "w": "concrete",
+          "stress": "CONcrete",
+          "note": "명사는 첫 CON에 강세(칸-크릿). 한국어 '콘크리트'처럼 네 음절을 균등하게 읽기 쉬움 — 두 음절로, 앞을 크게, 끝 t는 살짝"
+        },
+        {
+          "w": "access",
+          "stress": "ACcess",
+          "note": "첫 AC에 강세(액-세스). '억세스'로 둘째 음절에 힘주거나 첫 모음을 '어'로 내기 쉬움 — 입을 벌린 '애'를 크게"
+        },
+        {
+          "w": "rebar",
+          "stress": "REbar",
+          "note": "첫 RE에 강세(리-바). 한국인은 '레바'로 첫 모음을 '에'로 짧게 읽거나 bar에 힘주기 쉬움 — 앞 '리'를 길고 크게"
+        }
+      ],
+      "summary": "내일 아침 7시 3번 교각 기초 타설용 펌프카와 4번 교각 항타 크레인이 동쪽에서 겹치니, 항타팀은 오늘 밤 10시 전 크레인을 서쪽 진입로로 옮기고 내일 오후 1시 재개, 철근팀은 오늘 6시까지 결속 최종 점검, 6시 반 감리 검측."
+    }
+  ],
+  "soundPair": {
+    "label": "i / ɪ",
+    "tip": "/i/는 입꼬리를 옆으로 당기고 혀를 높고 앞으로 긴장시켜 길게 '이—'. /ɪ/는 혀와 입술의 힘을 빼고 혀를 조금 낮춰 짧게, '이'와 '에' 중간 소리로 끊어 냅니다.",
+    "pairs": [
+      [
+        "sheep",
+        "ship"
+      ],
+      [
+        "leave",
+        "live"
+      ],
+      [
+        "seat",
+        "sit"
+      ],
+      [
+        "feel",
+        "fill"
+      ],
+      [
+        "beat",
+        "bit"
+      ],
+      [
+        "heel",
+        "hill"
+      ]
+    ],
+    "inScript": {
+      "i": [
+        "eighteenth",
+        "each",
+        "lead",
+        "leader",
+        "needs",
+        "team",
+        "need",
+        "east",
+        "keep",
+        "meet",
+        "evening",
+        "even"
+      ],
+      "ɪ": [
+        "civil",
+        "six",
+        "billion",
+        "will",
+        "industrial",
+        "inside",
+        "big",
+        "fix",
+        "is",
+        "this",
+        "it",
+        "finish",
+        "with",
+        "inspector",
+        "in",
+        "its",
+        "existing"
+      ]
+    }
+  }
+}
