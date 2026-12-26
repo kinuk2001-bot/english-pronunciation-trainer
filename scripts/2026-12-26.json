@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "topic": "서울시, 올해 정비사업(재개발·재건축) 25곳에서 3만1188가구 착공 — 연간 목표 3만 가구의 104%(12월 24일 대시민보고회), 10월까지 14곳 1만5천여 가구에 그쳤으나 조합 11곳·시공사 5곳·자치구 8곳과 공동협력 협약 후 공사비 갈등·인허가 지연 해소, 내년 상반기 1만4천 가구 착공 계획",
+  "source": {
+    "title": "뉴시스, 2026-12-24 (머니투데이·이투데이·아시아경제 보도 교차 확인)",
+    "url": "https://www.newsis.com/view/NISX20261224_0003922443"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Seoul says it has met its housing target for this year.\nOn Thursday, the city reported that construction started on thirty-one thousand one hundred eighty-eight homes at twenty-five redevelopment sites.\nThat is about one hundred four percent of the annual goal of thirty thousand.\nBy October, only fourteen sites, about fifteen thousand homes, had broken ground.\nMany projects were stuck on cost disputes between owners and builders, and on slow permits.\nSo the city signed a joint agreement with eleven housing associations, five builders, and eight district offices.\nAfter that, all eleven remaining sites started work before the end of the year.\nThe city plans to start about fourteen thousand more homes in the first half of next year.\nFor our project, the lesson is simple.\nBig delays come from small decisions waiting on different people.\nIf we bring the owner, the permit office, and our subcontractors to one table every week, we can move much faster.",
+      "marked": "SEOUL SAYS / it has MET its HOUSing **TARget** / for THIS YEAR.\non THURSday, / the CITy rePORTed / that conSTRUCtion STARTed / on THIRty-ONE THOUsand ONE HUNdred EIGHty-EIGHT HOMES / at TWENty-FIVE redeVELopment **SITES**.\nTHAT is aBOUT ONE HUNdred FOUR perCENT / of the ANnual GOAL / of THIRty **THOUsand**.\nby ocTOber, / ONly FOURteen SITES, / aBOUT FIFteen THOUsand HOMES, / had BROKen **GROUND**.\nMAny PROJects were STUCK / on COST disPUTES / between OWNers and BUILDers, / and on SLOW **PERmits**.\nSO the CITy SIGNED / a **JOINT** aGREEment / with eLEVen HOUSing associAtions, / FIVE BUILDers, / and EIGHT DIStrict OFfices.\nAFter THAT, / ALL eLEVen reMAINing SITES / STARTed WORK / beFORE the END of the **YEAR**.\nthe CITy PLANS / to START aBOUT FOURteen THOUsand MORE HOMES / in the FIRST HALF of NEXT **YEAR**.\nfor OUR PROJect, / the LESson is **SIMple**.\nBIG deLAYS / COME from SMALL deCIsions / WAITing on DIFferent **PEOple**.\nif we BRING the OWNer, / the PERmit OFfice, / and our SUBcontractors / to ONE TAble EVery WEEK, / we can MOVE much **FASTer**.",
+      "vocab": [
+        {
+          "w": "redevelopment",
+          "stress": "redeVELopment",
+          "note": "주강세는 셋째 음절 VEL, 첫 음절 re-에 약한 보조강세. '리디벨롭먼트'를 첫 음절 '리'나 끝 '먼트'에 힘주어 읽기 쉬움 — develop의 VEL 강세를 그대로 유지."
+        },
+        {
+          "w": "permit",
+          "stress": "PERmit (명사) / perMIT (동사)",
+          "note": "명사(허가)는 앞 PER, 동사(허락하다)는 뒤 MIT에 강세. 원고의 'slow permits', 'permit office'는 명사라 PER를 세게. 한국인은 품사와 상관없이 '퍼밋'으로 평평하게 읽기 쉬움."
+        },
+        {
+          "w": "associations",
+          "stress": "associAtions",
+          "note": "-tion 바로 앞 A(에이)에 강세: as-so-see-AY-shunz. 첫 음절 as-는 약한 '어'. '어소시에이션'을 '소'에 힘주어 읽는 실수가 흔함."
+        }
+      ],
+      "summary": "서울시가 12월 24일 올해 정비사업장 25곳에서 3만1188가구가 착공해 연간 목표(3만 가구)의 104%를 달성했다고 밝혔다. 10월까지는 14곳 약 1만5천 가구뿐이었고 공사비 갈등과 인허가 지연이 발목을 잡았으나, 조합 11곳·시공사 5곳·자치구 8곳과 공동협력 협약을 맺고 자주 만나 문제를 빨리 풀어 남은 11곳이 모두 연내 착공했다. 내년 상반기 약 1만4천 가구 착공 예정. 교훈: 큰 지연은 여러 사람에게 걸린 작은 결정들에서 생기니, 발주처·인허가 기관·협력사를 매주 한 테이블에 모으면 훨씬 빨리 움직일 수 있다."
+    },
+    {
+      "kind": "site",
+      "scene": "현장 순찰·품질 지적",
+      "situation": "지하차도 박스 구조물(콘크리트) 현장 공무팀장이 토요일 순찰 후 거푸집·타설 협력사 외국인 엔지니어에게 동측 벽체 하단 곰보(약 2m, 다짐 부족), 한중 양생 텐트 개방·히터 꺼짐(새벽 3시 2도, 기준 5도), 다음 벽체 구간 스페이서 누락으로 철근 피복 부족을 지적하고 월요일 아침까지 시정 요청",
+      "plain": "Thanks for joining me on the walk around the underpass box.\nI saw three problems on the east wall.\nFirst, there is honeycombing near the bottom, about two meters long.\nThat usually means the vibrator did not reach the corner.\nDon't patch it.\nWe will chip it out and repair it with the approved mortar.\nSecond, the curing tent was open last night, and the heater was off.\nThe sensor showed two degrees at three in the morning, below the limit of five.\nThird, on the next wall section, some spacer blocks are missing, so the rebar cover looks too small.\nPlease fix the spacers and the tent by Monday morning.\nI'll ask the supervisor to inspect before we pour.",
+      "marked": "THANKS for JOINing me / on the WALK / aROUND the UNderpass **BOX**.\ni SAW THREE PROBlems / on the EAST **WALL**.\nFIRST, / there is **HONeycombing** near the BOTtom, / aBOUT TWO MEters LONG.\nTHAT USually MEANS / the VIbrator did NOT REACH the **CORner**.\nDON'T **PATCH** it.\nwe will CHIP it OUT / and rePAIR it / with the apPROVED **MORtar**.\nSECond, / the CURing TENT was OPen LAST NIGHT, / and the HEATer was **OFF**.\nthe SENsor SHOWED / TWO deGREES / at THREE in the MORNing, / beLOW the LIMit of **FIVE**.\nTHIRD, / on the NEXT WALL SECtion, / some SPAcer BLOCKS are **MISSing**, / so the REbar COVer / LOOKS TOO SMALL.\nPLEASE FIX the SPAcers and the TENT / by MONday **MORNing**.\ni'll ASK the SUpervisor / to inSPECT / beFORE we **POUR**.",
+      "vocab": [
+        {
+          "w": "honeycombing",
+          "stress": "HONeycombing",
+          "note": "첫 음절 HON(허)에 강세, -comb의 b는 묵음(HUN-ee-koh-ming). '하니콤빙'처럼 b를 소리 내거나 '콤'에 힘주는 실수가 흔함."
+        },
+        {
+          "w": "vibrator",
+          "stress": "VIbrator",
+          "note": "미국식은 첫 음절 VI(바이)에 강세: VY-bray-ter. '바이브레이터'를 셋째 음절 '레'에 힘주어 읽기 쉬움. 첫 v는 윗니를 아랫입술에 대고 울려서."
+        },
+        {
+          "w": "underpass",
+          "stress": "UNderpass",
+          "note": "복합명사라 앞 UN에 강세, -pass는 약하게. '언더패스'를 뒤 '패스'에 힘주면 'under pass(아래로 지나가다)'처럼 들림."
+        }
+      ],
+      "summary": "토요일 지하차도 박스 순찰에 함께해 줘서 고맙다. 동측 벽체에서 본 세 가지: 첫째, 탈형 후 벽 하단에 약 2m 곰보가 있다 — 진동기가 모서리까지 안 닿은 것이니 임의로 땜질하지 말고, 깎아내고 승인된 모르타르로 보수하자. 둘째, 어젯밤 양생 텐트가 열려 있고 히터가 꺼져 새벽 3시 센서가 2도(기준 5도)였다. 셋째, 다음 벽체 구간 스페이서 일부가 빠져 철근 피복이 부족해 보인다. 스페이서와 텐트는 월요일 아침까지 고쳐 달라, 타설 전에 감리 검측을 요청하겠다."
+    }
+  ],
+  "soundPair": {
+    "label": "z / dʒ",
+    "tip": "/z/는 혀끝을 윗잇몸 가까이 두되 닿지 않게 틈을 남기고 성대를 울려 '즈~' 하고 길게 끌 수 있는 소리입니다. /dʒ/는 혀끝(혀날)을 윗잇몸 뒤에 꽉 붙였다가 터뜨리며 입술을 살짝 앞으로 내밉니다 — 끌 수 있으면 z, 한 번 터지면 dʒ.",
+    "pairs": [
+      [
+        "stays",
+        "stage"
+      ],
+      [
+        "rays",
+        "rage"
+      ],
+      [
+        "hues",
+        "huge"
+      ],
+      [
+        "lose",
+        "luge"
+      ],
+      [
+        "buzz",
+        "budge"
+      ],
+      [
+        "zest",
+        "jest"
+      ]
+    ],
+    "inScript": {
+      "z": [
+        "says",
+        "is",
+        "was",
+        "homes",
+        "owners",
+        "builders",
+        "permits",
+        "associations",
+        "offices",
+        "decisions",
+        "problems",
+        "means",
+        "degrees",
+        "spacers"
+      ],
+      "dʒ": [
+        "projects",
+        "project",
+        "joint",
+        "joining"
+      ]
+    }
+  }
+}
