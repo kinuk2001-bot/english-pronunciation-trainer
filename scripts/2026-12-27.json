@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-27",
+  "topic": "미국 비스트라·X-에너지, 아마존 지원으로 펜실베이니아 비버밸리 원전 부지에 소형모듈원자로(SMR) Xe-100 최대 12기(기당 80MW, 총 960MW) 건설 검토 확정(12월 21일) — 아마존이 개발 단계 자금 지원, 타당성 확인 시 장기 전력구매 계약, 총사업비·상업운전 시기 미정",
+  "source": {
+    "title": "POWER Magazine / Utility Dive, 2026-12-21",
+    "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "An American power company plans to study a new nuclear project in Pennsylvania.\nVistra and the reactor designer X-energy confirmed the plan on December twenty first.\nThey will look at building up to twelve small modular reactors at the Beaver Valley plant.\nEach unit would produce eighty megawatts, for a total of nine hundred sixty megawatts.\nAmazon will help fund the early development work.\nIf the study shows the project can work, Amazon would buy the power under a long-term contract.\nBig technology firms want steady, clean power for their data centers.\nHowever, the companies have not announced the total cost or a start date for operation.\nFor our projects, the message is useful.\nA strong buyer and a clear study stage reduce risk before money is committed.\nWe should agree on funding and scope with the client before we start detailed design.",
+      "marked": "an aMERican POWer COMpany / PLANS to STUDy a NEW **NUclear** PROJect / in pennsylVAnia.\nVIStra and the reACtor deSIGNer / X-ENergy / CONfirmed the PLAN / on deCEMber TWENty **FIRST**.\nthey will LOOK at BUILDing / UP to **TWELVE** SMALL MODular reACtors / at the BEAver VALley PLANT.\nEACH UNit would proDUCE / EIGHTy MEGawatts, / for a TOtal of / NINE HUNdred SIXty **MEGawatts**.\nAMazon will HELP **FUND** / the EARly deVELopment WORK.\nif the STUDy SHOWS / the PROJect can **WORK**, / AMazon would BUY the POWer / under a LONG-TERM **CONtract**.\nBIG techNOLogy FIRMS / WANT STEADy, CLEAN POWer / for their DAta **CENters**.\nHOWever, / the COMpanies have NOT anNOUNCED / the TOtal **COST** / or a START DATE for opeRAtion.\nfor OUR PROJects, / the MESsage is **USEful**.\na STRONG BUYer / and a CLEAR STUDy STAGE / reDUCE **RISK** / beFORE MONey is comMITted.\nwe should aGREE on FUNDing and SCOPE / with the CLIent / beFORE we START deTAILED deSIGN.",
+      "vocab": [
+        {
+          "w": "nuclear",
+          "stress": "NUclear",
+          "note": "첫 음절 NU에 강세(NOO-klee-er). '뉴클리어'를 평평하게 읽거나 '-clear'에 힘주기 쉬움 — NU를 세게, 뒤 두 음절은 약하게. '누큘러'처럼 음절을 바꾸지 않도록 주의"
+        },
+        {
+          "w": "modular",
+          "stress": "MODular",
+          "note": "첫 음절 MOD에 강세(MOJ-uh-ler). '모듈러'에서 '듈'을 세게 치는 오류가 흔함 — MOD를 세게, -ular는 '열러'로 짧게. 명사 MODule도 첫 음절 강세"
+        },
+        {
+          "w": "development",
+          "stress": "deVELopment",
+          "note": "둘째 VEL에 강세(di-VEL-up-ment). '디벨롭먼트'의 '디'나 '먼트'에 힘주기 쉬움 — de는 '디'를 아주 짧게, VEL을 세게, -opment는 약하게"
+        }
+      ],
+      "summary": "미국 전력회사 비스트라와 원자로 설계사 X-에너지가 12월 21일 펜실베이니아 비버밸리 원전 부지에 소형모듈원자로 최대 12기(기당 80MW, 총 960MW) 건설을 검토한다고 확정. 아마존이 초기 개발 자금을 대고, 타당성이 확인되면 장기 계약으로 전력을 구매. 빅테크가 데이터센터용 안정적·청정 전력을 원함. 총사업비·운전 개시일은 미발표. 교훈: 확실한 수요자와 명확한 검토 단계가 투자 전 위험을 줄인다 — 상세설계 전에 발주처와 자금·범위부터 합의하자."
+    },
+    {
+      "kind": "site",
+      "scene": "한 주 정리·다음 주 위험요소",
+      "situation": "하천 제방 보강(호안 블록·가물막이) 현장 공무팀장이 일요일에 외국인 감리원에게 이번 주 좌안 호안 블록 120m·가물막이 상태를 정리하고, 다음 주 수요일 폭설로 진입로 폐쇄, 상류 댐 방류로 수위 상승, 수변 작업 경험 없는 신규 크레인 기사 위험과 대응을 설명",
+      "plain": "Let me sum up this week on the river levee project.\nWe placed revetment blocks along one hundred twenty meters of the left bank.\nThe cofferdam held well, and the pumps had no problems.\nNext week, I see three risks.\nFirst, the forecast shows heavy snow on Wednesday, so the access road may be closed.\nWe will bring in gravel and blocks on Monday and Tuesday.\nSecond, the water level may rise when the upstream dam releases water.\nI will check the release schedule every morning and keep two pumps on standby.\nThird, the new crane operator has not worked near water before.\nWe will give a special safety briefing on Monday.\nI will send you the plan tonight.",
+      "marked": "let me SUM UP this WEEK / on the RIVer **LEVee** PROJect.\nwe PLACED reVETment BLOCKS / aLONG one HUNdred TWENty METers / of the LEFT **BANK**.\nthe COFferdam HELD **WELL**, / and the PUMPS had NO **PROBlems**.\nNEXT WEEK, / i SEE THREE **RISKS**.\nFIRST, / the FOREcast SHOWS HEAVy **SNOW** on WEDnesday, / so the ACcess ROAD / may be CLOSED.\nwe will BRING IN GRAVel and BLOCKS / on MONday and **TUESday**.\nSECond, / the WAter LEVel may RISE / when the UPstream DAM / reLEASes **WAter**.\ni will CHECK the reLEASE SCHEDule / EVery MORNing / and KEEP TWO PUMPS on **STANDby**.\nTHIRD, / the NEW CRANE OPerator / has NOT WORKED near WAter **beFORE**.\nwe will GIVE a SPEcial SAFEty BRIEFing / on **MONday**.\ni will SEND you the PLAN **toNIGHT**.",
+      "vocab": [
+        {
+          "w": "revetment",
+          "stress": "reVETment",
+          "note": "둘째 VET에 강세(ri-VET-ment). '리베트먼트'의 '리'에 힘주기 쉬움 — re는 짧고 약하게, VET를 세게, -ment는 '먼트'로 흐리게. v를 b로 내지 않도록 윗니를 아랫입술에"
+        },
+        {
+          "w": "cofferdam",
+          "stress": "COFferdam",
+          "note": "첫 음절 COF에 강세(KAW-fer-dam). 합성어라 '코퍼댐'의 '댐'을 세게 치기 쉬움 — 앞 COF를 세게, -fer-dam은 낮게. f는 p가 아니라 윗니·아랫입술 마찰"
+        },
+        {
+          "w": "operator",
+          "stress": "OPerator",
+          "note": "첫 음절 OP에 강세(OP-uh-ray-ter). '오퍼레이터'에서 '레이'를 세게 치는 오류가 흔함 — OP를 세게, 나머지는 약하게. 동사 OPerate도 첫 음절, 명사 opeRAtion은 RA로 이동"
+        }
+      ],
+      "summary": "이번 주 하천 제방 좌안 호안 블록 120m 설치, 가물막이 이상 없고 펌프 문제 없음. 다음 주 위험: ① 수요일 폭설로 진입로 폐쇄 우려 — 월·화에 골재·블록 미리 반입, ② 상류 댐 방류 시 수위 상승 — 매일 아침 방류 일정 확인·펌프 2대 대기, ③ 수변 작업 경험 없는 신규 크레인 기사 — 월요일 특별 안전교육. 대응 계획은 오늘 밤 송부."
+    }
+  ],
+  "soundPair": {
+    "label": "æ / e",
+    "tip": "æ는 턱을 아래로 크게 떨어뜨리고 입꼬리를 옆으로 당겨 혀를 낮게 두는 '애~'입니다. e는 턱을 반만 내린 짧은 '에' — 거울을 보며 턱 높이 차이로 구별하세요.",
+    "pairs": [
+      [
+        "bad",
+        "bed"
+      ],
+      [
+        "pan",
+        "pen"
+      ],
+      [
+        "man",
+        "men"
+      ],
+      [
+        "sat",
+        "set"
+      ],
+      [
+        "had",
+        "head"
+      ],
+      [
+        "bat",
+        "bet"
+      ]
+    ],
+    "inScript": {
+      "æ": [
+        "American",
+        "plans",
+        "plan",
+        "Amazon",
+        "can",
+        "valley",
+        "have",
+        "gravel",
+        "standby",
+        "that",
+        "bank",
+        "dam",
+        "has"
+      ],
+      "e": [
+        "twelve",
+        "twenty",
+        "development",
+        "help",
+        "megawatts",
+        "contract",
+        "levee",
+        "revetment",
+        "left",
+        "held",
+        "well",
+        "next",
+        "heavy",
+        "Wednesday",
+        "check",
+        "schedule",
+        "send",
+        "level"
+      ]
+    }
+  }
+}
