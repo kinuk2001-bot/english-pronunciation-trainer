@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-28",
+  "topic": "국토교통부, 연말 국도 4개 구간 총 42.1km 개통 — 수도권·강원·대구·경북 7개 시·군, 총사업비 약 6,773억 원. 팔당대교~와부 6차로 확장 12월 29일 오전 개통, 춘천~화천 '2+1차로' 개량(약 6분 단축), 군위~의성·철원 오지~동송 30일 개통",
+  "source": {
+    "title": "파이낸셜뉴스 / 이투데이 / SBS, 2026-12-24~27",
+    "url": "https://www.fnnews.com/news/202612241518518648"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Korea will open four sections of national roads at the end of this year.\nThe government said the sections are forty two point one kilometers long in total.\nThey pass through seven cities and counties in the capital area, Gangwon, and Daegu and North Gyeongsang.\nThe total project cost is about six hundred seventy seven billion won.\nThe road from Paldang Bridge to Wabu was widened to six lanes, and it opens on the morning of December twenty ninth.\nBetween Chuncheon and Hwacheon, the road was improved with a two plus one lane design.\nThis design changes the number of lanes by direction, so drivers can pass safely.\nIt will cut travel time by about six minutes.\nThe Gunwi to Uiseong section and the Cheorwon section open on December thirtieth.\nFor our project, the lesson is clear.\nAn opening date is a public promise.\nWe must finish signs, lighting, and safety facilities early, not in the final week.",
+      "marked": "KOrea will Open FOUR SECtions of NAtional ROADS / at the END of this **YEAR**.\nthe GOVernment SAID / the SECtions are FORty TWO POINT ONE kiLOmeters LONG / in **TOtal**.\nthey PASS through SEVen CIties and COUNties / in the CAPital Area, / GANGwon, / and DAEgu and NORTH **GYEONGsang**.\nthe TOtal PROject COST / is aBOUT SIX HUNdred SEVenty SEVen BILlion **WON**.\nthe ROAD from PALdang BRIDGE to WAbu / was WIDened to SIX **LANES**, / and it OPens on the MORNing of deCEMber TWENty **NINTH**.\nbeTWEEN CHUNcheon and HWAcheon, / the ROAD was imPROVED / with a TWO PLUS ONE LANE **deSIGN**.\nthis deSIGN CHANGes the NUMber of LANES / by diRECtion, / so DRIVers can PASS **SAFEly**.\nit will CUT TRAVel TIME / by aBOUT SIX **MINutes**.\nthe GUNwi to UIseong SECtion / and the CHEORwon SECtion / OPen on deCEMber **THIRtieth**.\nfor OUR PROject, / the LESson is **CLEAR**.\nan OPening DATE / is a PUBlic **PROMise**.\nwe must FINish SIGNS, / LIGHTing, / and SAFEty faCILities **Early**, / NOT in the FInal **WEEK**.",
+      "vocab": [
+        {
+          "w": "facilities",
+          "stress": "faCILities",
+          "note": "둘째 음절 CIL(실)에 강세, '퍼실러티즈'. 한국식 '페실리티'처럼 첫 음절 fa를 '페'로 세게 읽지 말 것 — fa는 '퍼'로 약하게, f는 윗니-아랫입술"
+        },
+        {
+          "w": "widened",
+          "stress": "WIDened",
+          "note": "첫 음절 WIDE(와이)에 강세, '와이든드' 2음절. 'wide-ned'처럼 둘째 음절에 힘주거나 '와이데니드'로 늘리지 말 것"
+        },
+        {
+          "w": "direction",
+          "stress": "diRECtion",
+          "note": "둘째 음절 REC(렉)에 강세, '디렉션/다이렉션' 모두 가능하지만 di는 약하게. '디-렉-션' 3박 균등 금지 — -tion 앞 음절 강세 규칙"
+        }
+      ],
+      "summary": "연말 전국 국도 4개 구간 42.1km(7개 시·군, 총사업비 약 6,773억 원) 개통. 팔당대교~와부 6차로 확장 29일 오전 개통, 춘천~화천은 방향별 차로 수를 달리한 '2+1차로'로 약 6분 단축, 군위~의성·철원 구간은 30일 개통. 교훈: 개통일은 대외 약속 — 표지판·조명·안전시설은 마지막 주가 아니라 미리 끝낼 것."
+    },
+    {
+      "kind": "site",
+      "scene": "주간 공정회의",
+      "situation": "도심 개착 박스(흙막이 가시설·버팀보) 현장 공무팀장이 월요일 공정회의에서 외국인 감리원에게 지난주 동측 3단 버팀보 레벨까지 굴착(주간 계획 대비 80%), 목요일 혹한 후 지중경사계 급변으로 1일 손실·금요일 재측정 관리기준 이내 확인을 보고하고, 이번 주 3단 버팀보 설치·선행하중 재하 후 4단 굴착, 신정 휴무로 강재 납품 화요일 변경을 설명하며 수요일 오후 버팀보 연결부 검측을 요청",
+      "plain": "Good morning.\nLet me go over last week first.\nWe finished excavation down to the third strut level on the east side.\nThat is about eighty percent of the weekly plan.\nWe lost one full day on Thursday, because the inclinometer reading jumped after the heavy frost.\nWe checked it again on Friday, and the wall movement was back within the limit.\nThis week, we will install the third level of struts and preload them.\nAfter that, we will dig down to the fourth level.\nThe steel supplier will close on Friday for the New Year, so they will deliver on Tuesday instead.\nPlease inspect the strut connections on Wednesday afternoon, so we can keep the schedule.",
+      "marked": "GOOD **MORNing**.\nlet me go Over LAST WEEK **FIRST**.\nwe FINished excaVAtion / down to the THIRD STRUT LEVel / on the EAST **SIDE**.\nTHAT is aBOUT EIGHty perCENT / of the WEEKly **PLAN**.\nwe LOST one FULL DAY on **THURSday**, / beCAUSE the incliNOMeter READing JUMPED / after the HEAvy **FROST**.\nwe CHECKED it aGAIN on FRIday, / and the WALL MOVEment was BACK / withIN the **LIMit**.\nthis WEEK, / we will inSTALL the THIRD LEVel of STRUTS / and preLOAD them.\nAFter THAT, / we will DIG DOWN / to the FOURTH **LEVel**.\nthe STEEL supPLIer will CLOSE on FRIday / for the NEW **YEAR**, / so they will deLIVer on **TUESday** inSTEAD.\nPLEASE inSPECT the STRUT conNECtions / on WEDnesday AFterNOON, / so we can KEEP the **SCHEDule**.",
+      "vocab": [
+        {
+          "w": "excavation",
+          "stress": "excaVAtion",
+          "note": "셋째 음절 VA(베이)에 강세, '엑스커베이션'. 한국식 '엑스카베이션'처럼 ca를 '카'로 세게 읽지 말 것 — ca는 '커'로 약하게. 동사 EXcavate는 첫 음절 강세"
+        },
+        {
+          "w": "inclinometer",
+          "stress": "incliNOMeter",
+          "note": "셋째 음절 NOM(나)에 강세, '인클리나미터'. '인클리노미터'처럼 끝 '미터'에 힘주지 말 것 — -ometer 단어는 바로 앞 o에 강세(therMOMeter, baROMeter와 같음)"
+        },
+        {
+          "w": "preload",
+          "stress": "preLOAD",
+          "note": "동사(선행하중을 주다)는 둘째 음절 LOAD에 강세, 명사(선행하중)는 PREload. '프리로드' 평평하게 읽지 말고 품사에 따라 강세 위치를 바꿀 것"
+        }
+      ],
+      "summary": "지난주 동측 3단 버팀보 레벨까지 굴착 — 주간 계획 대비 약 80%. 목요일 혹한 후 경사계 값이 튀어 하루 손실, 금요일 재측정 결과 벽체 변위 관리기준 이내. 이번 주 3단 버팀보 설치·선행하중 재하 후 4단까지 굴착. 강재 협력사가 금요일 신정 휴무라 화요일 납품. 수요일 오후 버팀보 연결부 검측 부탁드립니다."
+    }
+  ],
+  "soundPair": {
+    "label": "f / p",
+    "tip": "f는 윗니를 아랫입술 안쪽에 가볍게 대고 그 틈으로 바람을 길게 흘려보냅니다 — 입술끼리 닿으면 안 됩니다. p는 두 입술을 꽉 닫았다가 짧게 터뜨립니다. 'ㅍ'으로 f를 대신하면 'fact'가 'pact', 'fork'가 'pork'로 들립니다.",
+    "pairs": [
+      [
+        "fact",
+        "pact"
+      ],
+      [
+        "fork",
+        "pork"
+      ],
+      [
+        "fair",
+        "pair"
+      ],
+      [
+        "feel",
+        "peel"
+      ],
+      [
+        "fit",
+        "pit"
+      ],
+      [
+        "laugh",
+        "lap"
+      ]
+    ],
+    "inScript": {
+      "f": [
+        "four",
+        "forty",
+        "for",
+        "from",
+        "facilities",
+        "final",
+        "finish",
+        "first",
+        "finished",
+        "full",
+        "after",
+        "frost",
+        "Friday",
+        "fourth",
+        "afternoon"
+      ],
+      "p": [
+        "capital",
+        "project",
+        "Paldang",
+        "improved",
+        "plus",
+        "pass",
+        "opening",
+        "public",
+        "promise",
+        "percent",
+        "plan",
+        "jumped",
+        "install",
+        "preload",
+        "supplier",
+        "please",
+        "inspect",
+        "keep"
+      ]
+    }
+  }
+}
