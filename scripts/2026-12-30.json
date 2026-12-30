@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-30",
+  "topic": "이탈리아 도로공사(Anas), 프랑스~이탈리아 '텐다(Tende) 터널' 구(舊)터널 확폭 공사 낙찰(12월 24일) — 약 1억940만 유로(입찰공고가 1억2010만 유로 대비 약 1070만 유로 낮음), 19세기 기존 터널을 확폭해 2025년 개통한 신터널과 일방통행 쌍굴 운영(이탈리아행은 구터널·프랑스행은 신터널), 2027년 착공·2030년 완공 목표, 2009년 착수 후 여러 차례 중단·이전 계약 해지 이력",
+  "source": {
+    "title": "Riviera Radio / Italpress / Today.it, 2026-12-29",
+    "url": "https://www.rivieraradio.mc/article/1094-million-contract-awarded-to-widen-historic-tende-tunnel-between-france-and-5Hjdpzg_2/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Italy's road agency has awarded a new contract for the Tende Tunnel between France and Italy.\nThe deal is worth about one hundred and nine million euros.\nThe work will widen the old tunnel, which was built in the nineteenth century.\nA new tunnel next to it opened to traffic last year.\nWhen both are finished, each tunnel will carry traffic in one direction only.\nCars going to Italy will use the old tunnel, and cars going to France will use the new one.\nConstruction should start in twenty twenty seven and finish in twenty thirty.\nThis project has a long history.\nWork began in two thousand nine, but it stopped several times, and an earlier contract was cancelled.\nFor our project, there is a clear lesson.\nOld structures often hide problems that drawings do not show.\nWe should survey existing tunnels and walls carefully before we promise a schedule.",
+      "marked": "ITaly's ROAD AGency / has aWARDed a NEW CONtract / for the TENDE TUNnel / between FRANCE and **ITaly**.\nthe DEAL is WORTH aBOUT / one HUNdred and NINE MILlion **EUros**.\nthe WORK will WIDen the OLD TUNnel, / which was BUILT / in the nineTEENTH **CENtury**.\na NEW TUNnel NEXT to it / OPENED to TRAFfic LAST **YEAR**.\nwhen BOTH are FINished, / EACH TUNnel will CARry TRAFfic / in ONE diRECtion **ONly**.\nCARS GOing to ITaly / will USE the OLD TUNnel, / and CARS GOing to FRANCE / will USE the **NEW** one.\nconSTRUCtion should START in TWENty twenty SEVen / and FINish in TWENty **THIRty**.\nthis PROject has a LONG **HIStory**.\nWORK beGAN in TWO THOUsand NINE, / but it STOPPED SEVeral **TIMES**, / and an EARlier CONtract was **CANcelled**.\nfor OUR PROject, / there is a CLEAR **LESson**.\nOLD STRUCtures OFten HIDE PROBlems / that DRAWings do **NOT** show.\nwe should surVEY exISTing TUNnels and WALLS **CAREfully** / beFORE we PROMise a SCHEDule.",
+      "vocab": [
+        {
+          "w": "century",
+          "stress": "CENtury",
+          "note": "첫 CEN에 강세(센-처-리). 한국인은 '센츄리'를 세 박 고르게 읽기 쉬움 — CEN을 세게, -tury는 '처리'로 짧게 줄여 거의 한 박처럼"
+        },
+        {
+          "w": "direction",
+          "stress": "diRECtion",
+          "note": "둘째 REC에 강세(디-렉-션/다이-렉-션). 한국인은 첫 '디'를 세게 읽기 쉬움 — di는 약하게 흘리고 REC을 높고 분명하게, -tion은 '션'으로 약하게"
+        },
+        {
+          "w": "survey",
+          "stress": "surVEY (동사) / SURvey (명사)",
+          "note": "동사는 둘째 VEY, 명사는 첫 SUR에 강세. 오늘 원고는 동사라 surVEY. 한국인은 '서베이'로 항상 앞을 세게 읽기 쉬움 — 동사일 때는 sur를 약하게 '서', VEY를 길게"
+        }
+      ],
+      "summary": "이탈리아 도로공사(Anas)가 프랑스~이탈리아 텐다 터널의 19세기 구터널 확폭 공사를 약 1억900만 유로에 발주했다. 완공 후 구터널은 이탈리아행, 작년 개통한 신터널은 프랑스행으로 일방통행 운영. 2027년 착공·2030년 완공 목표이며, 2009년 착수 후 여러 차례 중단되고 이전 계약도 해지된 이력이 있다. 교훈: 오래된 구조물은 도면에 없는 문제를 숨기고 있으니, 공정을 약속하기 전에 기존 터널·벽체를 꼼꼼히 조사해야 한다."
+    },
+    {
+      "kind": "site",
+      "scene": "아침 조회·안전교육(TBM)",
+      "situation": "도로 성토(토공) 현장 공무팀장이 영하 10도 다음 날 아침 TBM에서 외국인 작업자·장비 기사에게 STA 2+100~2+300 성토 계속, 동결토·눈 섞인 흙 성토 금지(사토장으로), 덤프 후진 시 사각지대 금지·신호수 호루라기 준수, 다짐 층두께 30cm, 오후 2시 감리 다짐도 검사, 연말 마지막 작업일 전 서두르지 말 것을 지시",
+      "plain": "Good morning, everyone.\nToday we will continue the road embankment between station two plus one hundred and two plus three hundred.\nIt was minus ten degrees last night, so the top layer may be frozen.\nDo not place frozen soil in the fill.\nIf you see ice or snow in a load, tell the driver to dump it at the stockpile.\nDump trucks will reverse onto the fill all morning.\nStay out of the blind spot, and follow the signalman's whistle.\nThe roller crew must keep each layer at thirty centimeters.\nOur inspector will check compaction at two o'clock.\nTomorrow is the last working day of the year, so let's not rush.\nAny questions?\nOkay, let's work safely.",
+      "marked": "good MORNing, / **EVeryone**.\ntoDAY we will conTINue the ROAD emBANKment / beTWEEN STAtion TWO plus one HUNdred / and TWO plus three **HUNdred**.\nit was MInus TEN deGREES LAST NIGHT, / so the TOP LAYer may be **FROzen**.\ndo NOT PLACE FROzen SOIL / in the **FILL**.\nif you SEE ICE or SNOW in a LOAD, / TELL the DRIVer to DUMP it / at the **STOCKpile**.\nDUMP TRUCKS will reVERSE onto the FILL / ALL **MORNing**.\nSTAY OUT of the BLIND **SPOT**, / and FOLlow the SIGnalman's **WHIStle**.\nthe ROLLer CREW must KEEP EACH LAYer / at THIRty **CENtimeters**.\nour inSPECtor will CHECK comPACtion / at TWO o'**CLOCK**.\ntoMORrow is the LAST WORKing DAY of the YEAR, / so let's NOT **RUSH**.\nANy **QUEStions**?\noKAY, / let's WORK **SAFEly**.",
+      "vocab": [
+        {
+          "w": "embankment",
+          "stress": "emBANKment",
+          "note": "둘째 BANK에 강세(임-뱅크-먼트). 한국인은 '엠뱅크먼트'로 첫 '엠'을 세게 읽기 쉬움 — em은 '임'처럼 약하게, BANK를 크게, -ment는 '먼'으로 흘림"
+        },
+        {
+          "w": "compaction",
+          "stress": "comPACtion",
+          "note": "둘째 PAC에 강세(컴-팩-션). 한국인은 '콤팩션'으로 첫 '콤'을 세게 읽기 쉬움 — com은 '컴'으로 약하게, PAC을 높고 짧게"
+        },
+        {
+          "w": "stockpile",
+          "stress": "STOCKpile",
+          "note": "첫 STOCK에 강세(스탁-파일). 한국인은 '스톡파일'로 뒤 '파일'을 세게 읽기 쉬움 — 복합명사는 앞을 세게: STOCK를 크게, pile은 낮게"
+        }
+      ],
+      "summary": "좋은 아침입니다. 오늘은 STA 2+100~2+300 도로 성토를 계속합니다. 어젯밤 영하 10도라 표층이 얼었을 수 있습니다. 동결토는 성토에 넣지 말고, 적재물에 얼음·눈이 보이면 기사에게 사토장(적치장)에 버리라고 하세요. 오전 내내 덤프가 성토면으로 후진하니 사각지대에 들어가지 말고 신호수 호루라기를 따르세요. 롤러 조는 층두께 30cm를 지키고, 감리가 2시에 다짐도를 검사합니다. 내일이 올해 마지막 작업일이니 서두르지 맙시다. 질문 있나요? 안전하게 작업합시다."
+    }
+  ],
+  "soundPair": {
+    "label": "r / l",
+    "tip": "r은 혀끝을 입천장 어디에도 닿지 않게 살짝 뒤로 말고 입술을 조금 둥글게 내밀어 '(우)r'로 시작. l은 혀끝을 윗니 뒤 잇몸에 꾹 붙인 채 소리를 냈다가 뗌. 한국어 'ㄹ' 하나로 둘 다 내면 road가 load처럼, crew가 clue처럼 들림.",
+    "pairs": [
+      [
+        "rake",
+        "lake"
+      ],
+      [
+        "free",
+        "flee"
+      ],
+      [
+        "brew",
+        "blue"
+      ],
+      [
+        "crash",
+        "clash"
+      ],
+      [
+        "read",
+        "lead"
+      ],
+      [
+        "crew",
+        "clue"
+      ]
+    ],
+    "inScript": {
+      "r": [
+        "road",
+        "awarded",
+        "contract",
+        "France",
+        "carry",
+        "traffic",
+        "direction",
+        "cars",
+        "construction",
+        "start",
+        "twenty",
+        "history",
+        "earlier",
+        "clear",
+        "structures",
+        "problems",
+        "drawings",
+        "promise",
+        "morning",
+        "frozen",
+        "driver",
+        "trucks",
+        "reverse",
+        "roller",
+        "crew",
+        "three",
+        "degrees",
+        "tomorrow",
+        "rush"
+      ],
+      "l": [
+        "Italy",
+        "old",
+        "built",
+        "last",
+        "only",
+        "long",
+        "lesson",
+        "walls",
+        "carefully",
+        "schedule",
+        "cancelled",
+        "let's",
+        "layer",
+        "place",
+        "soil",
+        "fill",
+        "load",
+        "stockpile",
+        "all",
+        "blind",
+        "follow",
+        "whistle",
+        "roller",
+        "clock",
+        "safely",
+        "signalman's"
+      ]
+    }
+  }
+}
