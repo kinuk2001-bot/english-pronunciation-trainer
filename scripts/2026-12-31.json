@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-31",
+  "topic": "스웨덴 교통청(Trafikverket), 동부 고속철도선(Ostlänken) 콜모르덴(Kolmården) 철도터널 계약(OL42) 입찰 재공고(12월 23일) — 약 15km 구간·추정 약 60억 크로나, 1차 입찰은 사전적격 통과 업체가 2곳뿐이라 경쟁 부족으로 취소, 참가신청 마감 2027년 2월 25일, 업체와 사전 대화 계획, 착공 목표 2027년",
+  "source": {
+    "title": "Tunnelingworld / Railway.supply / RaillyNews, 2026-12-23~29",
+    "url": "https://raillynews.com/2026/12/sweden-ostlanken-kolmarden-ol42-rail-tunnel-qualification/"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Sweden's transport agency has restarted the tender for a major railway tunnel.\nThe tunnel will run under the Kolmården hills, on the new East Link line south of Stockholm.\nThe contract covers a section of about fifteen kilometres and is worth around six billion Swedish kronor.\nThe first tender was cancelled because only two contractors had qualified.\nThe agency said two bidders were not enough to give real competition.\nA new notice was published on December twenty-third, and firms have until February twenty-fifth to apply.\nThis time, the agency plans to talk with contractors early, including those that did not apply last time.\nConstruction is still planned to begin in twenty twenty-seven.\nThere is a clear lesson for us.\nWhen very few companies want a job, the problem is often the package, not the market.\nWe should ask early why bidders are staying away, and change the risk or the size of the work if needed.",
+      "marked": "SWEden's TRANSport AGency / has reSTARTed the TENder / for a MAJor RAILway **TUNnel**.\nthe TUNnel will RUN under the KOLmården **HILLS**, / on the NEW EAST LINK LINE / SOUTH of **STOCKholm**.\nthe CONtract COVers a SECtion / of aBOUT fifTEEN kiLOmetres / and is WORTH aROUND SIX BILlion SWEDish **KROnor**.\nthe FIRST TENder was **CANcelled** / because ONly TWO CONtractors had **QUALified**.\nthe AGency SAID / TWO BIDders were NOT eNOUGH / to GIVE REAL **comPEtition**.\na NEW NOtice was PUBlished / on deCEMber twenty-**THIRD**, / and FIRMS have unTIL FEBruary twenty-FIFTH / to **apPLY**.\nTHIS TIME, / the AGency PLANS to TALK with CONtractors **EARly**, / inCLUDing THOSE that did NOT apPLY LAST **TIME**.\nconSTRUCtion is STILL PLANNED / to beGIN in TWENty twenty-**SEVen**.\nthere is a CLEAR **LESson** for us.\nwhen VERy FEW COMpanies WANT a JOB, / the PROBlem is OFten the **PACKage**, / NOT the **MARket**.\nwe should ASK EARly / why BIDders are STAYing aWAY, / and CHANGE the **RISK** / or the SIZE of the **WORK** if NEEDed.",
+      "vocab": [
+        {
+          "w": "competition",
+          "stress": "comPEtition",
+          "note": "셋째 TI에 강세(캄-퍼-티-션). 동사 comPETE에 끌려 둘째 PE에 힘주기 쉬움 — 명사는 셋째 '티'를 크게, 앞 '캄퍼'는 약하게"
+        },
+        {
+          "w": "contractor",
+          "stress": "CONtractor",
+          "note": "첫 CON에 강세(칸-트랙-터). 한국어 '컨트랙터'처럼 둘째 TRAC에 힘주기 쉬움 — 앞 '칸'을 크게, 뒤 두 음절은 빠르고 약하게"
+        },
+        {
+          "w": "kilometre",
+          "stress": "kiLOmetre",
+          "note": "둘째 LO에 강세(킬-라-미터, 영국식은 KIlometre도 가능). 한국어 '킬로미터'처럼 네 음절을 균등하게 읽기 쉬움 — 강세 음절 하나만 크게"
+        }
+      ],
+      "summary": "스웨덴 교통청이 콜모르덴 철도터널(약 60억 크로나) 입찰을 참가 업체 2곳뿐이라 취소하고 12월 23일 재공고했다 — 입찰자가 적으면 시장보다 발주 패키지(위험 배분·규모)가 문제일 수 있으니 일찍 이유를 묻고 고쳐야 한다."
+    },
+    {
+      "kind": "site",
+      "scene": "협력업체 작업 조율·간섭 해결",
+      "situation": "NATM 터널(숏크리트·환기·조명) 현장 공무팀장이 12월 31일 아침 숏크리트 협력사와 전기 협력사(외국인 기술자)를 모아, 오후 막장에서 숏크리트 타설과 환기 덕트·조명 연장 작업이 겹치는 간섭을 조정 — 전기팀은 숏크리트 경화 후 야간 작업(야간 단가·저녁 제공)",
+      "plain": "We have a clash at the tunnel face this afternoon.\nThe shotcrete crew needs the face from one to five, to finish the lining before the New Year holiday.\nBut the electrical team also wants to extend the ventilation duct and the lighting at the same time.\nThe spraying machine takes the full width of the tunnel, so both teams cannot work there together.\nThe electrical team works from seven to eleven tonight, after the shotcrete has set.\nThe shotcrete crew starts at one.\nWe will pay the night rate and order dinner for your team.\nPlease keep the main fan running at full speed until everyone leaves.\nIf anyone sees a problem, tell me before ten.",
+      "marked": "we HAVE a **CLASH** / at the TUNnel FACE / this afterNOON.\nthe SHOTcrete CREW NEEDS the FACE / from ONE to **FIVE**, / to FINish the LINing / beFORE the NEW YEAR **HOLiday**.\nbut the eLECtrical TEAM ALso WANTS / to exTEND the ventiLAtion **DUCT** / and the **LIGHTing** / at the SAME TIME.\nthe SPRAYing maCHINE TAKES the FULL WIDTH of the TUNnel, / so BOTH TEAMS **CANnot** WORK there toGETHer.\nthe eLECtrical TEAM WORKS / from SEVen to eLEVen **toNIGHT**, / after the SHOTcrete has **SET**.\nthe SHOTcrete CREW STARTS at **ONE**.\nwe will PAY the NIGHT **RATE** / and ORder **DINner** for your TEAM.\nplease KEEP the MAIN FAN RUNning at FULL SPEED / unTIL EVeryone **LEAVES**.\nif ANyone SEES a PROBlem, / TELL me beFORE **TEN**.",
+      "vocab": [
+        {
+          "w": "ventilation",
+          "stress": "ventiLAtion",
+          "note": "셋째 LA에 강세(벤-틸-레이-션). '벤틸레이션'을 첫 음절에 힘주거나 균등하게 읽기 쉬움 — -tion 바로 앞 음절 '레이'를 크게(‑tion 규칙)"
+        },
+        {
+          "w": "electrical",
+          "stress": "eLECtrical",
+          "note": "둘째 LEC에 강세(일-렉-트리컬). 한국어 '일렉트릭'처럼 첫 음절에 힘주기 쉬움 — 첫 e는 약한 '이', '렉'을 크게"
+        },
+        {
+          "w": "shotcrete",
+          "stress": "SHOTcrete",
+          "note": "첫 SHOT에 강세(샷-크릿). '숏크리트'로 네 음절 균등하게 읽기 쉬움 — 두 음절로, 앞 '샷'을 크게, 뒤 '크릿'은 짧게"
+        }
+      ],
+      "summary": "오늘 오후 1~5시 막장은 숏크리트팀이 쓰고(연휴 전 라이닝 완료), 분사기가 터널 폭을 다 차지하니 전기팀의 환기 덕트·조명 연장은 경화 후 오늘 밤 7~11시로 — 야간 단가와 저녁 제공, 주 환기팬은 전원 퇴근까지 최대 가동, 문제는 10시 전 보고."
+    }
+  ],
+  "soundPair": {
+    "label": "i / ɪ",
+    "tip": "/i/는 입꼬리를 옆으로 당기고 혀를 높고 앞으로 긴장시켜 길게 '이—'. /ɪ/는 혀와 입술의 힘을 빼고 혀를 조금 낮춰 짧게, '이'와 '에' 중간 소리로 끊어 냅니다.",
+    "pairs": [
+      [
+        "deep",
+        "dip"
+      ],
+      [
+        "peel",
+        "pill"
+      ],
+      [
+        "green",
+        "grin"
+      ],
+      [
+        "reach",
+        "rich"
+      ],
+      [
+        "cheap",
+        "chip"
+      ],
+      [
+        "feet",
+        "fit"
+      ]
+    ],
+    "inScript": {
+      "i": [
+        "Sweden",
+        "fifteen",
+        "real",
+        "needed",
+        "needs",
+        "team",
+        "teams",
+        "keep",
+        "speed",
+        "leaves",
+        "sees",
+        "East",
+        "we"
+      ],
+      "ɪ": [
+        "will",
+        "hills",
+        "six",
+        "billion",
+        "Swedish",
+        "bidders",
+        "is",
+        "this",
+        "still",
+        "begin",
+        "width",
+        "finish",
+        "dinner",
+        "it",
+        "until"
+      ]
+    }
+  }
+}
