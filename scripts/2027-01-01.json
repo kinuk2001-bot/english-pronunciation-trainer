@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-01",
+  "topic": "국토교통부, 2027년 적용 건설공사 표준품셈·표준시장단가 공고(12월 30~31일) — 1월 1일부터 적용, 표준품셈 1,489개 중 373개 제·개정(전체 1,497개, 합벽지지대·교통안전 유도로봇 등 안전·스마트건설 반영), 표준시장단가 전년 대비 3.19% 상승(100억 원 이상 공사 기준), 50억 원 이상 공사용 단가도 별도 공고 예정",
+  "source": {
+    "title": "Asia Economy·Newsis·Financial News, 2026-12-29~30 (국토교통부 공고 보도 교차 확인)",
+    "url": "https://view.asiae.co.kr/en/article/2026123010060548106"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "Korea's land ministry has updated the cost rules for public projects.\nThe new standards apply from January first.\nThe ministry revised three hundred seventy-three items in the standard estimate book.\nThat book now has one thousand four hundred ninety-seven items in total.\nThe changes reflect how fast workers and machines really work on site today.\nSome new items also cover safety and smart construction, such as wall form supports and traffic guide robots.\nStandard market unit prices will rise about three point one nine percent from last year.\nThese prices are used to estimate public works worth ten billion won or more.\nThe ministry also plans separate prices for smaller projects, starting at five billion won.\nFor our project, there are two lessons.\nFirst, any design change or new estimate from this month must use the new prices.\nSecond, we should check which revised items match our work, because safety items can now be paid properly.",
+      "marked": "KOrea's LAND MINistry / has UPdated the **COST** RULES / for PUBlic PROJects.\nthe NEW STANdards / apPLY from JANuary **FIRST**.\nthe MINistry reVISED / THREE HUNdred SEVenty-**THREE** Items / in the STANdard EStimate BOOK.\nthat BOOK NOW HAS / ONE THOUsand FOUR HUNdred NINEty-**SEVen** Items / in TOtal.\nthe CHANges reFLECT / how FAST WORKers and maCHINES / **REALly** WORK on SITE toDAY.\nSOME NEW Items ALso COVer / SAFEty and SMART conSTRUCtion, / such as WALL FORM supPORTS / and TRAFfic GUIDE **RObots**.\nSTANdard MARket UNit PRICes / will RISE aBOUT THREE point ONE **NINE** perCENT / from LAST YEAR.\nthese PRICes are USED / to EStimate PUBlic WORKS / worth TEN BILlion WON / or **MORE**.\nthe MINistry ALso PLANS / SEParate PRICes for SMALLer **PROJects**, / STARTing at FIVE BILlion WON.\nfor OUR PROJect, / there are **TWO** LESsons.\nFIRST, / ANy deSIGN CHANGE or NEW EStimate / from THIS MONTH / must USE the **NEW** PRICes.\nSECond, / we should CHECK which reVISED Items / MATCH our WORK, / because SAFEty Items / can NOW be PAID **PROPerly**.",
+      "vocab": [
+        {
+          "w": "estimate",
+          "stress": "EStimate",
+          "note": "첫 음절 ES에 강세(에스-티-밋). '에스티메이트'처럼 셋째 '메이'를 세게 읽기 쉬움 — 명사는 끝을 약한 '밋', 동사(EStimate)도 강세는 첫 음절, 끝만 '메잇'으로 조금 또렷하게"
+        },
+        {
+          "w": "ministry",
+          "stress": "MINistry",
+          "note": "첫 MIN에 강세(미-니스-트리). '미니스트리'를 네 음절 고르게 읽기 쉬움 — '민'을 크게, 나머지 '이스트리'는 빠르고 약하게 붙여 세 음절로"
+        },
+        {
+          "w": "robot",
+          "stress": "RObot",
+          "note": "첫 RO에 강세(로우-밧). 한국어 '로봇'처럼 뒤 '봇'에 힘주기 쉬움 — 앞 '로우'를 길고 크게, 뒤는 짧게"
+        }
+      ],
+      "summary": "국토부가 1월 1일부터 적용할 표준품셈 373개 항목을 제·개정(전체 1,497개, 안전·스마트건설 항목 포함)하고 표준시장단가를 전년 대비 3.19% 올렸다 — 이달부터 설계변경·신규 견적은 새 단가로, 우리 공종에 맞는 개정 항목(특히 안전 항목)을 확인해 제대로 반영할 것."
+    },
+    {
+      "kind": "site",
+      "scene": "발주처 현황보고·설계변경 협의",
+      "situation": "국도 확장(토공·절토 사면) 현장 공무팀장이 새해 첫 주 발주처 외국인 PM에게 지난달 북측 토공 실적(계획 대비 90%)을 보고하고, 남측 절토부 지표 3m 아래 경암 출현(설계는 10m까지 토사)으로 제어발파·록볼트 설계변경(약 4억 원, 새해 단가 적용, 15작업일 연장)과 그동안 낙석방지망·차로 통제를 설명하며 다음 주 목요일까지 답변 요청",
+      "plain": "Happy New Year, and thank you for making time this week.\nHere is our status on the road widening.\nLast month, north section earthwork reached ninety percent of the plan.\nOn the south cut slope, we found hard rock only three meters below the surface.\nThe design assumed soil down to ten meters.\nAn excavator cannot dig it, so we need controlled blasting and rock bolts.\nWe estimate the extra cost at about four hundred million won, using the new unit prices from this month.\nWe also need fifteen more working days.\nUntil then, we will protect the slope with netting and close that lane.\nCould you review our proposal and give us your answer by next Thursday?",
+      "marked": "HAPpy NEW **YEAR**, / and THANK you for MAKing TIME / this WEEK.\nHERE is our **STAtus** / on the ROAD WIDening.\nLAST MONTH, / NORTH SECtion EARTHwork REACHED / NINEty perCENT of the **PLAN**.\non the SOUTH CUT SLOPE, / we FOUND HARD **ROCK** / ONly THREE MEters beLOW the SURface.\nthe deSIGN asSUMED **SOIL** / DOWN to TEN MEters.\nan EXcavator CANnot DIG it, / so we NEED conTROLLED **BLASTing** / and ROCK BOLTS.\nwe EStimate the EXtra COST / at aBOUT FOUR HUNdred MILlion **WON**, / USing the NEW UNit PRICes / from THIS MONTH.\nwe ALso NEED fifTEEN MORE WORKing **DAYS**.\nunTIL THEN, / we will proTECT the SLOPE with NETting / and CLOSE that **LANE**.\ncould you reVIEW our proPOSal / and GIVE us your ANswer / by NEXT **THURSday**?",
+      "vocab": [
+        {
+          "w": "excavator",
+          "stress": "EXcavator",
+          "note": "첫 EX에 강세(엑스-커-베이-터). 한국어 '엑스카베이터'처럼 셋째 '베이'를 세게 읽기 쉬움 — '엑스'를 크게, '커'는 약한 '어'로 줄이기"
+        },
+        {
+          "w": "proposal",
+          "stress": "proPOSal",
+          "note": "둘째 POS에 강세(프러-포우-절). 첫 '프로'를 세게 읽기 쉬움 — 앞은 약한 '프러', '포우'를 길고 크게"
+        },
+        {
+          "w": "status",
+          "stress": "STAtus",
+          "note": "첫 STA에 강세(스테이-터스 또는 스태-터스). '스테이터스'를 네 음절로 고르게 읽기 쉬움 — 앞을 크게, 뒤 '터스'는 짧게 두 음절로"
+        }
+      ],
+      "summary": "새해 인사와 현황보고 — 지난달 북측 토공은 계획 대비 90%, 남측 절토부 지표 3m 아래에서 경암 출현(설계는 10m까지 토사)해 굴착기로는 불가, 제어발파·록볼트 필요: 추가비 약 4억 원(이달 새 단가 적용)·15작업일 연장 — 그동안 사면 낙석망 설치·해당 차로 통제, 다음 주 목요일까지 검토 회신 요청."
+    }
+  ],
+  "soundPair": {
+    "label": "θ / s",
+    "tip": "/θ/는 혀끝을 윗니 끝에 가볍게 대거나 살짝 내밀고 그 틈으로 바람을 흘립니다(three, month). /s/는 혀끝을 윗잇몸 뒤에 두고 이 사이로 좁고 날카롭게 '스' — 거울을 볼 때 혀끝이 보이면 θ, 안 보이면 s.",
+    "pairs": [
+      [
+        "thought",
+        "sought"
+      ],
+      [
+        "theme",
+        "seem"
+      ],
+      [
+        "thumb",
+        "sum"
+      ],
+      [
+        "math",
+        "mass"
+      ],
+      [
+        "myth",
+        "miss"
+      ],
+      [
+        "truth",
+        "truce"
+      ]
+    ],
+    "inScript": {
+      "θ": [
+        "three",
+        "thousand",
+        "month",
+        "thank",
+        "north",
+        "earthwork",
+        "Thursday"
+      ],
+      "s": [
+        "standards",
+        "site",
+        "safety",
+        "smart",
+        "such",
+        "supports",
+        "separate",
+        "smaller",
+        "starting",
+        "second",
+        "status",
+        "section",
+        "south",
+        "slope",
+        "surface",
+        "soil",
+        "assumed",
+        "cost",
+        "estimate",
+        "close"
+      ]
+    }
+  }
+}
