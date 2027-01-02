@@ -1,0 +1,110 @@
+{
+  "date": "2027-01-02",
+  "topic": "양산도시철도(노포~북정) 12월 31일 개통 — 11.43km·7개 역, 북정~노포 약 25분(시내버스 약 55분), 노포역 1호선·양산중앙역 2호선 환승, 총사업비 약 7,962억 원(국비 4,675억·경남/양산 2,757억·부산 531억), 2011년 사업 추진·2018년 3월 착공 후 약 8년 9개월 만에 개통",
+  "source": {
+    "title": "뉴시스, 2026-12-29 (헤럴드경제·이투데이·파이낸셜뉴스 보도 교차 확인)",
+    "url": "https://www.newsis.com/view/NISX20261229_0003926973"
+  },
+  "readings": [
+    {
+      "kind": "news",
+      "plain": "A new rail line between Busan and Yangsan opened on New Year's Eve.\nThe line is eleven point four three kilometers long and has seven stations.\nIt links Nopo Station in Busan with Bukjeong Station in Yangsan.\nThe trip takes about twenty-five minutes, compared with fifty-five minutes by city bus.\nPassengers can transfer to Busan Metro Line One at Nopo and to Line Two at Yangsan Jungang Station.\nThe total cost was about seven hundred ninety-six billion won.\nThe central government paid more than half, and local governments paid the rest.\nThe project was planned in twenty eleven, but construction only began in March twenty eighteen.\nSo building it took almost nine years, and the whole process took fifteen years.\nFor our project, the lesson is clear.\nMuch of the lost time came before the first shovel, not after it.\nIf we settle funding, permits, and design early, the site work can move at full speed.",
+      "marked": "a NEW RAIL LINE / between BUsan and YANGsan / OPENED on new YEAR'S **EVE**.\nthe LINE is eLEVen POINT FOUR THREE kiLOMeters LONG / and has SEVen **STAtions**.\nit LINKS NOpo STAtion in BUsan / with BUKjeong STAtion in **YANGsan**.\nthe TRIP TAKES aBOUT TWENty-FIVE MINutes, / comPARED with FIFty-FIVE MINutes / by CITy **BUS**.\nPASsengers can TRANSfer / to BUsan METro LINE **ONE** at NOpo / and to LINE **TWO** / at YANGsan JUNgang STAtion.\nthe TOtal COST / was aBOUT SEVen HUNdred NINEty-SIX BILLion **WON**.\nthe CENtral GOVernment PAID / MORE than **HALF**, / and LOcal GOVernments PAID the **REST**.\nthe PROJect was PLANNED / in TWENty eLEVen, / but conSTRUCtion ONly beGAN / in MARCH TWENty **EIGHTeen**.\nSO BUILDing it TOOK ALmost NINE **YEARS**, / and the WHOLE PROcess TOOK FIFteen **YEARS**.\nfor OUR PROJect, / the LESson is **CLEAR**.\nMUCH of the LOST TIME / CAME beFORE the FIRST **SHOVel**, / NOT **AFter** it.\nif we SETtle FUNDing, / PERmits, / and deSIGN EARly, / the SITE WORK / can MOVE at FULL **SPEED**.",
+      "vocab": [
+        {
+          "w": "kilometers",
+          "stress": "kiLOMeters (미) / KIlometres (영)",
+          "note": "미국식은 둘째 음절 LOM에 강세(키-LAH-미터즈). 한국인은 '킬로미터'를 평평하게 또는 '미'에 힘주어 읽기 쉬움 — 회의에서는 kiLOMeters가 가장 잘 통함."
+        },
+        {
+          "w": "transfer",
+          "stress": "TRANSfer (명사) / transFER (동사)",
+          "note": "명사(환승)는 앞 TRANS, 동사(갈아타다)는 뒤 FER에 강세. 원고의 'can transfer'는 동사라 원칙상 transFER이지만 미국에서는 동사도 TRANSfer로 흔히 말함. 한국인은 '트랜스퍼'를 모든 음절 같은 세기로 읽기 쉬움."
+        },
+        {
+          "w": "government",
+          "stress": "GOVernment",
+          "note": "첫 음절 GOV(거)에 강세, 가운데 -ern-은 거의 사라져 GUV-er-ment / GUV-ment. '거버먼트'를 셋 다 또박또박 읽거나 '버'에 힘주는 실수가 흔함."
+        }
+      ],
+      "summary": "부산 노포역과 양산 북정역을 잇는 양산도시철도가 12월 31일 개통했다. 11.43km에 7개 역, 소요시간 약 25분(시내버스 약 55분)이며 노포역에서 1호선, 양산중앙역에서 2호선으로 환승한다. 총사업비 약 7,962억 원 중 국비가 절반 이상이고 나머지는 지자체 부담. 2011년 사업 추진 후 2018년 3월에야 착공해 공사 약 9년, 전체 15년이 걸렸다. 교훈: 잃어버린 시간의 상당 부분은 착공 전에 생기니, 재원·인허가·설계를 일찍 확정하면 현장은 전속력으로 움직일 수 있다."
+    },
+    {
+      "kind": "site",
+      "scene": "현장 순찰·품질 지적",
+      "situation": "도로 하부 상수도 송수관로(덕타일 주철관) 개착 현장 공무팀장이 토요일 아침 순찰 후 관로 협력사 외국인 엔지니어에게 45도 곡관부 지지블록(어제 타설) 거푸집 조기 탈형·되메우기 금지, 주유소 옆 깊이 약 2m 굴착부 트렌치 박스 미설치·토사 적치 1m 이내, 관 끝단 마개 미설치로 진흙 유입을 지적하고 월요일까지 시정, 월요일 감리와 재점검을 예고",
+      "plain": "Thanks for walking the water main route.\nI found three issues, and I want them fixed before Monday.\nFirst, at the forty-five degree bend near the school, the thrust block forms came off too early.\nThat concrete was poured only yesterday.\nPlease don't backfill there until it reaches strength.\nSecond, the trench by the gas station is almost two meters deep, but there is no trench box.\nThe spoil pile is less than one meter from the edge.\nMove it back and install the box before anyone goes in.\nThird, some open pipe ends have no caps, and there is mud inside.\nCap every end at the end of each shift.\nOn Monday, I'll check again with the supervisor.",
+      "marked": "THANKS for WALKing the WAter MAIN **ROUTE**.\ni FOUND THREE **ISsues**, / and i WANT them FIXED / beFORE **MONday**.\nFIRST, / at the FORty-FIVE deGREE BEND / near the SCHOOL, / the THRUST BLOCK FORMS / came OFF TOO **EARly**.\nTHAT CONcrete was POURED / ONly **YESterday**.\nPLEASE DON'T BACKfill there / unTIL it REACHes **STRENGTH**.\nSECond, / the TRENCH by the GAS STAtion / is ALmost TWO MEters **DEEP**, / but there is NO TRENCH **BOX**.\nthe SPOIL PILE / is LESS than ONE MEter / from the **EDGE**.\nMOVE it **BACK** / and inSTALL the BOX / beFORE ANyone goes **IN**.\nTHIRD, / some OPen PIPE ENDS / have NO **CAPS**, / and there is MUD inSIDE.\nCAP EVery END / at the END of EACH **SHIFT**.\non MONday, / i'll CHECK aGAIN / with the **SUpervisor**.",
+      "vocab": [
+        {
+          "w": "trench box",
+          "stress": "TRENCH box",
+          "note": "복합명사라 앞 TRENCH에 강세, box는 약하게. 한국인은 '트렌치 박스'를 뒤 '박스'에 힘주기 쉬움. trench 끝 -ch는 '치'로 모음을 붙이지 말고 짧게 끊기."
+        },
+        {
+          "w": "backfill",
+          "stress": "BACKfill",
+          "note": "명사·동사 모두 보통 앞 BACK에 강세(BACK-fil). '백필'을 뒤 '필'에 힘주거나 '백휠'처럼 f를 ㅎ으로 읽지 않도록 — f는 윗니를 아랫입술에 대고."
+        },
+        {
+          "w": "supervisor",
+          "stress": "SUpervisor",
+          "note": "첫 음절 SU(수)에 강세: SOO-per-vai-zer. '슈퍼바이저'를 셋째 음절 '바이'에 힘주어 읽는 실수가 매우 흔함. 끝 -sor는 z 소리."
+        }
+      ],
+      "summary": "송수관로 순찰에 함께해 줘서 고맙다. 세 가지를 월요일 전에 고쳐 달라: 첫째, 학교 앞 45도 곡관부 지지블록 거푸집을 너무 일찍 뗐다 — 어제 타설했으니 강도가 나올 때까지 되메우지 말 것. 둘째, 주유소 옆 굴착부가 거의 2m인데 트렌치 박스가 없고 토사 더미가 가장자리에서 1m도 안 된다 — 토사를 뒤로 옮기고 박스를 설치한 뒤 들어갈 것. 셋째, 열린 관 끝에 마개가 없어 진흙이 들어갔다 — 매 작업 종료 시 모든 끝단을 막을 것. 월요일에 감리와 다시 점검하겠다."
+    }
+  ],
+  "soundPair": {
+    "label": "z / dʒ",
+    "tip": "/z/는 혀끝을 윗잇몸 가까이 두되 닿지 않게 틈을 남기고 성대를 울려 '즈~' 하고 길게 끌 수 있습니다. /dʒ/는 혀날을 윗잇몸 뒤에 붙였다가 떼며 한 번에 터뜨리고 입술을 살짝 앞으로 내밉니다 — 끌리면 z, 터지면 dʒ.",
+    "pairs": [
+      [
+        "ways",
+        "wage"
+      ],
+      [
+        "pays",
+        "page"
+      ],
+      [
+        "raise",
+        "rage"
+      ],
+      [
+        "seize",
+        "siege"
+      ],
+      [
+        "fuzz",
+        "fudge"
+      ],
+      [
+        "zoo",
+        "Jew"
+      ]
+    ],
+    "inScript": {
+      "z": [
+        "has",
+        "stations",
+        "passengers",
+        "was",
+        "governments",
+        "years",
+        "issues",
+        "forms",
+        "is",
+        "please",
+        "goes",
+        "ends",
+        "supervisor"
+      ],
+      "dʒ": [
+        "Jungang",
+        "project",
+        "edge"
+      ]
+    }
+  }
+}
